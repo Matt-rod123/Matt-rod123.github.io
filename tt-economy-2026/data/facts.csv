@@ -1,0 +1,90 @@
+key,value,unit,asof,source,locator,note
+rate_now,6.7701,TT$ per US$,August 2026,cbtt_dp26,"Exchange rate table, selling rate","TT$ price of a US dollar, selling rate"
+rate_wb_2016,6.669,TT$ per US$,2016,wb,PA.NUS.FCRF,Average official rate
+repo,3.50,%,30 September 2026,cbtt_mpa,Final paragraph,Repo rate; unchanged since March 2020 (Monetary Policy Report May 2026)
+tb_gap,0.91,points,August 2026,cbtt_mpa,Page 2,"Three-month treasury yield: Trinidad and Tobago less United States, minus 91 basis points"
+water_year,1993,year,December 1993,ric_wasa,Section on tariffs,"""WASA's current tariffs were implemented in December 1993, following PUC Order 83"""
+elec_year,2009,year,June 2009,ric_fd,"Section 6, PDF page 111","""T&TEC's last tariff adjustment occurred in 2009"""
+petrol_price,5.97,TT$ a litre,October 2026,hansard,"Budget speech, 3.10 p.m.",Super gasoline; cut by TT$1 in the 2026 budget
+petrol_market,8.72,TT$ a litre,12 October 2026,hansard,"Budget speech, 3.10 p.m.",World-market cost of super gasoline quoted by the minister
+petrol_cost,290,TT$ m,Fiscal 2026,hansard,"Budget speech, 3.10 p.m.",Cost of holding the price of super gasoline
+wasa_loss,1442.2,TT$ m,October 2025 to May 2026,roe26,State enterprises chapter,Operating deficit of the Water and Sewerage Authority over eight months
+ttec_loss,471.8,TT$ m,October 2025 to May 2026,roe26,State enterprises chapter,Operating deficit of the Trinidad and Tobago Electricity Commission over eight months
+ttec_ngc,12.1,TT$ bn,December 2026,sur10,Point 7,T&TEC's debt to the National Gas Company
+refunds_owed,10.6,TT$ bn,October 2026,hansard,Opening of the budget speech,VAT and other tax refunds the present government says it inherited
+pay_arrears,2.5,TT$ bn,Fiscal 2027,hansard,Budget speech,Wage arrears and new wages being paid to public officers
+sur_line,2000,kWh per two-month bill,1 January 2027,sur10,Point 3,Household use above this pays the surcharge
+sur_low,0.85,TT$ per kWh,1 January 2027,sur10,Point 3,First surcharge step
+sur_high,1.70,TT$ per kWh,1 January 2027,sur10,Point 3,Top surcharge step
+sur_example,85,TT$,1 January 2027,sur10,Point 4,"Extra charge on a bill of 2,100 kWh"
+sur_claim,80,%,December 2026,sur10,Point 3,Share of households the minister says are unaffected
+infl,0.6,%,July 2026,cbtt_mpa,Page 1,Headline inflation
+unemp_q1,5.4,%,First quarter 2026,cbtt_dp26,"Labour market indicators, page 9",Unemployment rate
+cur_brent,91.32,US$ a barrel,22 December 2026,straits,First paragraph,Brent crude at 08:41 UTC
+fxdep_now,4.3,US$ bn,May 2026,cbtt_dp26,Monetary aggregates table,Foreign-currency deposits at commercial banks
+queue_energy,73.6,%,January to April 2026,cbtt_mpr26,"Part III, foreign exchange market","Energy companies' share of purchases above US$20,000"
+cards,38.8,%,January to April 2026,cbtt_mpr26,"Part III, foreign exchange market","Credit cards' share of sales above US$20,000"
+moodys_liquid,3.2,US$ bn,August 2025,roe26,Credit rating history,Liquid foreign-exchange reserves according to Moody's
+moodys_line,3.5,US$ bn,June 2026,roe26,Credit rating history,"""Downward pressure could arise if foreign exchange reserves decline consistently below $3.5 billion""; below three months of imports ""a multi-notch downgrade could materialize"""
+cover_dec24,8.0,months,December 2024,cbtt_dp25,External sector table,Published import cover
+cover_jan25,6.4,months,January 2025,cbtt_dp25,External sector table,"Published import cover, after the September 2025 revision (footnote 6)"
+cover_now,6.1,months,August 2026,cbtt_dp26,External sector table,Published import cover
+hsf,6.45,US$ bn,30 September 2026,roe26,Heritage and Stabilisation Fund section,Net asset value of the Heritage and Stabilisation Fund
+hsf_draw,379.6,US$ m,Fiscal 2026,roe26,Heritage and Stabilisation Fund section,Withdrawals from the fund
+ara_all,204,%,End-2025,imf26120,Annex on the external position,Reserves plus the fund as a share of the IMF's reserve-adequacy metric
+ara,94,%,End-2025,imf26120,Annex on the external position,Reserves as a share of the IMF's reserve-adequacy metric
+iip_net,5.8,US$ bn,March 2026,cbtt_dp26,International investment position,Net foreign assets of the whole country
+iip_assets,30.9,US$ bn,March 2026,cbtt_dp26,International investment position,Gross foreign assets
+eclac,2.5,US$ bn,2021 study,imf26120,Structural reforms section,"""A 2021 ECLAC study estimated that Trinidad and Tobago lost approximately US$2.5 billion over eight years due to the non-existence of a transfer pricing framework"""
+deficit_imf,4.6,% of GDP,Fiscal 2026,imf26120,Fiscal table,IMF projection of the fiscal deficit
+debt_mof,83.3,% of GDP,Fiscal 2026,roe26,Public debt section,Adjusted general government debt
+debt_imf,84.1,% of GDP,Fiscal 2026,imf26120,Table 1,Public sector debt
+budget_oil,77,US$ a barrel,Fiscal 2027,hansard,Budget speech,Oil price in the 2027 budget
+budget_gas,5.00,US$ per MMBtu,Fiscal 2027,hansard,Budget speech,Gas price in the 2027 budget
+budget_oilrev,14.355,TT$ bn,Fiscal 2027,hansard,Budget speech,Oil revenue in the 2027 budget
+energy_fy25,16.4,TT$ bn,Fiscal 2025,roe26,Appendix 23,Energy revenue
+energy_fy26,17.1,TT$ bn,Fiscal 2026 estimate,roe26,Appendix 23,Energy revenue
+prod_yoy,180.4,%,January to March 2026,roe26,Productivity section,"Growth in domestic production, all items, as printed by the Ministry of Finance"
+prod_assembly,250.2,%,January to March 2026,roe26,Productivity section,Productivity growth in assembly-type industries as printed
+scg,123393,people,Fiscal 2026,hansard,Budget speech,Recipients of the means-tested Senior Citizens Grant
+scg_age,65,years,December 2026,ttc_scp,Eligibility,Minimum age for the grant
+imf_growth25,0.8,%,2025,imf26120,Table 1,IMF estimate of real growth
+cso_growth25,-0.5,%,2025,cso_gdp,Constant-price table,Official real growth
+nis_year,2033,year,2033 to 2034,nis26,Statement,Year the National Insurance fund was projected to run out before the 2026 reforms
+gas_promise,4.14,bcf/d,Projected for 2021,enow18,Article,Output projected to Parliament in the 2018-19 budget debate
+resources,10.9,tcf,End-2024,roe26,Petroleum section,"P1 plus C1 technically recoverable gas resources, end-2024"
+hosein_2029,3900,mmcf/d,2029,rebound,Scenario,Gas output in an illustrative scenario by the economist Roger Hosein
+hosein_2035,2440,mmcf/d,2035,rebound,Scenario,The same scenario by 2035
+hosein_decline,7,% a year,2026,rebound,Scenario,Decline rate assumed for existing fields
+onyx_year,2028,year,First gas 2028 or 2029,onyx,Article,Onyx field
+sp_odds,33,%,22 July 2026,roe26,Credit rating history,S&P: at least a one-in-three possibility of a downgrade over the following 12 months
+ngc_rise,77,%,"Notice of 24 December 2025, for 2026",ngc77,Account of the notice sent to light industry and Trinidad Cement,Rise in the price the National Gas Company charges light industry and Trinidad Cement for gas
+mento_peak,281.58,mmcf/d,June 2026,hansard,"Budget speech, energy section",Peak production of EOG's Mento field
+imf_brent27,71.5,US$ a barrel,May 2026,imf26120,"Table 3, crude oil price (Dated Brent)",IMF assumption for 2027
+imf_brent31,69.1,US$ a barrel,May 2026,imf26120,"Table 3, crude oil price (Dated Brent)",IMF assumption for 2031
+ngc_debt_chair,10,TT$ bn,4 December 2026,loran,Paragraph on the debt owed by T&TEC,"T&TEC's debt to the National Gas Company, which its chairman says “has now surpassed” this figure"
+fsr_hold,39.4,%,End-2025,fsr25,Page 23,Share of public debt held by banks and insurers
+fsr_ins,52.8,%,End-2025,fsr25,Page 24,Loans to and securities of the state as a share of insurers' assets
+fsr_bank,16.8,%,End-2025,fsr25,Page 24,Loans to and securities of the state as a share of banks' assets
+fsr_car,10.9,%,December 2025,fsr25,Page 25,"Banks' capital ratio after the Central Bank's stress test of government debt, in which half of the loans are impaired and the securities lose half of their market value"
+fsr_car_fall,6.0,points,December 2025,fsr25,Page 25,Fall in banks' capital ratio in that test
+fsr_fx,48.0,%,2025 against 2024,fsr25,Page 50,"Rise in banks' foreign exchange profits, “concentrated in one commercial bank”"
+moodys_count,4.0,US$ bn,October 2026,moodys_dec,Paragraph on external buffers,"Liquid reserves as Moody's counts them, without gold and special drawing rights; “approximately US$4 billion, or five (5) months of import cover”"
+gross_oct,5.4,US$ bn,October 2026,moodys_dec,Paragraph on external buffers,"Gross reserves; “US$5.4 billion, or 6.3 months of import cover”"
+imf_reer_ca,3.8,%,2025,imf26120,"Annex II, table of EBA-lite results","Real exchange rate above its norm, on the current-account model and the 2025 surplus then projected"
+imf_reer_model,-0.7,%,2025,imf26120,"Annex II, table of EBA-lite results","Real exchange rate against its norm, on the exchange-rate model"
+imf_ca_norm,3.9,% of GDP,2025,imf26120,"Annex II, table of EBA-lite results",Current-account balance the model expects of the country
+imf_ca_cycle,0.3,% of GDP,2025,imf26120,"Annex II, table of EBA-lite results",Part of the balance put down to the cycle
+imf_ca_eta,-0.3,% of GDP for 1%,2025,imf26120,"Annex II, table of EBA-lite results",Assumed change in the balance for a 1% rise in the real exchange rate
+imf_ca25_first,3.1,% of GDP,2025,imf26120,Annex II,Current-account surplus as projected in the staff report
+imf_ca25_later,4.8,% of GDP,2025,imf26120,"Statement by the IMF Staff Representative, 15 May 2026",Current-account surplus on preliminary data
+imf_neo25,-2.2,% of GDP,2025,imf26120,"Statement by the IMF Staff Representative, 15 May 2026",Errors and omissions
+eba_x,-0.46,,"Panel, 1980 to 2019",ebalite,Section on export and import equations,Response of exports to a 1% rise in the real exchange rate
+eba_m,0.25,,"Panel, 1980 to 2019",ebalite,Section on export and import equations,Response of imports to a 1% rise in the real exchange rate
+tob_air19,21457,visitors,2019,roe23,"Table 7, page 99","International air arrivals to Tobago, staying at least one night"
+tob_air25,12575,visitors,2025,roe26,Table 5,"International air arrivals to Tobago, staying at least one night"
+tob_air_5m25,7582,visitors,January to May 2025,roe26,Table 5,International air arrivals to Tobago
+tob_air_5m26,5791,visitors,January to May 2026,roe26,Table 5,International air arrivals to Tobago
+tri_air19,367119,visitors,2019,roe23,"Table 7, page 99","International air arrivals to Trinidad, staying at least one night"
+tri_air25,357691,visitors,2025,roe26,Table 5,"International air arrivals to Trinidad, staying at least one night"
+airbridge,107.3,TT$ m,October 2025 to May 2026,roe26,Current transfers to State Enterprises,Transfers to Caribbean Airlines “to cover the Domestic Airbridge Subsidy”

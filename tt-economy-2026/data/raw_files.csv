@@ -1,0 +1,75 @@
+table,source,what,saved_as_or_series_code,url
+gas_monthly.csv,meei,Consolidated Monthly Bulletin 2014,energy/2014.pdf,http://www.energy.gov.tt/wp-content/uploads/2018/07/Consolidated-Monthly-Bulletins-2014.pdf
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2016,energy/2016.xlsx,http://www.energy.gov.tt/wp-content/uploads/2019/10/MEEI-Consolidated-Monthly-Bulletins-January-December-2016.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2017,energy/2017.xlsx,http://www.energy.gov.tt/wp-content/uploads/2019/10/MEEI-Consolidated-Monthly-Bulletins-January-December-2017.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2018,energy/2018.xlsx,http://www.energy.gov.tt/wp-content/uploads/2020/05/MEEI-Consolidated-Monthly-Bulletins-January-December-2018-22-5-2020.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2019,energy/2019.xlsx,https://www.energy.gov.tt/wp-content/uploads/2025/12/MEEI-Consolidated-Monthly-Bulletins_January-December-2019-Amended-28-Nov-2025.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2020,energy/2020.xlsx,https://www.energy.gov.tt/wp-content/uploads/2025/12/MEEI-Consolidated-Monthly-Bulletins_January-December-2020-Amended-28-Nov-2025.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2021,energy/2021.xlsx,https://www.energy.gov.tt/wp-content/uploads/2025/12/MEEI-Consolidated-Monthly-Bulletins_-January-December-2021-Amended-28-Nov-2025-1.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2022,energy/2022.xlsx,https://www.energy.gov.tt/wp-content/uploads/2025/12/MEEI-Consolidated-Monthly-Bulletins_-January-December-2022-Amended-28-Nov-2025.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2023,energy/2023.xlsx,https://www.energy.gov.tt/wp-content/uploads/2025/12/MEEI-Consolidated-Monthly-Bulletins_-January-December-2023-Amended-28-Nov-2025.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2024,energy/2024.xlsx,https://www.energy.gov.tt/wp-content/uploads/2025/12/MEEI-Consolidated-Monthly-Bulletins_January-December-2024-Ammended-28-Nov-2025.xlsx
+gas_monthly.csv plants_monthly.csv,meei,Consolidated Monthly Bulletin 2025,energy/2025.xlsx,https://www.energy.gov.tt/wp-content/uploads/2026/07/MEEI-Consolidated-Monthly-Bulletins_January-December-2025-06-02-2026.xlsx
+gas_monthly.csv plants_monthly.csv,meei,"Consolidated Monthly Bulletin 2026, January to June",energy/2026.xlsx,https://www.energy.gov.tt/wp-content/uploads/2026/10/MEEI-Consolidated-Monthly-Bulletins_January-June-2026-16-10-2026.xlsx
+gdp_quarterly.csv,cso_gdp,"Quarterly GDP, constant prices",cso/qgdp_const.xlsx,https://cso.gov.tt/wp-content/uploads/2026/10/Constant-Price-QGDP-Q1-2026-TT-Millions.xlsx
+gdp_quarterly.csv,cso_gdp,"Quarterly GDP, current prices",cso/qgdp_curr.xlsx,https://cso.gov.tt/wp-content/uploads/2026/10/Current-Price-QGDP-Q1-2026-TT-Millions.xlsx
+production_index.csv,cso_idp,Index of Domestic Production,cso/idp.xlsx,https://cso.gov.tt/wp-content/uploads/2026/07/Index-of-Domestic-Production1996-2026Q1.xlsx
+hours_index.csv,cso_hours,"Index of Hours Worked, all employees",cso/ihours.xlsx,https://cso.gov.tt/wp-content/uploads/2026/07/Index-of-Hours-Worked-All-Employees-2000-2026Q1.xlsx
+producer_prices.csv,cso_ppi,Producers' Price Index,cso/ppi.xlsx,https://cso.gov.tt/wp-content/uploads/2026/06/PPI-Time-Series-2000-2026-2.xlsx
+cpi_monthly.csv,cso_cpi,Index of Retail Prices,cso/cpi_jun26.xlsx,https://cso.gov.tt/wp-content/uploads/2026/07/Consumer-Price-Index-June-2026.xlsx
+exports_sitc.csv,cso_trade,"Exports by SITC section, quarterly",cso/sitc_qd.xlsx,https://cso.gov.tt/wp-content/uploads/IMTS/Standard%20International%20Trade%20Classification%20(SITC)/Quarterly%20SITC.xlsx
+population_age.csv,cso_pop,Mid-year population by age and sex,cso/pop_age.xlsx,https://cso.gov.tt/wp-content/uploads/2025/09/Mid-Year-Population-Estimate-by-Age-and-Sex-2005-2025.xlsx.xlsx
+labour_force_age.csv,cso_lfs,"Labour force survey, annual series",cso/lf_annual.xlsx,https://cso.gov.tt/wp-content/uploads/2026/04/TT-2012-2025-Annual-Bulletin-Series.xlsx
+annual.csv,wb,reserves_total,FI.RES.TOTL.CD,https://api.worldbank.org/v2/country/TTO/indicator/FI.RES.TOTL.CD?format=json&per_page=200
+annual.csv,wb,current_account,BN.CAB.XOKA.CD,https://api.worldbank.org/v2/country/TTO/indicator/BN.CAB.XOKA.CD?format=json&per_page=200
+annual.csv,wb,net_errors_omissions,BN.KAC.EOMS.CD,https://api.worldbank.org/v2/country/TTO/indicator/BN.KAC.EOMS.CD?format=json&per_page=200
+annual.csv,wb,exports_gs,BX.GSR.GNFS.CD,https://api.worldbank.org/v2/country/TTO/indicator/BX.GSR.GNFS.CD?format=json&per_page=200
+annual.csv,wb,imports_gs,BM.GSR.GNFS.CD,https://api.worldbank.org/v2/country/TTO/indicator/BM.GSR.GNFS.CD?format=json&per_page=200
+annual.csv,wb,gdp_real_2015usd,NY.GDP.MKTP.KD,https://api.worldbank.org/v2/country/TTO/indicator/NY.GDP.MKTP.KD?format=json&per_page=200
+annual.csv,wb,gdp_usd,NY.GDP.MKTP.CD,https://api.worldbank.org/v2/country/TTO/indicator/NY.GDP.MKTP.CD?format=json&per_page=200
+annual.csv,wb,gni_usd,NY.GNP.MKTP.CD,https://api.worldbank.org/v2/country/TTO/indicator/NY.GNP.MKTP.CD?format=json&per_page=200
+annual.csv,wb,gross_capital_formation,NE.GDI.TOTL.ZS,https://api.worldbank.org/v2/country/TTO/indicator/NE.GDI.TOTL.ZS?format=json&per_page=200
+annual.csv,wb,energy_depletion,NY.ADJ.DNGY.GN.ZS,https://api.worldbank.org/v2/country/TTO/indicator/NY.ADJ.DNGY.GN.ZS?format=json&per_page=200
+annual.csv,wb,fixed_capital_consumption,NY.ADJ.DKAP.GN.ZS,https://api.worldbank.org/v2/country/TTO/indicator/NY.ADJ.DKAP.GN.ZS?format=json&per_page=200
+annual.csv,wb,share_65plus_un,SP.POP.65UP.TO.ZS,https://api.worldbank.org/v2/country/TTO/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=200
+annual.csv,wb,fertility_rate,SP.DYN.TFRT.IN,https://api.worldbank.org/v2/country/TTO/indicator/SP.DYN.TFRT.IN?format=json&per_page=200
+annual.csv,wb,reer_wb,PX.REX.REER,https://api.worldbank.org/v2/country/TTO/indicator/PX.REX.REER?format=json&per_page=200
+annual.csv,wb,exchange_rate,PA.NUS.FCRF,https://api.worldbank.org/v2/country/TTO/indicator/PA.NUS.FCRF?format=json&per_page=200
+neighbour.csv,wb,"Jamaica and Trinidad and Tobago, reserves",FI.RES.TOTL.CD,https://api.worldbank.org/v2/country/JAM;TTO/indicator/FI.RES.TOTL.CD?format=json&per_page=200
+neighbour.csv,wb,"Jamaica and Trinidad and Tobago, exchange rate",PA.NUS.FCRF,https://api.worldbank.org/v2/country/JAM;TTO/indicator/PA.NUS.FCRF?format=json&per_page=200
+neighbour.csv,wb,"Jamaica and Trinidad and Tobago, real GDP",NY.GDP.MKTP.KD,https://api.worldbank.org/v2/country/JAM;TTO/indicator/NY.GDP.MKTP.KD?format=json&per_page=200
+neighbour.csv,wb,"Jamaica and Trinidad and Tobago, current account",BN.CAB.XOKA.CD,https://api.worldbank.org/v2/country/JAM;TTO/indicator/BN.CAB.XOKA.CD?format=json&per_page=200
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2008, real GDP growth",TTO.NGDP_RPCH.annual_pcent_change,https://db.nomics.world/IMF/WEO:2008-04/TTO.NGDP_RPCH.annual_pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2008, real GDP growth",TTO.NGDP_RPCH.annual_pcent_change,https://db.nomics.world/IMF/WEO:2008-10/TTO.NGDP_RPCH.annual_pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2009, real GDP growth",TTO.NGDP_RPCH.annual_pcent_change,https://db.nomics.world/IMF/WEO:2009-04/TTO.NGDP_RPCH.annual_pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2009, real GDP growth",TTO.NGDP_RPCH.annual_pcent_change,https://db.nomics.world/IMF/WEO:2009-10/TTO.NGDP_RPCH.annual_pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2010, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2010-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2010, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2010-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2011, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2011-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2012, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2012-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2012, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2012-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2013, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2013-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2013, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2013-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2014, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2014-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2014, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2014-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2015, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2015-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2015, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2015-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2016, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2016-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2016, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2016-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2017, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2017-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2017, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2017-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2018, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2018-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2018, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2018-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2019, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2019-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2019, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2019-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2020, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2020-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2020, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2020-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2021, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2021-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2021, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2021-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2022, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2022-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2022, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2022-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2023, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2023-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2023, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2023-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, April 2024, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2024-04/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv,weo_2025_04,"World Economic Outlook, October 2024, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2024-10/TTO.NGDP_RPCH.pcent_change
+weo_vintages.csv growth_outturn.csv,weo_2025_04,"World Economic Outlook, April 2025, real GDP growth",TTO.NGDP_RPCH.pcent_change,https://db.nomics.world/IMF/WEO:2025-04/TTO.NGDP_RPCH.pcent_change

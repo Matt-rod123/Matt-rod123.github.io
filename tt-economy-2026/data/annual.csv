@@ -1,0 +1,599 @@
+series,year,value,unit,source
+reserves_total,2000,1402.8,US$ m,wb
+reserves_total,2001,1923.9,US$ m,wb
+reserves_total,2002,2048.6,US$ m,wb
+reserves_total,2003,2476.6,US$ m,wb
+reserves_total,2004,3195.0,US$ m,wb
+reserves_total,2005,4992.3,US$ m,wb
+reserves_total,2006,6607.2,US$ m,wb
+reserves_total,2007,6745.2,US$ m,wb
+reserves_total,2008,9478.7,US$ m,wb
+reserves_total,2009,8823.4,US$ m,wb
+reserves_total,2010,9181.0,US$ m,wb
+reserves_total,2011,9980.1,US$ m,wb
+reserves_total,2012,9370.8,US$ m,wb
+reserves_total,2013,10176.9,US$ m,wb
+reserves_total,2014,11493.2,US$ m,wb
+reserves_total,2015,9927.3,US$ m,wb
+reserves_total,2016,9465.0,US$ m,wb
+reserves_total,2017,8369.8,US$ m,wb
+reserves_total,2018,7575.1,US$ m,wb
+reserves_total,2019,6929.0,US$ m,wb
+reserves_total,2020,6953.8,US$ m,wb
+reserves_total,2021,6879.6,US$ m,wb
+reserves_total,2022,6832.4,US$ m,wb
+reserves_total,2023,6255.6,US$ m,wb
+reserves_total,2024,5601.1,US$ m,wb
+reserves_total,2025,5372.0,US$ m,wb
+current_account,2000,544.3,US$ m,wb
+current_account,2001,416.0,US$ m,wb
+current_account,2002,76.4,US$ m,wb
+current_account,2003,984.7,US$ m,wb
+current_account,2004,1792.9,US$ m,wb
+current_account,2005,3881.3,US$ m,wb
+current_account,2006,7124.8,US$ m,wb
+current_account,2007,5166.5,US$ m,wb
+current_account,2008,8499.0,US$ m,wb
+current_account,2009,1632.8,US$ m,wb
+current_account,2010,4172.3,US$ m,wb
+current_account,2011,4708.4,US$ m,wb
+current_account,2012,3866.5,US$ m,wb
+current_account,2013,5571.3,US$ m,wb
+current_account,2014,4154.5,US$ m,wb
+current_account,2015,2057.2,US$ m,wb
+current_account,2016,-776.4,US$ m,wb
+current_account,2017,1148.9,US$ m,wb
+current_account,2018,1304.7,US$ m,wb
+current_account,2019,620.3,US$ m,wb
+current_account,2020,-1380.1,US$ m,wb
+current_account,2021,2541.7,US$ m,wb
+current_account,2022,2882.6,US$ m,wb
+current_account,2023,2891.5,US$ m,wb
+current_account,2024,645.5,US$ m,wb
+current_account,2025,1285.3,US$ m,wb
+net_errors_omissions,2000,-277.0,US$ m,wb
+net_errors_omissions,2001,-266.9,US$ m,wb
+net_errors_omissions,2002,-491.7,US$ m,wb
+net_errors_omissions,2003,20.1,US$ m,wb
+net_errors_omissions,2004,-243.0,US$ m,wb
+net_errors_omissions,2005,-896.9,US$ m,wb
+net_errors_omissions,2006,-344.0,US$ m,wb
+net_errors_omissions,2007,-345.3,US$ m,wb
+net_errors_omissions,2008,97.0,US$ m,wb
+net_errors_omissions,2009,7.1,US$ m,wb
+net_errors_omissions,2010,8.6,US$ m,wb
+net_errors_omissions,2011,-2822.8,US$ m,wb
+net_errors_omissions,2012,-367.4,US$ m,wb
+net_errors_omissions,2013,-4756.2,US$ m,wb
+net_errors_omissions,2014,-2910.5,US$ m,wb
+net_errors_omissions,2015,-3133.9,US$ m,wb
+net_errors_omissions,2016,-1077.5,US$ m,wb
+net_errors_omissions,2017,-1796.4,US$ m,wb
+net_errors_omissions,2018,-1927.0,US$ m,wb
+net_errors_omissions,2019,-702.1,US$ m,wb
+net_errors_omissions,2020,-94.4,US$ m,wb
+net_errors_omissions,2021,178.1,US$ m,wb
+net_errors_omissions,2022,-1855.9,US$ m,wb
+net_errors_omissions,2023,-1913.1,US$ m,wb
+net_errors_omissions,2024,-434.2,US$ m,wb
+net_errors_omissions,2025,-583.6,US$ m,wb
+exports_gs,2000,4828.9,US$ m,wb
+exports_gs,2001,4868.3,US$ m,wb
+exports_gs,2002,4547.2,US$ m,wb
+exports_gs,2003,5880.9,US$ m,wb
+exports_gs,2004,7384.1,US$ m,wb
+exports_gs,2005,10878.6,US$ m,wb
+exports_gs,2006,14879.4,US$ m,wb
+exports_gs,2007,14121.5,US$ m,wb
+exports_gs,2008,19557.2,US$ m,wb
+exports_gs,2009,9968.8,US$ m,wb
+exports_gs,2010,12093.5,US$ m,wb
+exports_gs,2011,18596.3,US$ m,wb
+exports_gs,2012,18019.4,US$ m,wb
+exports_gs,2013,19148.5,US$ m,wb
+exports_gs,2014,16663.5,US$ m,wb
+exports_gs,2015,12851.8,US$ m,wb
+exports_gs,2016,9460.5,US$ m,wb
+exports_gs,2017,10624.6,US$ m,wb
+exports_gs,2018,11569.9,US$ m,wb
+exports_gs,2019,9565.8,US$ m,wb
+exports_gs,2020,6440.2,US$ m,wb
+exports_gs,2021,11542.2,US$ m,wb
+exports_gs,2022,17584.5,US$ m,wb
+exports_gs,2023,11544.8,US$ m,wb
+exports_gs,2024,11278.3,US$ m,wb
+exports_gs,2025,11515.8,US$ m,wb
+imports_gs,2000,3694.0,US$ m,wb
+imports_gs,2001,3946.4,US$ m,wb
+imports_gs,2002,4045.5,US$ m,wb
+imports_gs,2003,4273.9,US$ m,wb
+imports_gs,2004,5250.1,US$ m,wb
+imports_gs,2005,6254.4,US$ m,wb
+imports_gs,2006,6853.6,US$ m,wb
+imports_gs,2007,8046.4,US$ m,wb
+imports_gs,2008,9877.1,US$ m,wb
+imports_gs,2009,7345.9,US$ m,wb
+imports_gs,2010,6870.5,US$ m,wb
+imports_gs,2011,11038.8,US$ m,wb
+imports_gs,2012,11832.3,US$ m,wb
+imports_gs,2013,11956.3,US$ m,wb
+imports_gs,2014,10699.4,US$ m,wb
+imports_gs,2015,10444.4,US$ m,wb
+imports_gs,2016,9821.7,US$ m,wb
+imports_gs,2017,9804.1,US$ m,wb
+imports_gs,2018,9464.7,US$ m,wb
+imports_gs,2019,8360.2,US$ m,wb
+imports_gs,2020,6808.4,US$ m,wb
+imports_gs,2021,8723.5,US$ m,wb
+imports_gs,2022,10968.6,US$ m,wb
+imports_gs,2023,9218.9,US$ m,wb
+imports_gs,2024,10255.6,US$ m,wb
+imports_gs,2025,9597.3,US$ m,wb
+gdp_real_2015usd,2000,13244.6,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2001,13796.7,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2002,14891.7,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2003,17042.2,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2004,18397.0,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2005,19539.3,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2006,22120.1,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2007,23171.7,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2008,23957.6,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2009,22905.5,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2010,23666.7,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2011,23597.0,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2012,25180.4,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2013,26026.4,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2014,26993.7,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2015,26841.1,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2016,24850.1,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2017,23647.8,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2018,23412.9,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2019,23531.0,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2020,21444.3,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2021,21271.3,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2022,21506.8,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2023,21817.4,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2024,22382.9,"US$ m, 2015 prices",wb
+gdp_real_2015usd,2025,22273.1,"US$ m, 2015 prices",wb
+gdp_usd,2000,8154.3,US$ m,wb
+gdp_usd,2001,8824.8,US$ m,wb
+gdp_usd,2002,9008.3,US$ m,wb
+gdp_usd,2003,11305.5,US$ m,wb
+gdp_usd,2004,13280.3,US$ m,wb
+gdp_usd,2005,15982.4,US$ m,wb
+gdp_usd,2006,18369.4,US$ m,wb
+gdp_usd,2007,21641.6,US$ m,wb
+gdp_usd,2008,27871.6,US$ m,wb
+gdp_usd,2009,19172.2,US$ m,wb
+gdp_usd,2010,22157.9,US$ m,wb
+gdp_usd,2011,25433.0,US$ m,wb
+gdp_usd,2012,27147.3,US$ m,wb
+gdp_usd,2013,28560.5,US$ m,wb
+gdp_usd,2014,29474.2,US$ m,wb
+gdp_usd,2015,26841.1,US$ m,wb
+gdp_usd,2016,23624.3,US$ m,wb
+gdp_usd,2017,23835.3,US$ m,wb
+gdp_usd,2018,23890.3,US$ m,wb
+gdp_usd,2019,23459.7,US$ m,wb
+gdp_usd,2020,20866.1,US$ m,wb
+gdp_usd,2021,24216.2,US$ m,wb
+gdp_usd,2022,28323.3,US$ m,wb
+gdp_usd,2023,25153.5,US$ m,wb
+gdp_usd,2024,25923.3,US$ m,wb
+gdp_usd,2025,25925.6,US$ m,wb
+gni_usd,2000,7525.8,US$ m,wb
+gni_usd,2001,8285.6,US$ m,wb
+gni_usd,2002,8528.5,US$ m,wb
+gni_usd,2003,10624.6,US$ m,wb
+gni_usd,2004,12883.0,US$ m,wb
+gni_usd,2005,15189.4,US$ m,wb
+gni_usd,2006,17413.2,US$ m,wb
+gni_usd,2007,20672.8,US$ m,wb
+gni_usd,2008,26643.6,US$ m,wb
+gni_usd,2009,18155.1,US$ m,wb
+gni_usd,2010,21078.4,US$ m,wb
+gni_usd,2011,22613.2,US$ m,wb
+gni_usd,2012,24851.1,US$ m,wb
+gni_usd,2013,26993.7,US$ m,wb
+gni_usd,2014,27751.0,US$ m,wb
+gni_usd,2015,26601.5,US$ m,wb
+gni_usd,2016,23199.2,US$ m,wb
+gni_usd,2017,23884.2,US$ m,wb
+gni_usd,2018,23189.9,US$ m,wb
+gni_usd,2019,22852.6,US$ m,wb
+gni_usd,2020,19810.7,US$ m,wb
+gni_usd,2021,23824.5,US$ m,wb
+gni_usd,2022,24516.9,US$ m,wb
+gni_usd,2023,25601.5,US$ m,wb
+gni_usd,2024,25516.3,US$ m,wb
+gni_usd,2025,25197.0,US$ m,wb
+gross_capital_formation,2000,16.7852,% of GDP,wb
+gross_capital_formation,2001,26.7132,% of GDP,wb
+gross_capital_formation,2002,22.6251,% of GDP,wb
+gross_capital_formation,2003,32.0069,% of GDP,wb
+gross_capital_formation,2004,17.924,% of GDP,wb
+gross_capital_formation,2005,16.0473,% of GDP,wb
+gross_capital_formation,2006,17.9214,% of GDP,wb
+gross_capital_formation,2007,26.5072,% of GDP,wb
+gross_capital_formation,2008,23.0445,% of GDP,wb
+gross_capital_formation,2009,31.4254,% of GDP,wb
+gross_capital_formation,2010,23.1421,% of GDP,wb
+gross_capital_formation,2011,22.9069,% of GDP,wb
+gross_capital_formation,2012,20.8107,% of GDP,wb
+gross_capital_formation,2013,20.768,% of GDP,wb
+gross_capital_formation,2014,19.697,% of GDP,wb
+gross_capital_formation,2015,25.5109,% of GDP,wb
+gross_capital_formation,2016,19.5545,% of GDP,wb
+gross_capital_formation,2017,20.9051,% of GDP,wb
+gross_capital_formation,2018,22.9121,% of GDP,wb
+gross_capital_formation,2019,20.9897,% of GDP,wb
+gross_capital_formation,2020,21.2999,% of GDP,wb
+gross_capital_formation,2021,20.9287,% of GDP,wb
+gross_capital_formation,2022,16.0333,% of GDP,wb
+gross_capital_formation,2023,19.1908,% of GDP,wb
+gross_capital_formation,2024,19.878,% of GDP,wb
+energy_depletion,2000,10.0763,% of GNI,wb
+energy_depletion,2001,6.6391,% of GNI,wb
+energy_depletion,2002,8.0562,% of GNI,wb
+energy_depletion,2003,8.0942,% of GNI,wb
+energy_depletion,2004,8.0495,% of GNI,wb
+energy_depletion,2005,12.5385,% of GNI,wb
+energy_depletion,2006,14.4917,% of GNI,wb
+energy_depletion,2007,12.4245,% of GNI,wb
+energy_depletion,2008,11.833,% of GNI,wb
+energy_depletion,2009,12.9086,% of GNI,wb
+energy_depletion,2010,10.6481,% of GNI,wb
+energy_depletion,2011,18.1642,% of GNI,wb
+energy_depletion,2012,15.884,% of GNI,wb
+energy_depletion,2013,15.6465,% of GNI,wb
+energy_depletion,2014,12.6896,% of GNI,wb
+energy_depletion,2015,5.9711,% of GNI,wb
+energy_depletion,2016,3.5078,% of GNI,wb
+energy_depletion,2017,4.8677,% of GNI,wb
+energy_depletion,2018,9.7808,% of GNI,wb
+energy_depletion,2019,9.7583,% of GNI,wb
+energy_depletion,2020,5.1481,% of GNI,wb
+energy_depletion,2021,6.3075,% of GNI,wb
+fixed_capital_consumption,2000,12.9398,% of GNI,wb
+fixed_capital_consumption,2001,13.0818,% of GNI,wb
+fixed_capital_consumption,2002,13.1498,% of GNI,wb
+fixed_capital_consumption,2003,14.9884,% of GNI,wb
+fixed_capital_consumption,2004,11.7243,% of GNI,wb
+fixed_capital_consumption,2005,12.8575,% of GNI,wb
+fixed_capital_consumption,2006,13.9913,% of GNI,wb
+fixed_capital_consumption,2007,13.2226,% of GNI,wb
+fixed_capital_consumption,2008,10.8454,% of GNI,wb
+fixed_capital_consumption,2009,15.2087,% of GNI,wb
+fixed_capital_consumption,2010,16.3021,% of GNI,wb
+fixed_capital_consumption,2011,17.8788,% of GNI,wb
+fixed_capital_consumption,2012,19.2352,% of GNI,wb
+fixed_capital_consumption,2013,15.9233,% of GNI,wb
+fixed_capital_consumption,2014,11.1844,% of GNI,wb
+fixed_capital_consumption,2015,10.5394,% of GNI,wb
+fixed_capital_consumption,2016,13.6712,% of GNI,wb
+fixed_capital_consumption,2017,12.4683,% of GNI,wb
+fixed_capital_consumption,2018,11.0382,% of GNI,wb
+fixed_capital_consumption,2019,10.8219,% of GNI,wb
+fixed_capital_consumption,2020,10.0933,% of GNI,wb
+fixed_capital_consumption,2021,8.6603,% of GNI,wb
+share_65plus_un,2005,5.2993,% of population,wb
+share_65plus_un,2006,5.4274,% of population,wb
+share_65plus_un,2007,5.5808,% of population,wb
+share_65plus_un,2008,5.763,% of population,wb
+share_65plus_un,2009,5.9766,% of population,wb
+share_65plus_un,2010,6.2227,% of population,wb
+share_65plus_un,2011,6.504,% of population,wb
+share_65plus_un,2012,6.823,% of population,wb
+share_65plus_un,2013,7.1806,% of population,wb
+share_65plus_un,2014,7.576,% of population,wb
+share_65plus_un,2015,8.0073,% of population,wb
+share_65plus_un,2016,8.4636,% of population,wb
+share_65plus_un,2017,8.9316,% of population,wb
+share_65plus_un,2018,9.3449,% of population,wb
+share_65plus_un,2019,9.846,% of population,wb
+share_65plus_un,2020,10.4442,% of population,wb
+share_65plus_un,2021,10.9155,% of population,wb
+share_65plus_un,2022,11.3581,% of population,wb
+share_65plus_un,2023,11.854,% of population,wb
+share_65plus_un,2024,12.3784,% of population,wb
+share_65plus_un,2025,12.9255,% of population,wb
+fertility_rate,2005,1.625,births per woman,wb
+fertility_rate,2006,1.624,births per woman,wb
+fertility_rate,2007,1.622,births per woman,wb
+fertility_rate,2008,1.617,births per woman,wb
+fertility_rate,2009,1.618,births per woman,wb
+fertility_rate,2010,1.614,births per woman,wb
+fertility_rate,2011,1.611,births per woman,wb
+fertility_rate,2012,1.609,births per woman,wb
+fertility_rate,2013,1.603,births per woman,wb
+fertility_rate,2014,1.602,births per woman,wb
+fertility_rate,2015,1.598,births per woman,wb
+fertility_rate,2016,1.601,births per woman,wb
+fertility_rate,2017,1.594,births per woman,wb
+fertility_rate,2018,1.588,births per woman,wb
+fertility_rate,2019,1.578,births per woman,wb
+fertility_rate,2020,1.572,births per woman,wb
+fertility_rate,2021,1.559,births per woman,wb
+fertility_rate,2022,1.544,births per woman,wb
+fertility_rate,2023,1.532,births per woman,wb
+fertility_rate,2024,1.536,births per woman,wb
+reer_wb,2005,77.3,"index, 2010 = 100",wb
+reer_wb,2006,80.44,"index, 2010 = 100",wb
+reer_wb,2007,81.89,"index, 2010 = 100",wb
+reer_wb,2008,86.78,"index, 2010 = 100",wb
+reer_wb,2009,94.83,"index, 2010 = 100",wb
+reer_wb,2010,100.0,"index, 2010 = 100",wb
+reer_wb,2011,98.71,"index, 2010 = 100",wb
+reer_wb,2012,107.32,"index, 2010 = 100",wb
+reer_wb,2013,111.21,"index, 2010 = 100",wb
+reer_wb,2014,117.23,"index, 2010 = 100",wb
+reer_wb,2015,131.07,"index, 2010 = 100",wb
+reer_wb,2016,129.67,"index, 2010 = 100",wb
+reer_wb,2017,126.43,"index, 2010 = 100",wb
+reer_wb,2018,124.58,"index, 2010 = 100",wb
+reer_wb,2019,126.82,"index, 2010 = 100",wb
+reer_wb,2020,128.59,"index, 2010 = 100",wb
+reer_wb,2021,123.96,"index, 2010 = 100",wb
+reer_wb,2022,127.99,"index, 2010 = 100",wb
+reer_wb,2023,128.27,"index, 2010 = 100",wb
+reer_wb,2024,126.83,"index, 2010 = 100",wb
+reer_wb,2025,124.6,"index, 2010 = 100",wb
+exchange_rate,2005,6.2996,"TT$ per US$, period average",wb
+exchange_rate,2006,6.3123,"TT$ per US$, period average",wb
+exchange_rate,2007,6.328,"TT$ per US$, period average",wb
+exchange_rate,2008,6.2894,"TT$ per US$, period average",wb
+exchange_rate,2009,6.3249,"TT$ per US$, period average",wb
+exchange_rate,2010,6.3755,"TT$ per US$, period average",wb
+exchange_rate,2011,6.4093,"TT$ per US$, period average",wb
+exchange_rate,2012,6.4296,"TT$ per US$, period average",wb
+exchange_rate,2013,6.4426,"TT$ per US$, period average",wb
+exchange_rate,2014,6.4091,"TT$ per US$, period average",wb
+exchange_rate,2015,6.3774,"TT$ per US$, period average",wb
+exchange_rate,2016,6.669,"TT$ per US$, period average",wb
+exchange_rate,2017,6.7795,"TT$ per US$, period average",wb
+exchange_rate,2018,6.7708,"TT$ per US$, period average",wb
+exchange_rate,2019,6.7543,"TT$ per US$, period average",wb
+exchange_rate,2020,6.7511,"TT$ per US$, period average",wb
+exchange_rate,2021,6.7585,"TT$ per US$, period average",wb
+exchange_rate,2022,6.7541,"TT$ per US$, period average",wb
+exchange_rate,2023,6.7503,"TT$ per US$, period average",wb
+exchange_rate,2024,6.7501,"TT$ per US$, period average",wb
+exchange_rate,2025,6.7488,"TT$ per US$, period average",wb
+fx_purchases_public,2015,4930.8,US$ m,cbtt_mpr21
+fx_purchases_public,2016,4274.7,US$ m,cbtt_mpr21
+fx_purchases_public,2017,3606.9,US$ m,cbtt_mpr21
+fx_purchases_public,2018,4101.4,US$ m,cbtt_mpr21
+fx_purchases_public,2019,4285.6,US$ m,cbtt_mpr21
+fx_purchases_public,2020,3298.2,US$ m,cbtt_mpr26
+fx_purchases_public,2021,4148.9,US$ m,cbtt_mpr26
+fx_purchases_public,2022,5528.8,US$ m,cbtt_mpr26
+fx_purchases_public,2023,4614.6,US$ m,cbtt_mpr26
+fx_purchases_public,2024,4544.7,US$ m,cbtt_mpr26
+fx_purchases_public,2025,4030.6,US$ m,cbtt_mpr26
+fx_sales_public,2015,7382.2,US$ m,cbtt_mpr21
+fx_sales_public,2016,5776.8,US$ m,cbtt_mpr21
+fx_sales_public,2017,5195.3,US$ m,cbtt_mpr21
+fx_sales_public,2018,5677.4,US$ m,cbtt_mpr21
+fx_sales_public,2019,5939.8,US$ m,cbtt_mpr21
+fx_sales_public,2020,4504.1,US$ m,cbtt_mpr26
+fx_sales_public,2021,4969.4,US$ m,cbtt_mpr26
+fx_sales_public,2022,6551.2,US$ m,cbtt_mpr26
+fx_sales_public,2023,6228.4,US$ m,cbtt_mpr26
+fx_sales_public,2024,5899.4,US$ m,cbtt_mpr26
+fx_sales_public,2025,5462.6,US$ m,cbtt_mpr26
+fx_cbtt_sales,2015,2640.9,US$ m,cbtt_mpr21
+fx_cbtt_sales,2016,1811.6,US$ m,cbtt_mpr21
+fx_cbtt_sales,2017,1816.0,US$ m,cbtt_mpr21
+fx_cbtt_sales,2018,1501.0,US$ m,cbtt_mpr21
+fx_cbtt_sales,2019,1504.0,US$ m,cbtt_mpr21
+fx_cbtt_sales,2020,1292.2,US$ m,cbtt_mpr26
+fx_cbtt_sales,2021,1212.1,US$ m,cbtt_mpr26
+fx_cbtt_sales,2022,1270.6,US$ m,cbtt_mpr26
+fx_cbtt_sales,2023,1341.9,US$ m,cbtt_mpr26
+fx_cbtt_sales,2024,1363.0,US$ m,cbtt_mpr26
+fx_cbtt_sales,2025,1287.7,US$ m,cbtt_mpr26
+bop_ca,2022,2882.6,US$ m,roe26
+bop_ca,2023,2891.5,US$ m,roe26
+bop_ca,2024,645.5,US$ m,roe26
+bop_ca,2025,1285.3,US$ m,roe26
+bop_goods_exports,2022,16687.1,US$ m,roe26
+bop_goods_exports,2023,10378.3,US$ m,roe26
+bop_goods_exports,2024,10019.1,US$ m,roe26
+bop_goods_exports,2025,10242.1,US$ m,roe26
+bop_energy_exports,2022,14305.1,US$ m,roe26
+bop_energy_exports,2023,8460.0,US$ m,roe26
+bop_energy_exports,2024,8001.4,US$ m,roe26
+bop_energy_exports,2025,8528.2,US$ m,roe26
+bop_petroleum_exports,2022,2991.2,US$ m,roe26
+bop_petroleum_exports,2023,2333.0,US$ m,roe26
+bop_petroleum_exports,2024,2513.5,US$ m,roe26
+bop_petroleum_exports,2025,2334.2,US$ m,roe26
+bop_gas_exports,2022,4784.5,US$ m,roe26
+bop_gas_exports,2023,2752.9,US$ m,roe26
+bop_gas_exports,2024,2209.7,US$ m,roe26
+bop_gas_exports,2025,2867.3,US$ m,roe26
+bop_petrochemical_exports,2022,6529.4,US$ m,roe26
+bop_petrochemical_exports,2023,3374.0,US$ m,roe26
+bop_petrochemical_exports,2024,3278.3,US$ m,roe26
+bop_petrochemical_exports,2025,3326.7,US$ m,roe26
+bop_nonenergy_exports,2022,2382.0,US$ m,roe26
+bop_nonenergy_exports,2023,1918.4,US$ m,roe26
+bop_nonenergy_exports,2024,2017.7,US$ m,roe26
+bop_nonenergy_exports,2025,1713.9,US$ m,roe26
+bop_goods_imports,2022,7506.2,US$ m,roe26
+bop_goods_imports,2023,6615.7,US$ m,roe26
+bop_goods_imports,2024,7544.6,US$ m,roe26
+bop_goods_imports,2025,6833.3,US$ m,roe26
+bop_fuel_imports,2022,1863.0,US$ m,roe26
+bop_fuel_imports,2023,1299.7,US$ m,roe26
+bop_fuel_imports,2024,1698.2,US$ m,roe26
+bop_fuel_imports,2025,1569.7,US$ m,roe26
+bop_services,2022,-2565.0,US$ m,roe26
+bop_services,2023,-1436.8,US$ m,roe26
+bop_services,2024,-1451.8,US$ m,roe26
+bop_services,2025,-1490.4,US$ m,roe26
+bop_primary_income,2022,-3806.4,US$ m,roe26
+bop_primary_income,2023,448.0,US$ m,roe26
+bop_primary_income,2024,-406.9,US$ m,roe26
+bop_primary_income,2025,-728.7,US$ m,roe26
+bop_secondary_income,2022,73.0,US$ m,roe26
+bop_secondary_income,2023,117.5,US$ m,roe26
+bop_secondary_income,2024,29.7,US$ m,roe26
+bop_secondary_income,2025,95.5,US$ m,roe26
+bop_financial_account,2022,1074.0,US$ m,roe26
+bop_financial_account,2023,1553.2,US$ m,roe26
+bop_financial_account,2024,865.3,US$ m,roe26
+bop_financial_account,2025,937.5,US$ m,roe26
+bop_neo,2022,-1855.9,US$ m,roe26
+bop_neo,2023,-1913.1,US$ m,roe26
+bop_neo,2024,-434.2,US$ m,roe26
+bop_neo,2025,-583.6,US$ m,roe26
+bop_overall,2022,-47.2,US$ m,roe26
+bop_overall,2023,-574.5,US$ m,roe26
+bop_overall,2024,-653.6,US$ m,roe26
+bop_overall,2025,-235.3,US$ m,roe26
+gdp_const,2022,149081.0,"TT$ m, 2012 prices",roe26
+gdp_const,2023,151234.0,"TT$ m, 2012 prices",roe26
+gdp_const,2024,155154.2,"TT$ m, 2012 prices",roe26
+gdp_const,2025,154393.1,"TT$ m, 2012 prices",roe26
+gdp_const,2026,150929.8,"TT$ m, 2012 prices",roe26
+gdp_const_energy,2022,43384.9,"TT$ m, 2012 prices",roe26
+gdp_const_energy,2023,40854.4,"TT$ m, 2012 prices",roe26
+gdp_const_energy,2024,41053.2,"TT$ m, 2012 prices",roe26
+gdp_const_energy,2025,41285.4,"TT$ m, 2012 prices",roe26
+gdp_const_energy,2026,38560.7,"TT$ m, 2012 prices",roe26
+gdp_const_nonenergy,2022,101627.7,"TT$ m, 2012 prices",roe26
+gdp_const_nonenergy,2023,104073.5,"TT$ m, 2012 prices",roe26
+gdp_const_nonenergy,2024,105705.9,"TT$ m, 2012 prices",roe26
+gdp_const_nonenergy,2025,106227.1,"TT$ m, 2012 prices",roe26
+gdp_const_nonenergy,2026,105524.0,"TT$ m, 2012 prices",roe26
+gdp_const_fbt,2022,7356.3,"TT$ m, 2012 prices",roe26
+gdp_const_fbt,2023,7335.8,"TT$ m, 2012 prices",roe26
+gdp_const_fbt,2024,8595.6,"TT$ m, 2012 prices",roe26
+gdp_const_fbt,2025,10687.9,"TT$ m, 2012 prices",roe26
+gdp_const_fbt,2026,11996.7,"TT$ m, 2012 prices",roe26
+gdp_const_construction,2022,7546.2,"TT$ m, 2012 prices",roe26
+gdp_const_construction,2023,7063.6,"TT$ m, 2012 prices",roe26
+gdp_const_construction,2024,6653.8,"TT$ m, 2012 prices",roe26
+gdp_const_construction,2025,6443.5,"TT$ m, 2012 prices",roe26
+gdp_const_construction,2026,6268.3,"TT$ m, 2012 prices",roe26
+gdp_const_gas,2022,10069.7,"TT$ m, 2012 prices",roe26
+gdp_const_gas,2023,9706.6,"TT$ m, 2012 prices",roe26
+gdp_const_gas,2024,9529.0,"TT$ m, 2012 prices",roe26
+gdp_const_gas,2025,9028.9,"TT$ m, 2012 prices",roe26
+gdp_const_gas,2026,8349.9,"TT$ m, 2012 prices",roe26
+gdp_const_taxes,2022,4068.4,"TT$ m, 2012 prices",roe26
+gdp_const_taxes,2023,6306.1,"TT$ m, 2012 prices",roe26
+gdp_const_taxes,2024,8395.2,"TT$ m, 2012 prices",roe26
+gdp_const_taxes,2025,6880.6,"TT$ m, 2012 prices",roe26
+gdp_nominal,2022,191299.1,TT$ m,roe26
+gdp_nominal,2023,169792.8,TT$ m,roe26
+gdp_nominal,2024,174985.3,TT$ m,roe26
+gdp_nominal,2025,174967.0,TT$ m,roe26
+gdp_nominal,2026,181140.5,TT$ m,roe26
+birth_rate,2020,11.51,"per 1,000",roe26
+birth_rate,2021,10.4,"per 1,000",roe26
+birth_rate,2022,10.25,"per 1,000",roe26
+birth_rate,2023,9.56,"per 1,000",roe26
+birth_rate,2024,8.77,"per 1,000",roe26
+birth_rate,2025,7.97,"per 1,000",roe26
+death_rate,2020,9.5,"per 1,000",roe26
+death_rate,2021,9.79,"per 1,000",roe26
+death_rate,2022,13.44,"per 1,000",roe26
+death_rate,2023,10.22,"per 1,000",roe26
+death_rate,2024,10.07,"per 1,000",roe26
+death_rate,2025,10.28,"per 1,000",roe26
+population,2020,1366725.0,persons,roe26
+population,2021,1367558.0,persons,roe26
+population,2022,1365805.0,persons,roe26
+population,2023,1367510.0,persons,roe26
+population,2024,1368333.0,persons,roe26
+population,2025,1367764.0,persons,roe26
+imf_real_gdp_growth,2021,-0.7,%,imf26120
+imf_real_gdp_growth,2022,0.9,%,imf26120
+imf_real_gdp_growth,2023,1.5,%,imf26120
+imf_real_gdp_growth,2024,2.5,%,imf26120
+imf_real_gdp_growth,2025,0.8,%,imf26120
+imf_real_gdp_growth,2026,0.8,%,imf26120
+imf_real_gdp_growth,2027,3.0,%,imf26120
+imf_real_gdp_growth,2028,3.5,%,imf26120
+imf_real_gdp_growth,2029,2.8,%,imf26120
+imf_real_gdp_growth,2030,2.1,%,imf26120
+imf_real_gdp_growth,2031,1.8,%,imf26120
+imf_reserves,2021,6880.0,US$ m,imf26120
+imf_reserves,2022,6832.0,US$ m,imf26120
+imf_reserves,2023,6256.0,US$ m,imf26120
+imf_reserves,2024,5601.0,US$ m,imf26120
+imf_reserves,2025,5369.0,US$ m,imf26120
+imf_reserves,2026,4811.0,US$ m,imf26120
+imf_reserves,2027,4347.0,US$ m,imf26120
+imf_reserves,2028,4188.0,US$ m,imf26120
+imf_reserves,2029,3887.0,US$ m,imf26120
+imf_reserves,2030,3613.0,US$ m,imf26120
+imf_reserves,2031,3363.0,US$ m,imf26120
+imf_import_cover,2021,7.5,months,imf26120
+imf_import_cover,2022,8.9,months,imf26120
+imf_import_cover,2023,7.3,months,imf26120
+imf_import_cover,2024,6.7,months,imf26120
+imf_import_cover,2025,6.1,months,imf26120
+imf_import_cover,2026,5.5,months,imf26120
+imf_import_cover,2027,4.8,months,imf26120
+imf_import_cover,2028,4.6,months,imf26120
+imf_import_cover,2029,4.2,months,imf26120
+imf_import_cover,2030,3.8,months,imf26120
+imf_import_cover,2031,3.5,months,imf26120
+imf_public_debt,2021,80.2,% of GDP,imf26120
+imf_public_debt,2022,69.9,% of GDP,imf26120
+imf_public_debt,2023,78.2,% of GDP,imf26120
+imf_public_debt,2024,81.8,% of GDP,imf26120
+imf_public_debt,2025,84.2,% of GDP,imf26120
+imf_public_debt,2026,84.1,% of GDP,imf26120
+imf_public_debt,2027,82.8,% of GDP,imf26120
+imf_public_debt,2028,80.7,% of GDP,imf26120
+imf_public_debt,2029,80.7,% of GDP,imf26120
+imf_public_debt,2030,81.2,% of GDP,imf26120
+imf_public_debt,2031,82.1,% of GDP,imf26120
+imf_govt_deposits_fincorps,2015,44876.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2016,43117.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2017,33464.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2018,33565.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2019,23472.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2020,20794.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2021,19673.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2022,15826.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2023,13016.0,TT$ m,imf26120
+imf_govt_deposits_fincorps,2024,11330.0,TT$ m,imf26120
+imf_govt_deposits_cbtt,2021,12422.0,TT$ m,imf26120
+imf_govt_deposits_cbtt,2022,9641.0,TT$ m,imf26120
+imf_govt_deposits_cbtt,2023,6939.0,TT$ m,imf26120
+imf_govt_deposits_cbtt,2024,4679.0,TT$ m,imf26120
+imf_govt_deposits_cbtt,2025,1333.0,TT$ m,imf26120
+imf_govt_deposits_depcorps,2021,18633.0,TT$ m,imf26120
+imf_govt_deposits_depcorps,2022,14798.0,TT$ m,imf26120
+imf_govt_deposits_depcorps,2023,11970.0,TT$ m,imf26120
+imf_govt_deposits_depcorps,2024,10265.0,TT$ m,imf26120
+imf_govt_deposits_depcorps,2025,5824.0,TT$ m,imf26120
+mof_public_debt,2019,100235.1,"TT$ m, fiscal year",roe26
+mof_public_debt,2020,118592.9,"TT$ m, fiscal year",roe26
+mof_public_debt,2021,126806.9,"TT$ m, fiscal year",roe26
+mof_public_debt,2022,128986.4,"TT$ m, fiscal year",roe26
+mof_public_debt,2023,136538.2,"TT$ m, fiscal year",roe26
+mof_public_debt,2024,140656.7,"TT$ m, fiscal year",roe26
+mof_public_debt,2025,146638.5,"TT$ m, fiscal year",roe26
+mof_public_debt,2026,149546.2,"TT$ m, fiscal year",roe26
+mof_public_debt_pct,2019,62.9,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2020,81.6,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2021,80.3,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2022,70.0,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2023,77.9,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2024,81.0,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2025,83.8,"% of GDP, fiscal year",roe26
+mof_public_debt_pct,2026,83.3,"% of GDP, fiscal year",roe26
+mof_debt_service,2019,7985.5,"TT$ m, fiscal year",roe26
+mof_debt_service,2020,11231.0,"TT$ m, fiscal year",roe26
+mof_debt_service,2021,9905.7,"TT$ m, fiscal year",roe26
+mof_debt_service,2022,9562.3,"TT$ m, fiscal year",roe26
+mof_debt_service,2023,15756.9,"TT$ m, fiscal year",roe26
+mof_debt_service,2024,13049.1,"TT$ m, fiscal year",roe26
+mof_debt_service,2025,12578.2,"TT$ m, fiscal year",roe26
+mof_debt_service,2026,21063.1,"TT$ m, fiscal year",roe26

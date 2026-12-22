@@ -1,0 +1,316 @@
+{
+ "bench_rate": {
+  "value": 10.8479886707413,
+  "unit": "TT$ per US$",
+  "how": "Price of a dollar that closes the 2025 gap without central bank sales, at the default settings (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_text": {
+  "value": 9.555157517208194,
+  "unit": "TT$ per US$",
+  "how": "Price of a dollar that closes the 2025 gap if no part of energy companies' local bills is fixed in TT dollars (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_move": {
+  "value": 60.23616943487888,
+  "unit": "%",
+  "how": "Rise in the price of a dollar needed to close the 2025 gap without central bank sales (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_text_move": {
+  "value": 41.13969744768382,
+  "unit": "%",
+  "how": "Rise in the price of a dollar needed to close the 2025 gap if no part of energy companies' local bills is fixed in TT dollars (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_energy": {
+  "value": -15.03684708572849,
+  "unit": "%",
+  "how": "Change in dollars sold by energy companies at the price that closes the 2025 gap (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_ten": {
+  "value": 324.02083269173863,
+  "unit": "US$ m",
+  "how": "Yearly shortfall closed by a 10% rise in the price of a dollar (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_ten_text": {
+  "value": 431.8943454190112,
+  "unit": "US$ m",
+  "how": "Yearly shortfall closed by a 10% rise in the price of a dollar if no part of energy companies' local bills is fixed in TT dollars (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_debt": {
+  "value": 24.75435501011065,
+  "unit": "TT$ bn",
+  "how": "Rise in the TT$ value of the government's external debt at the price that closes the 2025 gap (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_gap": {
+  "value": 1.4320000000000008,
+  "unit": "US$ bn",
+  "how": "Shortfall at today's price (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_queue_rate": {
+  "value": 13.680697030319998,
+  "unit": "TT$ per US$",
+  "how": "Clearing price if US$1bn a year of demand is going unmet (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "bench_alternatives": [
+  [
+   15.030618740828096,
+   "buyers cut back by 0.5% for each 1%"
+  ],
+  [
+   9.111206051789647,
+   "buyers cut back by 1.2% for each 1%"
+  ],
+  [
+   9.555157517208194,
+   "no local bills fixed in TT dollars, the textbook case"
+  ],
+  [
+   12.007902064979158,
+   "60% of local bills fixed in TT dollars"
+  ],
+  [
+   11.374005212751063,
+   "other sellers bring in 0.1% more for each 1%"
+  ],
+  [
+   10.22302142493205,
+   "other sellers bring in 0.6% more for each 1%"
+  ],
+  [
+   13.680697030319998,
+   "US$1bn a year of demand going unmet"
+  ]
+ ],
+ "sim_hold_risk": {
+  "value": 59.675,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031: everything held, 60% of promised gas a year late (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_hold_res": {
+  "value": 2.2402877809650357,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2031: everything held, 60% of promised gas a year late (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_hold_gas29": {
+  "value": 2882.3805994585937,
+  "unit": "mmcf/d",
+  "how": "Median simulated gas output, end-2029: everything held, 60% of promised gas a year late (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_hold_res29": {
+  "value": 3.3746952159147403,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2029: everything held, 60% of promised gas a year late (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_hold_central": {
+  "value": 1.4945128974911972,
+  "unit": "US$ bn",
+  "how": "Central path without random shocks, end-2031 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_all_risk": {
+  "value": 38.675,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031: every announced project on time and in full (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_all_res": {
+  "value": 3.685062814686005,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2031: every announced project on time and in full (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_all_gas29": {
+  "value": 3880.5883146447723,
+  "unit": "mmcf/d",
+  "how": "Median simulated gas output, end-2029: every announced project on time and in full (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_all_res29": {
+  "value": 4.247215296181543,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2029: every announced project on time and in full (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_vs_imf": {
+  "value": 364.3286475737759,
+  "unit": "US$ m",
+  "how": "Largest gap in any year, 2026 to 2031, between the central path with every project delivered on time and the IMF's May 2026 projection (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_move_risk": {
+  "value": 14.325,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031: a 25% rise in the price of a dollar in mid-2027 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_move_res": {
+  "value": 5.522681463743408,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2031: a 25% rise in the price of a dollar in mid-2027 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_move_gas29": {
+  "value": 2882.3805994585937,
+  "unit": "mmcf/d",
+  "how": "Median simulated gas output, end-2029: a 25% rise in the price of a dollar in mid-2027 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_move_res29": {
+  "value": 5.198247261902725,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2029: a 25% rise in the price of a dollar in mid-2027 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_power_risk": {
+  "value": 55.625,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031: 30% of the gas burned for power saved by 2030 and exported (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_power_res": {
+  "value": 2.489969048493037,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2031: 30% of the gas burned for power saved by 2030 and exported (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_power_gas29": {
+  "value": 2882.3805994585937,
+  "unit": "mmcf/d",
+  "how": "Median simulated gas output, end-2029: 30% of the gas burned for power saved by 2030 and exported (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_power_res29": {
+  "value": 3.4817014734267415,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2029: 30% of the gas burned for power saved by 2030 and exported (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_noborrow_risk": {
+  "value": 88.975,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031: no net foreign borrowing (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_noborrow_res": {
+  "value": 0,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2031: no net foreign borrowing (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_noborrow_gas29": {
+  "value": 2882.3805994585937,
+  "unit": "mmcf/d",
+  "how": "Median simulated gas output, end-2029: no net foreign borrowing (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_noborrow_res29": {
+  "value": 1.6196952159147409,
+  "unit": "US$ bn",
+  "how": "Median simulated reserves, end-2029: no net foreign borrowing (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "alternatives": [
+  [
+   56.075,
+   "old fields decline by 5% a year"
+  ],
+  [
+   65.25,
+   "old fields decline by 11% a year"
+  ],
+  [
+   51.875,
+   "projects on time"
+  ],
+  [
+   64.4,
+   "projects two years late"
+  ],
+  [
+   65.175,
+   "40% of promised gas arrives"
+  ],
+  [
+   53.65,
+   "80% of promised gas arrives"
+  ],
+  [
+   38.675,
+   "every project on time and in full"
+  ],
+  [
+   79.775,
+   "Brent settles at US$60"
+  ],
+  [
+   36.175,
+   "Brent settles at US$85"
+  ],
+  [
+   27.375,
+   "Brent stays at US$91"
+  ],
+  [
+   76.425,
+   "net borrowing of US$300m a year"
+  ],
+  [
+   37.55,
+   "net borrowing of US$800m a year"
+  ],
+  [
+   51.9,
+   "line drawn at 2.5 months of imports"
+  ],
+  [
+   66.625,
+   "line drawn at 3.5 months of imports"
+  ],
+  [
+   78.975,
+   "three months on Moody's narrower count of reserves"
+  ]
+ ],
+ "sim_brent60_risk": {
+  "value": 79.775,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031, everything held and new gas late: Brent settles at US$60 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_brent91_risk": {
+  "value": 27.375,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031, everything held and new gas late: Brent stays at its price of 22 December 2026, US$91 (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_moodys_risk": {
+  "value": 78.975,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves without gold and special drawing rights fall below three months of imports before the end of 2031, everything held and new gas late (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_fast_risk": {
+  "value": 65.25,
+  "unit": "%",
+  "how": "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031, everything held and new gas late: old fields decline by 11% a year (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ },
+ "sim_line": {
+  "value": 2.6031000000000004,
+  "unit": "US$ bn",
+  "how": "Three months of imports at US$868m a month (js/models.js, run by analysis/model_defaults.js)",
+  "src": []
+ }
+}

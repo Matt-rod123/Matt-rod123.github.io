@@ -1,0 +1,55 @@
+commodity,unit,period,value,source
+Brent crude,US$/bbl,2025Q2,68.0,cbtt_dp26
+Brent crude,US$/bbl,2025Q3,69.0,cbtt_dp26
+Brent crude,US$/bbl,2025Q4,63.6,cbtt_dp26
+Brent crude,US$/bbl,2026Q1,80.2,cbtt_dp26
+Brent crude,US$/bbl,2026Q2,103.3,cbtt_dp26
+Brent crude,US$/bbl,2026-08,91.1,cbtt_dp26
+WTI crude,US$/bbl,2025Q2,63.9,cbtt_dp26
+WTI crude,US$/bbl,2025Q3,65.0,cbtt_dp26
+WTI crude,US$/bbl,2025Q4,59.2,cbtt_dp26
+WTI crude,US$/bbl,2026Q1,72.0,cbtt_dp26
+WTI crude,US$/bbl,2026Q2,93.2,cbtt_dp26
+WTI crude,US$/bbl,2026-08,82.7,cbtt_dp26
+"LNG, Japan-Korea marker",US$/mmBtu,2025Q2,12.3,cbtt_dp26
+"LNG, Japan-Korea marker",US$/mmBtu,2025Q3,11.7,cbtt_dp26
+"LNG, Japan-Korea marker",US$/mmBtu,2025Q4,10.7,cbtt_dp26
+"LNG, Japan-Korea marker",US$/mmBtu,2026Q1,14.0,cbtt_dp26
+"LNG, Japan-Korea marker",US$/mmBtu,2026Q2,17.4,cbtt_dp26
+"LNG, Japan-Korea marker",US$/mmBtu,2026-08,22.2,cbtt_dp26
+"Gas, UK NBP",US$/mmBtu,2025Q2,11.4,cbtt_dp26
+"Gas, UK NBP",US$/mmBtu,2025Q3,10.8,cbtt_dp26
+"Gas, UK NBP",US$/mmBtu,2025Q4,10.0,cbtt_dp26
+"Gas, UK NBP",US$/mmBtu,2026Q1,13.5,cbtt_dp26
+"Gas, UK NBP",US$/mmBtu,2026Q2,15.3,cbtt_dp26
+"Gas, UK NBP",US$/mmBtu,2026-08,20.4,cbtt_dp26
+"Gas, Henry Hub",US$/mmBtu,2025Q2,3.2,cbtt_dp26
+"Gas, Henry Hub",US$/mmBtu,2025Q3,3.0,cbtt_dp26
+"Gas, Henry Hub",US$/mmBtu,2025Q4,3.7,cbtt_dp26
+"Gas, Henry Hub",US$/mmBtu,2026Q1,4.7,cbtt_dp26
+"Gas, Henry Hub",US$/mmBtu,2026Q2,3.0,cbtt_dp26
+"Gas, Henry Hub",US$/mmBtu,2026-08,2.8,cbtt_dp26
+Ammonia,US$/tonne,2025Q2,376.1,cbtt_dp26
+Ammonia,US$/tonne,2025Q3,450.6,cbtt_dp26
+Ammonia,US$/tonne,2025Q4,594.0,cbtt_dp26
+Ammonia,US$/tonne,2026Q1,583.5,cbtt_dp26
+Ammonia,US$/tonne,2026Q2,745.0,cbtt_dp26
+Ammonia,US$/tonne,2026-08,575.0,cbtt_dp26
+Urea,US$/tonne,2025Q2,420.3,cbtt_dp26
+Urea,US$/tonne,2025Q3,420.5,cbtt_dp26
+Urea,US$/tonne,2025Q4,373.3,cbtt_dp26
+Urea,US$/tonne,2026Q1,499.2,cbtt_dp26
+Urea,US$/tonne,2026Q2,549.6,cbtt_dp26
+Urea,US$/tonne,2026-08,398.1,cbtt_dp26
+Methanol,US$/tonne,2025Q2,704.7,cbtt_dp26
+Methanol,US$/tonne,2025Q3,601.3,cbtt_dp26
+Methanol,US$/tonne,2025Q4,598.0,cbtt_dp26
+Methanol,US$/tonne,2026Q1,612.2,cbtt_dp26
+Methanol,US$/tonne,2026Q2,973.8,cbtt_dp26
+Methanol,US$/tonne,2026-08,1035.5,cbtt_dp26
+Energy commodity price index,index,2025Q2,98.7,cbtt_dp26
+Energy commodity price index,index,2025Q3,100.2,cbtt_dp26
+Energy commodity price index,index,2025Q4,97.7,cbtt_dp26
+Energy commodity price index,index,2026Q1,115.5,cbtt_dp26
+Energy commodity price index,index,2026Q2,153.2,cbtt_dp26
+Energy commodity price index,index,2026-08,140.8,cbtt_dp26

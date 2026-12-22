@@ -1,0 +1,2485 @@
+{
+ "gas_2014": {
+  "value": 4070.6666666666665,
+  "unit": "mmcf/d",
+  "how": "Mean of the twelve monthly figures for 2014, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_peak_month": {
+  "value": 4403.0,
+  "unit": "mmcf/d",
+  "how": "Highest month of 2014 (February), Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_2025": {
+  "value": 2541.1200000000003,
+  "unit": "mmcf/d",
+  "how": "Mean of the twelve monthly figures for 2025, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_h126": {
+  "value": 2396.912333333333,
+  "unit": "mmcf/d",
+  "how": "Mean of January to June 2026, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_h125": {
+  "value": 2550.9266666666667,
+  "unit": "mmcf/d",
+  "how": "Mean of January to June 2025, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_fall_2014": {
+  "value": 41.117450049131996,
+  "unit": "%",
+  "how": "1 - (January-June 2026 mean / 2014 mean)",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_h1_change": {
+  "value": -6.03758372774339,
+  "unit": "%",
+  "how": "January-June 2026 mean against January-June 2025 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_q2_change": {
+  "value": -9.302387991266203,
+  "unit": "%",
+  "how": "April-June 2026 mean against April-June 2025 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_2021": {
+  "value": 2581.518416666667,
+  "unit": "mmcf/d",
+  "how": "Mean of the twelve monthly figures for 2021",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_2018": {
+  "value": 3584.29125,
+  "unit": "mmcf/d",
+  "how": "Mean of the twelve monthly figures for 2018",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_2019": {
+  "value": 3592.1198333333336,
+  "unit": "mmcf/d",
+  "how": "Mean of the twelve monthly figures for 2019",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_june26": {
+  "value": 2191.062,
+  "unit": "mmcf/d",
+  "how": "June 2026, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_lng_h126": {
+  "value": 1127.787,
+  "unit": "mmcf/d",
+  "how": "Gas used for lng, mean of January to June 2026, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_lng_2014": {
+  "value": 2179.75,
+  "unit": "mmcf/d",
+  "how": "Gas used for lng, 2014 mean, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_ammonia_h126": {
+  "value": 336.7973333333333,
+  "unit": "mmcf/d",
+  "how": "Gas used for ammonia, mean of January to June 2026, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_ammonia_2014": {
+  "value": 547.5833333333334,
+  "unit": "mmcf/d",
+  "how": "Gas used for ammonia, 2014 mean, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_methanol_h126": {
+  "value": 425.2943333333333,
+  "unit": "mmcf/d",
+  "how": "Gas used for methanol, mean of January to June 2026, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_methanol_2014": {
+  "value": 532.3333333333334,
+  "unit": "mmcf/d",
+  "how": "Gas used for methanol, 2014 mean, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_power_h126": {
+  "value": 256.699,
+  "unit": "mmcf/d",
+  "how": "Gas used for power, mean of January to June 2026, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_power_2014": {
+  "value": 301.1666666666667,
+  "unit": "mmcf/d",
+  "how": "Gas used for power, 2014 mean, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_total_h126": {
+  "value": 2239.971666666667,
+  "unit": "mmcf/d",
+  "how": "Total gas used, mean of January to June 2026, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "power_share": {
+  "value": 11.459921740081533,
+  "unit": "%",
+  "how": "Power generation as a share of all gas used, January-June 2026",
+  "src": [
+   "meei"
+  ]
+ },
+ "loss_share_lng": {
+  "value": 67.91846054683171,
+  "unit": "%",
+  "how": "Fall in gas used for LNG as a share of the fall in all gas used, 2014 to January-June 2026",
+  "src": [
+   "meei"
+  ]
+ },
+ "vol_lng_q2": {
+  "value": -1.9511057090278894,
+  "unit": "%",
+  "how": "lng output, April-June 2026 against April-June 2025, Tables 5B, 5D and 5E",
+  "src": [
+   "meei"
+  ]
+ },
+ "vol_lng_h1": {
+  "value": 2.7779745469313166,
+  "unit": "%",
+  "how": "lng output, January-June 2026 against January-June 2025, Tables 5B, 5D and 5E",
+  "src": [
+   "meei"
+  ]
+ },
+ "vol_ammonia_q2": {
+  "value": -25.894573447525882,
+  "unit": "%",
+  "how": "ammonia output, April-June 2026 against April-June 2025, Tables 5B, 5D and 5E",
+  "src": [
+   "meei"
+  ]
+ },
+ "vol_ammonia_h1": {
+  "value": -25.84445448935143,
+  "unit": "%",
+  "how": "ammonia output, January-June 2026 against January-June 2025, Tables 5B, 5D and 5E",
+  "src": [
+   "meei"
+  ]
+ },
+ "vol_methanol_q2": {
+  "value": -7.678489100544028,
+  "unit": "%",
+  "how": "methanol output, April-June 2026 against April-June 2025, Tables 5B, 5D and 5E",
+  "src": [
+   "meei"
+  ]
+ },
+ "vol_methanol_h1": {
+  "value": -4.954845473740588,
+  "unit": "%",
+  "how": "methanol output, January-June 2026 against January-June 2025, Tables 5B, 5D and 5E",
+  "src": [
+   "meei"
+  ]
+ },
+ "px_brent_q2": {
+  "value": 51.91176470588235,
+  "unit": "%",
+  "how": "Brent crude: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_jkm_q2": {
+  "value": 41.46341463414631,
+  "unit": "%",
+  "how": "LNG, Japan-Korea marker: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_nbp_q2": {
+  "value": 34.210526315789465,
+  "unit": "%",
+  "how": "Gas, UK NBP: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_ammonia_q2": {
+  "value": 98.08561552778514,
+  "unit": "%",
+  "how": "Ammonia: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_methanol_q2": {
+  "value": 38.18646232439333,
+  "unit": "%",
+  "how": "Methanol: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_urea_q2": {
+  "value": 30.763740185581725,
+  "unit": "%",
+  "how": "Urea: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_hh_q2": {
+  "value": -6.25,
+  "unit": "%",
+  "how": "Gas, Henry Hub: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "px_ecpi_q2": {
+  "value": 55.21783181357647,
+  "unit": "%",
+  "how": "Energy commodity price index: average of April-June 2026 against April-June 2025",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "brent_q2": {
+  "value": 103.3,
+  "unit": "US$/bbl",
+  "how": "Average of April to June 2026",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "erev_9m": {
+  "value": -21.344365889272964,
+  "unit": "%",
+  "how": "Government energy revenue, October 2025-June 2026 (TT$9,534.4m) against a year earlier (TT$12,121.7m)",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "erev_q2": {
+  "value": -24.075261920034208,
+  "unit": "%",
+  "how": "Government energy revenue, April-June 2026 (taxes of TT$1,766.3m plus other receipts of TT$1,074.5m = TT$2,840.8m) against April-June 2025 (TT$3,741.6m). The subtotal printed for the quarter, TT$3,502.5m, does not match its own parts, the nine-month total or the non-energy deficit, which all give TT$2,840.8m",
+  "src": [
+   "cbtt_dp26",
+   "cbtt_dp25"
+  ]
+ },
+ "etax_q2": {
+  "value": -37.79538651170981,
+  "unit": "%",
+  "how": "Taxes on energy companies alone, April-June 2026 (TT$1,766.3m) against April-June 2025 (TT$2,839.5m)",
+  "src": [
+   "cbtt_dp26",
+   "cbtt_dp25"
+  ]
+ },
+ "erev_q2_26": {
+  "value": 2840.8,
+  "unit": "TT$ m",
+  "how": "Energy taxes plus other energy receipts, April-June 2026, page 11 of the data pack; also nine months less the first two quarters, and the overall deficit less the non-energy deficit",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "erev_q2_print": {
+  "value": 3502.5,
+  "unit": "TT$ m",
+  "how": "Energy revenue subtotal for April-June 2026 as printed on page 11 of the data pack",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "erev_def_gap": {
+  "value": 578.9499999999998,
+  "unit": "TT$ m",
+  "how": "Energy revenue on the Ministry of Finance's measure less the Central Bank's, average of fiscal 2024 and 2025",
+  "src": [
+   "roe26",
+   "cbtt_dp26"
+  ]
+ },
+ "erev_last_q": {
+  "value": 6.99015,
+  "unit": "TT$ bn",
+  "how": "Full-year estimate (TT$17,103.5m), less TT$579.0m for the Ministry's wider definition, less October-June (TT$9,534.4m): what July-September 2026 must have brought in",
+  "src": [
+   "roe26",
+   "cbtt_dp26"
+  ]
+ },
+ "erev_last_q_share": {
+  "value": 42.30160579259345,
+  "unit": "%",
+  "how": "July-September 2026 as a share of fiscal 2026 energy revenue, both on the Central Bank's definition",
+  "src": [
+   "roe26",
+   "cbtt_dp26"
+  ]
+ },
+ "fxbuy_11m": {
+  "value": -7.548147956141948,
+  "unit": "%",
+  "how": "US dollars bought from the public by banks, October 2025-August 2026 against October 2024-August 2025",
+  "src": [
+   "roe26",
+   "cbtt_dp26",
+   "cbtt_dp25"
+  ]
+ },
+ "fxbuy_11m_usd": {
+  "value": 3566.7,
+  "unit": "US$ m",
+  "how": "Purchases from the public, October 2025-August 2026",
+  "src": [
+   "roe26",
+   "cbtt_dp26"
+  ]
+ },
+ "capex_9m": {
+  "value": -64.68309086921559,
+  "unit": "%",
+  "how": "Government capital spending, October 2025-June 2026 (TT$966.2m) against a year earlier (TT$2,735.8m)",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "fx_elast": {
+  "value": 0.48997281229000605,
+  "unit": "",
+  "how": "Slope of ln(US$ sold to banks by the public) on ln(exports of goods and services), 2015-2025, n = 11",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "wb"
+  ]
+ },
+ "fx_elast_se": {
+  "value": 0.10508696534707987,
+  "unit": "",
+  "how": "Standard error of that slope",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "wb"
+  ]
+ },
+ "fx_elast_r2": {
+  "value": 0.7072155308649637,
+  "unit": "",
+  "how": "R-squared of that regression",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "wb"
+  ]
+ },
+ "fx_ratio_2020": {
+  "value": 51.21269525791125,
+  "unit": "%",
+  "how": "US$ sold to banks by the public in 2020 / exports of goods and services in 2020",
+  "src": [
+   "cbtt_mpr26",
+   "wb"
+  ]
+ },
+ "fx_ratio_2022": {
+  "value": 31.441326167931987,
+  "unit": "%",
+  "how": "US$ sold to banks by the public in 2022 / exports of goods and services in 2022",
+  "src": [
+   "cbtt_mpr26",
+   "wb"
+  ]
+ },
+ "fx_ratio_2025": {
+  "value": 35.0006078605047,
+  "unit": "%",
+  "how": "US$ sold to banks by the public in 2025 / exports of goods and services in 2025",
+  "src": [
+   "cbtt_mpr26",
+   "wb"
+  ]
+ },
+ "fx_ratio_4y": {
+  "value": 36.05060531475212,
+  "unit": "%",
+  "how": "US dollars sold to banks by the public / exports of goods and services, 2022 to 2025 combined",
+  "src": [
+   "cbtt_mpr26",
+   "wb"
+  ]
+ },
+ "fx_x_2122": {
+  "value": 6.042299999999999,
+  "unit": "US$ bn",
+  "how": "Rise in exports of goods and services, 2021 to 2022",
+  "src": [
+   "wb"
+  ]
+ },
+ "fx_b_2122": {
+  "value": 1.3799000000000006,
+  "unit": "US$ bn",
+  "how": "Rise in US$ sold to banks by the public, 2021 to 2022",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "fx_sales_2015": {
+  "value": 7.3822,
+  "unit": "US$ bn",
+  "how": "US$ sold to the public by authorised dealers in 2015",
+  "src": [
+   "cbtt_mpr21"
+  ]
+ },
+ "fx_sales_2025": {
+  "value": 5.4626,
+  "unit": "US$ bn",
+  "how": "US$ sold to the public by authorised dealers in 2025",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "fx_sales_change": {
+  "value": -26.0030885102002,
+  "unit": "%",
+  "how": "US$ sold to the public, 2025 against 2015",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21"
+  ]
+ },
+ "cbtt_total": {
+  "value": 17.041,
+  "unit": "US$ bn",
+  "how": "Sum of US$ sold by the Central Bank to dealers, 2015 to 2025",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21"
+  ]
+ },
+ "cbtt_2025": {
+  "value": 1.2877,
+  "unit": "US$ bn",
+  "how": "US$ sold by the Central Bank to dealers in 2025",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "cbtt_share_2025": {
+  "value": 23.573023834803937,
+  "unit": "%",
+  "how": "Central Bank sales as a share of dealers' sales to the public, 2025",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "energy_conv_2025": {
+  "value": 2.9665216,
+  "unit": "US$ bn",
+  "how": "73.6% (energy share of purchases above US$20,000, January-April 2026) of US$4,030.6m",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "tax_to_conv": {
+  "value": 82.12686235323925,
+  "unit": "%",
+  "how": "Fiscal 2025 energy revenue at TT$6.75, divided by energy companies' estimated conversions in 2025",
+  "src": [
+   "roe26",
+   "cbtt_mpr26"
+  ]
+ },
+ "dep_total": {
+  "value": 4.046573012,
+  "unit": "US$ bn",
+  "how": "All foreign-currency deposits at commercial banks, second quarter of 2023, Table 31",
+  "src": [
+   "cbtt_eb24"
+  ]
+ },
+ "dep_big_n": {
+  "value": 980.0,
+  "unit": "accounts",
+  "how": "Accounts above US$500,000, second quarter of 2023, Table 31",
+  "src": [
+   "cbtt_eb24"
+  ]
+ },
+ "dep_big_share": {
+  "value": 66.7318811248969,
+  "unit": "%",
+  "how": "Share of foreign-currency deposits held in accounts above US$500,000",
+  "src": [
+   "cbtt_eb24"
+  ]
+ },
+ "dep_big_n_share": {
+  "value": 1.139177235054111,
+  "unit": "%",
+  "how": "Accounts above US$500,000 as a share of all foreign-currency accounts",
+  "src": [
+   "cbtt_eb24"
+  ]
+ },
+ "ca_sum": {
+  "value": 31.5219,
+  "unit": "US$ bn",
+  "how": "Sum of current-account balances, 2011 to 2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_sum": {
+  "value": 24.196900000000003,
+  "unit": "US$ bn",
+  "how": "Sum of net errors and omissions, 2011 to 2025, sign reversed",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_share": {
+  "value": 76.7621875584911,
+  "unit": "%",
+  "how": "Cumulative errors and omissions / cumulative current-account surplus, 2011 to 2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "res_loss_2010": {
+  "value": 3.809,
+  "unit": "US$ bn",
+  "how": "Reserves at end-2010 less reserves at end-2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_2022_25": {
+  "value": 4.7868,
+  "unit": "US$ bn",
+  "how": "Sum of net errors and omissions, 2022 to 2025, sign reversed (the years with revised travel imports)",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_share_2022_25": {
+  "value": 62.12669859440097,
+  "unit": "%",
+  "how": "Errors and omissions / current-account surplus, 2022 to 2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_exports": {
+  "value": 12.319831206871886,
+  "unit": "%",
+  "how": "Cumulative errors and omissions / cumulative exports of goods and services, 2011 to 2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "und_sum": {
+  "value": 5.8922740740740736,
+  "unit": "US$ bn",
+  "how": "Sum over fiscal 2021 to 2026 of: Change in net international reserves (September to September; August for 2026) less government net external financing at TT$6.75, less the 2021 SDR allocation of US$644m",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp25",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_counter": {
+  "value": 1.4095259259259265,
+  "unit": "US$ bn",
+  "how": "Reserves at September 2020 (US$7,301.8m) plus the underlying flow: where reserves would stand without borrowing, fund withdrawals and the SDR allocation",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_actual_fall": {
+  "value": 2.0141999999999998,
+  "unit": "US$ bn",
+  "how": "Actual fall in reserves, September 2020 to August 2026",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26"
+  ]
+ },
+ "ext_sum": {
+  "value": 3.2340740740740745,
+  "unit": "US$ bn",
+  "how": "Government net external financing, including fund withdrawals, fiscal 2021 to 2026, at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "res_change_26": {
+  "value": 596.7000000000007,
+  "unit": "US$ m",
+  "how": "Net international reserves, September 2025 to August 2026",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "ext_26": {
+  "value": 962.6074074074074,
+  "unit": "US$ m",
+  "how": "Government net external financing in fiscal 2026 (TT$6,497.6m at TT$6.75), including US$380m from the Heritage and Stabilisation Fund",
+  "src": [
+   "roe26"
+  ]
+ },
+ "und_26": {
+  "value": -365.9074074074067,
+  "unit": "US$ m",
+  "how": "Change in net international reserves (September to September; August for 2026) less government net external financing at TT$6.75, less the 2021 SDR allocation of US$644m, fiscal 2026",
+  "src": [
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_25": {
+  "value": -1367.0370370370376,
+  "unit": "US$ m",
+  "how": "Change in net international reserves (September to September; August for 2026) less government net external financing at TT$6.75, less the 2021 SDR allocation of US$644m, fiscal 2025",
+  "src": [
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_mx": {
+  "value": 2863.167901234568,
+  "unit": "US$ m",
+  "how": "Mean energy revenue, fiscal 2021 to 2026, at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "und_my": {
+  "value": -982.0456790123457,
+  "unit": "US$ m",
+  "how": "Mean underlying reserve flow, fiscal 2021 to 2026",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_slope": {
+  "value": 0.4336371688605775,
+  "unit": "US$ per US$",
+  "how": "Slope of the underlying reserve flow on energy revenue, fiscal 2021 to 2026, n = 6",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_slope_se": {
+  "value": 0.16182460401325505,
+  "unit": "US$ per US$",
+  "how": "Standard error of that slope",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_int": {
+  "value": -2223.6217016761852,
+  "unit": "US$ m",
+  "how": "Intercept of that regression",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_r2": {
+  "value": 0.6422391188264251,
+  "unit": "",
+  "how": "R-squared of that regression",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_sd": {
+  "value": 445.7241112396647,
+  "unit": "US$ m",
+  "how": "Residual standard deviation of that regression",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und_breakeven": {
+  "value": 5.127839265990414,
+  "unit": "US$ bn",
+  "how": "Energy revenue at which the fitted underlying flow is zero: 2,224 / 0.434",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "erev_fy26_usd": {
+  "value": 2.5338518518518516,
+  "unit": "US$ bn",
+  "how": "Fiscal 2026 energy revenue, TT$17,103.5m at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "erev_fy22_usd": {
+  "value": 4.499303703703704,
+  "unit": "US$ bn",
+  "how": "Fiscal 2022 energy revenue, TT$30,370.3m at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "und_breakeven_ex26": {
+  "value": 5.261519667707385,
+  "unit": "US$ bn",
+  "how": "Energy revenue at which the underlying change in reserves is zero, fitted without fiscal 2026",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "res_now": {
+  "value": 5.2876,
+  "unit": "US$ bn",
+  "how": "Net international reserves, end-August 2026",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "res_fall_2014": {
+  "value": 53.99366581978909,
+  "unit": "%",
+  "how": "End-August 2026 against end-2014 (US$11,493.2m)",
+  "src": [
+   "cbtt_dp26",
+   "wb"
+  ]
+ },
+ "cover_old": {
+  "value": 699.8875,
+  "unit": "US$ m a month",
+  "how": "Reserves of US$5,599.1m / 8.0 months, December 2024: the monthly import bill implied by the published cover",
+  "src": [
+   "cbtt_dp25"
+  ]
+ },
+ "cover_new": {
+  "value": 855.1874999999999,
+  "unit": "US$ m a month",
+  "how": "Reserves of US$5,473.2m / 6.4 months, January 2025",
+  "src": [
+   "cbtt_dp25"
+  ]
+ },
+ "cover_jump": {
+  "value": 22.18928042006749,
+  "unit": "%",
+  "how": "Change in the implied monthly import bill between December 2024 and January 2025",
+  "src": [
+   "cbtt_dp25"
+  ]
+ },
+ "cover_res_change": {
+  "value": -2.2485756639460064,
+  "unit": "%",
+  "how": "Change in reserves, December 2024 to January 2025",
+  "src": [
+   "cbtt_dp25"
+  ]
+ },
+ "cover_old_basis": {
+  "value": 7.554928470647068,
+  "unit": "months",
+  "how": "August 2026 reserves / the import bill implied in December 2024",
+  "src": [
+   "cbtt_dp25",
+   "cbtt_dp26"
+  ]
+ },
+ "hart_dep": {
+  "value": 24.882768324100002,
+  "unit": "US$ bn",
+  "how": "Energy depletion, World Bank estimate, summed over 2011 to 2020",
+  "src": [
+   "wb"
+  ]
+ },
+ "hart_net": {
+  "value": 18.6863403236,
+  "unit": "US$ bn",
+  "how": "Investment plus current account, less wear of fixed capital, less energy depletion, 2011 to 2020",
+  "src": [
+   "wb"
+  ]
+ },
+ "hart_net_neo": {
+  "value": -0.9018596763999991,
+  "unit": "US$ bn",
+  "how": "Investment less wear on capital plus the current account less energy used up, 2011 to 2020, with errors and omissions counted as money the country no longer has",
+  "src": [
+   "wb"
+  ]
+ },
+ "gdp_wb_fall": {
+  "value": 17.4877841866806,
+  "unit": "%",
+  "how": "Real GDP, 2025 against 2014, constant 2015 US dollars",
+  "src": [
+   "wb"
+  ]
+ },
+ "gdp_2026": {
+  "value": -2.243170193486632,
+  "unit": "%",
+  "how": "Real GDP, 2026 estimate against 2025, constant 2012 prices",
+  "src": [
+   "roe26"
+  ]
+ },
+ "gdp_2325": {
+  "value": 2.0888821296798366,
+  "unit": "%",
+  "how": "Real GDP, 2025 against 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "fb_2325": {
+  "value": 45.69508438070831,
+  "unit": "%",
+  "how": "Real output of food, beverages and tobacco, 2025 against 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "fb_2325_ttm": {
+  "value": 3352.0999999999995,
+  "unit": "TT$ m",
+  "how": "Rise in real output of food, beverages and tobacco, 2023 to 2025, 2012 prices",
+  "src": [
+   "roe26"
+  ]
+ },
+ "gdp_2325_ttm": {
+  "value": 3159.100000000006,
+  "unit": "TT$ m",
+  "how": "Rise in real GDP, 2023 to 2025, 2012 prices",
+  "src": [
+   "roe26"
+  ]
+ },
+ "fb_share_growth": {
+  "value": 106.10933493716543,
+  "unit": "%",
+  "how": "Food, beverages and tobacco's share of all growth in real GDP, 2023 to 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "gdp_ex_2325": {
+  "value": -0.13412259500118484,
+  "unit": "%",
+  "how": "Real GDP without food, beverages and tobacco, 2025 against 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "gdp_ex_2326": {
+  "value": -3.4504253701575394,
+  "unit": "%",
+  "how": "Real GDP without food, beverages and tobacco, 2026 estimate against 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "gdp_2326": {
+  "value": -0.2011452451168516,
+  "unit": "%",
+  "how": "Real GDP, 2026 estimate against 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "deficit_26": {
+  "value": 3.8976130460903877,
+  "unit": "% of GDP",
+  "how": "Fiscal 2026 deficit (TT$7,000.0m) / fiscal-year GDP (TT$179,597.1m)",
+  "src": [
+   "roe26"
+  ]
+ },
+ "debt_service_share": {
+  "value": 38.82806638511552,
+  "unit": "%",
+  "how": "Debt service (TT$21,063.1m) / total revenue (TT$54,247.1m), fiscal 2026",
+  "src": [
+   "roe26"
+  ]
+ },
+ "capex_fall": {
+  "value": -32.81320082151036,
+  "unit": "%",
+  "how": "Government capital spending, fiscal 2026 against fiscal 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "transfers_share": {
+  "value": 54.53352077077935,
+  "unit": "%",
+  "how": "Transfers and subsidies / total expenditure, fiscal 2026",
+  "src": [
+   "roe26"
+  ]
+ },
+ "state_dep_2021": {
+  "value": 12.422,
+  "unit": "TT$ bn",
+  "how": "Government deposits at the Central Bank, end-2021",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "state_dep_2025": {
+  "value": 1.333,
+  "unit": "TT$ bn",
+  "how": "Government deposits at the Central Bank, end-2025",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "state_dep_2015": {
+  "value": 44.876,
+  "unit": "TT$ bn",
+  "how": "Government claims on all financial corporations, 2015",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "state_dep_2024": {
+  "value": 11.33,
+  "unit": "TT$ bn",
+  "how": "Government claims on all financial corporations, 2024",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "arrears_gdp": {
+  "value": 12.6394023066074,
+  "unit": "% of GDP",
+  "how": "Tax refunds owed (TT$10.6bn) plus T&TEC's debt to NGC (TT$12.1bn) / fiscal 2026 GDP",
+  "src": [
+   "hansard",
+   "sur10",
+   "roe26"
+  ]
+ },
+ "tax_catchup": {
+  "value": 3046.0,
+  "unit": "TT$ m",
+  "how": "Oil-company tax receipts, fiscal 2026 less fiscal 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "rep_now": {
+  "value": 65.76956517394042,
+  "unit": "% of index weight",
+  "how": "Weight of industries whose year-on-year growth equals the previous quarter's to within 0.005 percentage points, first quarter of 2026",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "rep_2013": {
+  "value": 3.564421081385394,
+  "unit": "% of index weight",
+  "how": "Weight of industries whose year-on-year growth equals the previous quarter's to within 0.005 percentage points, mean of the second to fourth quarters of 2013",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "rep_1319": {
+  "value": 4.597214865745691,
+  "unit": "% of index weight",
+  "how": "Weight of industries whose year-on-year growth equals the previous quarter's to within 0.005 percentage points, mean of 2013 to 2019",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "rep5_now": {
+  "value": 56.25356025703807,
+  "unit": "% of index weight",
+  "how": "Weight of industries that have repeated the same growth rate for five quarters or more, first quarter of 2026",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "rep5_n": {
+  "value": 16.0,
+  "unit": "industries",
+  "how": "Number of the 44 industries that have repeated the same growth rate for five quarters or more",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "idp_n": {
+  "value": 44.0,
+  "unit": "industries",
+  "how": "Lowest-level industries in the Index of Domestic Production",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "tobacco_run": {
+  "value": 24.0,
+  "unit": "quarters",
+  "how": "Consecutive quarters in which tobacco output is recorded as falling exactly 20.00% year on year",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "alc_index": {
+  "value": 5.644480565211137,
+  "unit": "times",
+  "how": "Index of alcoholic drinks output, 2025 mean / 2012 mean",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "fruit_index": {
+  "value": 23.162906912278874,
+  "unit": "times",
+  "how": "Index of fruit and vegetable processing, 2025 mean / 2012 mean",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "alc_hours": {
+  "value": -28.58556196414812,
+  "unit": "%",
+  "how": "Index of hours worked in alcoholic drinks, 2025 against 2023",
+  "src": [
+   "cso_hours"
+  ]
+ },
+ "alc_output": {
+  "value": 65.66579041642208,
+  "unit": "%",
+  "how": "Index of alcoholic drinks output, 2025 against 2023",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "fb_fit_r2": {
+  "value": 0.998256678317648,
+  "unit": "",
+  "how": "R-squared of quarterly food, beverages and tobacco GDP rebuilt from ten production sub-indices (non-negative least squares), 2012Q1-2026Q1, n = 57",
+  "src": [
+   "cso_gdp",
+   "cso_idp"
+  ]
+ },
+ "fb_fit_max": {
+  "value": 6.376321487925463,
+  "unit": "%",
+  "how": "Largest quarterly error of that reconstruction",
+  "src": [
+   "cso_gdp",
+   "cso_idp"
+  ]
+ },
+ "fb_from_alc": {
+  "value": 68.18455271377621,
+  "unit": "%",
+  "how": "Share of the rebuilt 2023-2025 rise that comes from the alcoholic drinks index",
+  "src": [
+   "cso_gdp",
+   "cso_idp"
+  ]
+ },
+ "fb_from_fruit": {
+  "value": 35.349472711504944,
+  "unit": "%",
+  "how": "Share of the rebuilt 2023-2025 rise that comes from the fruit and vegetable processing index",
+  "src": [
+   "cso_gdp",
+   "cso_idp"
+  ]
+ },
+ "fb_deflator": {
+  "value": -17.692436646248243,
+  "unit": "%",
+  "how": "Current-price / constant-price output of food, beverages and tobacco, 2025 against 2023: the price fall the accounts imply",
+  "src": [
+   "cso_gdp"
+  ]
+ },
+ "fb_nominal": {
+  "value": 19.909243585940708,
+  "unit": "%",
+  "how": "Food, beverages and tobacco output at current prices, 2025 against 2023",
+  "src": [
+   "cso_gdp"
+  ]
+ },
+ "excise_2325": {
+  "value": -13.38223308883456,
+  "unit": "%",
+  "how": "Excise duty receipts, fiscal 2025 against fiscal 2023, before the October 2025 rate rise",
+  "src": [
+   "roe26"
+  ]
+ },
+ "fb_exports": {
+  "value": 13.536261564767283,
+  "unit": "%",
+  "how": "Customs exports of food, live animals, beverages and tobacco (SITC 0 and 1), 2025 against 2023, TT$",
+  "src": [
+   "cso_trade"
+  ]
+ },
+ "fb_exports_rise": {
+  "value": 478.1652346999999,
+  "unit": "TT$ m",
+  "how": "Rise in customs exports of food, beverages and tobacco, 2023 to 2025, current TT$",
+  "src": [
+   "cso_trade"
+  ]
+ },
+ "ang_rev": {
+  "value": 5.814944597026228,
+  "unit": "%",
+  "how": "Angostura Holdings group revenue, 2025 (TT$1,117.3m) against 2023 (TT$1,055.9m)",
+  "src": [
+   "ang25"
+  ]
+ },
+ "q126": {
+  "value": -1.817368884538939,
+  "unit": "%",
+  "how": "Real GDP at producer prices, first quarter of 2026 against a year earlier",
+  "src": [
+   "cso_gdp"
+  ]
+ },
+ "q126_ex": {
+  "value": -3.4249453476509095,
+  "unit": "%",
+  "how": "Real GDP without food, beverages and tobacco, first quarter of 2026 against first quarter of 2025",
+  "src": [
+   "cso_gdp"
+  ]
+ },
+ "ppi_never": {
+  "value": 14.5,
+  "unit": "% of index weight",
+  "how": "Weight of the 4 producer price lines whose index is identical in every quarter from 2000 to the second quarter of 2026",
+  "src": [
+   "cso_ppi"
+  ]
+ },
+ "ppi_never_n": {
+  "value": 4.0,
+  "unit": "lines",
+  "how": "Number of producer price lines whose index is identical in every quarter from 2000 to the second quarter of 2026",
+  "src": [
+   "cso_ppi"
+  ]
+ },
+ "ppi_2013": {
+  "value": 37.5,
+  "unit": "% of index weight",
+  "how": "Weight of the 10 producer price lines that have not changed since the first quarter of 2013 or earlier",
+  "src": [
+   "cso_ppi"
+  ]
+ },
+ "ppi_2013_n": {
+  "value": 10.0,
+  "unit": "lines",
+  "how": "Number of producer price lines that have not changed since the first quarter of 2013 or earlier",
+  "src": [
+   "cso_ppi"
+  ]
+ },
+ "ppi_n": {
+  "value": 32.0,
+  "unit": "lines",
+  "how": "Producer price lines published, group totals left out",
+  "src": [
+   "cso_ppi"
+  ]
+ },
+ "age_spread": {
+  "value": 0.0005393102719963849,
+  "unit": "basis points",
+  "how": "Largest gap in any year from 2012 to 2025 between the fastest- and slowest-growing of the 17 age bands",
+  "src": [
+   "cso_pop"
+  ]
+ },
+ "off65_2011": {
+  "value": 8.96259767367786,
+  "unit": "%",
+  "how": "Share aged 65 and over in the official estimate, 2011",
+  "src": [
+   "cso_pop"
+  ]
+ },
+ "off65_2025": {
+  "value": 8.962597714225554,
+  "unit": "%",
+  "how": "Share aged 65 and over in the official estimate, 2025",
+  "src": [
+   "cso_pop"
+  ]
+ },
+ "off65_n": {
+  "value": 122587.185,
+  "unit": "people",
+  "how": "People aged 65 and over in the official estimate, 2025",
+  "src": [
+   "cso_pop"
+  ]
+ },
+ "un65_2025": {
+  "value": 12.9255,
+  "unit": "%",
+  "how": "Share aged 65 and over, United Nations estimate carried by the World Bank, 2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "lfs65_2014": {
+  "value": 143400,
+  "unit": "people",
+  "how": "People aged 65 and over in the Labour Force Survey, 2014",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "lfs65_2025": {
+  "value": 220500,
+  "unit": "people",
+  "how": "People aged 65 and over in the Labour Force Survey, 2025",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "lfs65_gap": {
+  "value": 97912.815,
+  "unit": "people",
+  "how": "Labour Force Survey count less the population estimate, aged 65 and over, 2025: same office, same year",
+  "src": [
+   "cso_lfs",
+   "cso_pop"
+  ]
+ },
+ "jobs_lost": {
+  "value": 70600,
+  "unit": "jobs",
+  "how": "Persons with jobs, 2014 less 2025",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "jobs_lost_pct": {
+  "value": -11.08668341708543,
+  "unit": "%",
+  "how": "Persons with jobs, 2025 against 2014",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "unemp_2014": {
+  "value": 3.2948679016094746,
+  "unit": "%",
+  "how": "Unemployment rate, 2014",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "unemp_2025": {
+  "value": 4.454192677577189,
+  "unit": "%",
+  "how": "Unemployment rate, 2025",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "part_2014": {
+  "value": 61.93342110212526,
+  "unit": "%",
+  "how": "Labour force participation rate, 2014",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "part_2025": {
+  "value": 54.79844674556213,
+  "unit": "%",
+  "how": "Labour force participation rate, 2025",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "part_ageing": {
+  "value": 5.946874539262318,
+  "unit": "points",
+  "how": "Part of the 2014-2025 fall in participation due to the changing age mix (midpoint shift-share over 11 age bands)",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "part_within": {
+  "value": 1.2218343759856396,
+  "unit": "points",
+  "how": "Part of the fall due to lower participation within age bands",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "part_ageing_share": {
+  "value": 82.95600518265182,
+  "unit": "%",
+  "how": "Share of the fall in participation explained by age mix",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "cohort_young": {
+  "value": -12.966734555329262,
+  "unit": "%",
+  "how": "People aged 15-29 in 2013-15 compared with people aged 25-39 in 2023-25: the same birth cohorts ten years on, three-year means",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "cohort_young_n": {
+  "value": 38200.0,
+  "unit": "people",
+  "how": "Missing members of those cohorts",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "cohort_mid": {
+  "value": -5.360634993673063,
+  "unit": "%",
+  "how": "People aged 30-44 in 2013-15 compared with people aged 40-54 in 2023-25",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "births_2020": {
+  "value": 15731.00475,
+  "unit": "births",
+  "how": "Birth rate of 11.51 per 1,000 x mid-year population",
+  "src": [
+   "roe26"
+  ]
+ },
+ "births_2025": {
+  "value": 10901.07908,
+  "unit": "births",
+  "how": "Provisional birth rate of 7.97 per 1,000 x mid-year population",
+  "src": [
+   "roe26"
+  ]
+ },
+ "births_fall": {
+  "value": 30.70322428069956,
+  "unit": "%",
+  "how": "Implied births, 2025 against 2020",
+  "src": [
+   "roe26"
+  ]
+ },
+ "natural_2025": {
+  "value": -3159.5348400000003,
+  "unit": "people",
+  "how": "Implied births less implied deaths, 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "implied_mig": {
+  "value": 10402.63191,
+  "unit": "people",
+  "how": "Official population change, 2020 to 2025, less births minus deaths over 2021 to 2025: net immigration the official estimate must be assuming",
+  "src": [
+   "roe26"
+  ]
+ },
+ "natural_sum": {
+  "value": -9363.63191,
+  "unit": "people",
+  "how": "Implied births less deaths, 2021 to 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "nis_gap": {
+  "value": 1627.1999999999998,
+  "unit": "TT$ m",
+  "how": "National Insurance benefits (TT$6,628.0m) less contributions (TT$5,000.8m), fiscal 2025",
+  "src": [
+   "nis26"
+  ]
+ },
+ "nis_ratio": {
+  "value": 2.053150544811505,
+  "unit": "contributors per beneficiary",
+  "how": "473,707 contributors / 230,722 beneficiaries",
+  "src": [
+   "nis26"
+  ]
+ },
+ "weo_bias_1": {
+  "value": 3.0426363636363636,
+  "unit": "points",
+  "how": "Mean of (forecast less outturn) for growth 1 year(s) ahead, all April and October vintages from 2008",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "weo_bias_3": {
+  "value": 2.9677857142857142,
+  "unit": "points",
+  "how": "Mean of (forecast less outturn) for growth 3 year(s) ahead, all April and October vintages from 2008",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "weo_bias_5": {
+  "value": 2.765,
+  "unit": "points",
+  "how": "Mean of (forecast less outturn) for growth 5 year(s) ahead, all April and October vintages from 2008",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "weo_over": {
+  "value": 75.57251908396947,
+  "unit": "%",
+  "how": "Share of all forecasts one to five years ahead that were above the outturn, leaving out 2020",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "weo_n": {
+  "value": 131.0,
+  "unit": "forecasts",
+  "how": "Number of forecasts in that test",
+  "src": [
+   "weo_2025_04"
+  ]
+ },
+ "weo15_fc": {
+  "value": 10.255700806983814,
+  "unit": "%",
+  "how": "Cumulative growth 2015-2020 forecast in April 2015",
+  "src": [
+   "weo_2025_04"
+  ]
+ },
+ "weo15_19_fc": {
+  "value": 8.073692946396083,
+  "unit": "%",
+  "how": "Cumulative growth 2015-2019 forecast in April 2015",
+  "src": [
+   "weo_2025_04"
+  ]
+ },
+ "weo15_19_act": {
+  "value": -12.817742413420286,
+  "unit": "%",
+  "how": "Cumulative growth 2015-2019 as now recorded",
+  "src": [
+   "weo_2025_04"
+  ]
+ },
+ "weo15_act": {
+  "value": -20.57957880635347,
+  "unit": "%",
+  "how": "Cumulative growth 2015-2020 as now recorded",
+  "src": [
+   "weo_2025_04"
+  ]
+ },
+ "gas_promise_miss": {
+  "value": 37.644482689210946,
+  "unit": "%",
+  "how": "2021 output against the 4.14 bcf/d projected to Parliament in the 2018-19 budget debate",
+  "src": [
+   "enow18",
+   "meei"
+  ]
+ },
+ "stack": {
+  "value": 2047.0,
+  "unit": "mmcf/d",
+  "how": "Sum of the peak rates of the seven named projects not yet producing (midpoint of 100-130 for Aphrodite)",
+  "src": [
+   "hansard"
+  ]
+ },
+ "stack_ratio": {
+  "value": 85.40153811772007,
+  "unit": "%",
+  "how": "Promised peak additions / January-June 2026 output",
+  "src": [
+   "hansard",
+   "meei"
+  ]
+ },
+ "mcf_lng": {
+  "value": 7.037075540002327,
+  "unit": "US$ per mcf",
+  "how": "2025 gas exports (US$2,867.3m) / gas delivered to LNG in 2025",
+  "src": [
+   "roe26",
+   "meei"
+  ]
+ },
+ "mcf_pet": {
+  "value": 10.140120918663499,
+  "unit": "US$ per mcf",
+  "how": "2025 petrochemical exports (US$3,326.7m) / gas delivered to ammonia, methanol and derivatives in 2025",
+  "src": [
+   "roe26",
+   "meei"
+  ]
+ },
+ "power_forgone": {
+  "value": 676.0382010657056,
+  "unit": "US$ m a year",
+  "how": "Gas burned for power in 2025 x what the same gas earned as LNG",
+  "src": [
+   "roe26",
+   "meei"
+  ]
+ },
+ "power_vs_cbtt": {
+  "value": 52.499666154050296,
+  "unit": "%",
+  "how": "What the gas burned for electricity in 2025 would have earned as LNG / the Central Bank's dollar sales in 2025",
+  "src": [
+   "roe26",
+   "meei",
+   "cbtt_mpr26"
+  ]
+ },
+ "sur_households": {
+  "value": 77.07727173657737,
+  "unit": "%",
+  "how": "364,251 accounts at or below 2,000 kWh / 472,579 residential accounts",
+  "src": [
+   "sur10"
+  ]
+ },
+ "fx_pass_2122": {
+  "value": 22.837330155735412,
+  "unit": "cents per dollar",
+  "how": "Rise in US$ sold to banks / rise in exports, 2021 to 2022",
+  "src": [
+   "cbtt_mpr26",
+   "wb"
+  ]
+ },
+ "fx_gap_2025": {
+  "value": 1.4320000000000004,
+  "unit": "US$ bn",
+  "how": "US$ sold to the public less US$ bought from the public, 2025",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "tt_fixed_floor": {
+  "value": 0.17873137646760753,
+  "unit": "share",
+  "how": "1 - (energy revenue / energy companies' conversions): the part of their local bill that is not tax",
+  "src": [
+   "roe26",
+   "cbtt_mpr26"
+  ]
+ },
+ "neo_neg": {
+  "value": 14.0,
+  "unit": "years",
+  "how": "Years from 2011 to 2025 in which net errors and omissions were negative, out of 15",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_sign_p": {
+  "value": 0.048828125,
+  "unit": "%",
+  "how": "Chance of 14 or more negatives in 15 fair coin tosses: 16 / 32,768",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_share_min": {
+  "value": 41.40480591497227,
+  "unit": "%",
+  "how": "Lowest value of cumulative errors / cumulative surplus to 2025 across start years 2005 to 2021",
+  "src": [
+   "wb"
+  ]
+ },
+ "neo_share_max": {
+  "value": 100.89855686321968,
+  "unit": "%",
+  "how": "Highest value of the same ratio across start years 2005 to 2021",
+  "src": [
+   "wb"
+  ]
+ },
+ "cover_def": {
+  "value": 1.4201139468843191,
+  "unit": "months",
+  "how": "January 2025 reserves on the December 2024 import bill (7.8 months) less the published 6.4 months",
+  "src": [
+   "cbtt_dp25"
+  ]
+ },
+ "cover_def_share": {
+  "value": 88.75712168026995,
+  "unit": "%",
+  "how": "Fall in import cover not explained by the change in reserves / the published fall from 8.0 to 6.4 months",
+  "src": [
+   "cbtt_dp25"
+  ]
+ },
+ "refund_per_bn": {
+  "value": 148.14814814814815,
+  "unit": "US$ m",
+  "how": "TT$1bn at TT$6.75",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "refund_usd": {
+  "value": 1.5703703703703704,
+  "unit": "US$ bn",
+  "how": "Tax refunds owed (TT$10.6bn) at TT$6.75",
+  "src": [
+   "hansard"
+  ]
+ },
+ "refund_share": {
+  "value": 38.961206033106,
+  "unit": "%",
+  "how": "Refunds owed in US$ / US$ bought by banks from the public in 2025",
+  "src": [
+   "hansard",
+   "cbtt_mpr26"
+  ]
+ },
+ "furn_now": {
+  "value": 17959297.147215,
+  "unit": "index, 1995 = 100",
+  "how": "Output index for metal furniture, first quarter of 2026",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "furn_2019": {
+  "value": 3540.692063,
+  "unit": "index, 1995 = 100",
+  "how": "Output index for metal furniture, first quarter of 2019",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "furn_ratio": {
+  "value": 5072.256165648654,
+  "unit": "times",
+  "how": "Metal furniture output, first quarter of 2026 / first quarter of 2019",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "furn_hours": {
+  "value": -5.366627916832023,
+  "unit": "%",
+  "how": "Hours worked in metal furniture, first quarter of 2026 against first quarter of 2019",
+  "src": [
+   "cso_hours"
+  ]
+ },
+ "cut_lng": {
+  "value": 48.26071797224453,
+  "unit": "%",
+  "how": "Fall in gas used for lng, 2014 mean to January-June 2026 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "cut_ammonia": {
+  "value": 38.49386699132553,
+  "unit": "%",
+  "how": "Fall in gas used for ammonia, 2014 mean to January-June 2026 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "cut_methanol": {
+  "value": 20.107514088916723,
+  "unit": "%",
+  "how": "Fall in gas used for methanol, 2014 mean to January-June 2026 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "cut_power": {
+  "value": 14.765135583840616,
+  "unit": "%",
+  "how": "Fall in gas used for power, 2014 mean to January-June 2026 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "gas_lost": {
+  "value": 1673.7543333333333,
+  "unit": "mmcf/d",
+  "how": "2014 mean less January-June 2026 mean",
+  "src": [
+   "meei"
+  ]
+ },
+ "sur_mult_low": {
+  "value": 3.0420420420420418,
+  "unit": "times",
+  "how": "(TT$0.37 plus 12.5% VAT plus the TT$0.85 surcharge) / (TT$0.37 plus VAT)",
+  "src": [
+   "ttecsur",
+   "sur10"
+  ]
+ },
+ "sur_mult_high": {
+  "value": 5.0840840840840835,
+  "unit": "times",
+  "how": "(TT$0.37 plus 12.5% VAT plus the TT$1.70 surcharge) / (TT$0.37 plus VAT)",
+  "src": [
+   "ttecsur",
+   "sur10"
+  ]
+ },
+ "imf_rev27": {
+  "value": 22.0632,
+  "unit": "TT$ bn",
+  "how": "IMF projection for 2027, May 2026: 11.6% of GDP of TT$190.2bn",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "imf_def_gap": {
+  "value": 1.0826000000000005,
+  "unit": "TT$ bn",
+  "how": "Mean gap between the IMF's and the Ministry of Finance's measure of energy revenue, fiscal 2024 to 2026",
+  "src": [
+   "imf26120",
+   "roe26"
+  ]
+ },
+ "imf_vs_budget": {
+  "value": 7.708199999999998,
+  "unit": "TT$ bn",
+  "how": "IMF projection for 2027 less the budget's oil revenue for fiscal 2027 (TT$14.355bn)",
+  "src": [
+   "imf26120",
+   "hansard"
+  ]
+ },
+ "kappa": {
+  "value": 2.3146400448598943,
+  "unit": "",
+  "how": "Slope of ln(energy revenue / gas output) on ln(Brent), fiscal 2021 to 2026, n = 6 (fiscal 2026 price and gas: October to June)",
+  "src": [
+   "roe26",
+   "meei"
+  ]
+ },
+ "kappa_se": {
+  "value": 0.6943735714157421,
+  "unit": "",
+  "how": "Standard error of that slope",
+  "src": [
+   "roe26",
+   "meei"
+  ]
+ },
+ "kappa_r2": {
+  "value": 0.7353044561894728,
+  "unit": "",
+  "how": "R-squared of that regression",
+  "src": [
+   "roe26",
+   "meei"
+  ]
+ },
+ "month_imports": {
+  "value": 867.72131147541,
+  "unit": "US$ m a month",
+  "how": "August 2026 net official reserves (US$5,293.1m) / published cover (6.1 months)",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "fxdep_vs_res": {
+  "value": 81.32233905741735,
+  "unit": "%",
+  "how": "Foreign-currency deposits at banks (US$4.3bn, May 2026) / net international reserves (August 2026)",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "r_gas": {
+  "value": -0.039157085787156494,
+  "unit": "correlation",
+  "how": "Real GDP growth with growth in gas output, 2017 to 2025 without 2020, n = 8",
+  "src": [
+   "wb",
+   "meei"
+  ]
+ },
+ "r_oil": {
+  "value": -0.3332732770104339,
+  "unit": "correlation",
+  "how": "Real GDP growth with the change in Brent, 2017 to 2025 without 2020, n = 8",
+  "src": [
+   "wb",
+   "eia"
+  ]
+ },
+ "jam_res_2014": {
+  "value": 2.473,
+  "unit": "US$ bn",
+  "how": "Jamaica, total reserves, end-2014",
+  "src": [
+   "wb"
+  ]
+ },
+ "jam_res_2025": {
+  "value": 6.3031999999999995,
+  "unit": "US$ bn",
+  "how": "Jamaica, total reserves, end-2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "tto_res_2014": {
+  "value": 11.4932,
+  "unit": "US$ bn",
+  "how": "Trinidad and Tobago, total reserves, end-2014",
+  "src": [
+   "wb"
+  ]
+ },
+ "tto_res_2025": {
+  "value": 5.372,
+  "unit": "US$ bn",
+  "how": "Trinidad and Tobago, total reserves, end-2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "jam_res_gain": {
+  "value": 3.8021,
+  "unit": "US$ bn",
+  "how": "Jamaica, total reserves, end-2025 less end-2010",
+  "src": [
+   "wb"
+  ]
+ },
+ "jam_ca_sum": {
+  "value": -5.9388000000000005,
+  "unit": "US$ bn",
+  "how": "Jamaica, sum of current-account balances, 2011 to 2025",
+  "src": [
+   "wb"
+  ]
+ },
+ "jam_fx": {
+  "value": 43.41471769377425,
+  "unit": "%",
+  "how": "Jamaican dollars per US dollar, 2025 average against 2014 average",
+  "src": [
+   "wb"
+  ]
+ },
+ "tto_fx": {
+  "value": 5.30027616982105,
+  "unit": "%",
+  "how": "TT dollars per US dollar, 2025 average against 2014 average",
+  "src": [
+   "wb"
+  ]
+ },
+ "jam_gdp": {
+  "value": 16.97241518850745,
+  "unit": "%",
+  "how": "Jamaica, real GDP, 2025 against 2014, constant 2015 US dollars",
+  "src": [
+   "wb"
+  ]
+ },
+ "gdp_flat_2325": {
+  "value": -0.12761680574473466,
+  "unit": "%",
+  "how": "Real GDP, 2025 against 2023, with food, beverages and tobacco held at its 2023 level",
+  "src": [
+   "roe26"
+  ]
+ },
+ "gdp_flat_2326": {
+  "value": -3.2830580425036726,
+  "unit": "%",
+  "how": "Real GDP, 2026 estimate against 2023, with food, beverages and tobacco held at its 2023 level",
+  "src": [
+   "roe26"
+  ]
+ },
+ "fb_2326": {
+  "value": 63.536355952997624,
+  "unit": "%",
+  "how": "Real output of food, beverages and tobacco, 2026 estimate against 2023",
+  "src": [
+   "roe26"
+  ]
+ },
+ "lfs65_share": {
+  "value": 16.121202195700427,
+  "unit": "%",
+  "how": "People aged 65 and over in the Labour Force Survey, 2025 / official mid-year population of 1,367,764",
+  "src": [
+   "cso_lfs",
+   "cso_pop"
+  ]
+ },
+ "un65_2011": {
+  "value": 6.504,
+  "unit": "%",
+  "how": "Share aged 65 and over, United Nations estimate carried by the World Bank, 2011",
+  "src": [
+   "wb"
+  ]
+ },
+ "scg_ratio": {
+  "value": 100.6573403247656,
+  "unit": "%",
+  "how": "Recipients of the Senior Citizens Grant (123,393) / people aged 65 and over in the official estimate",
+  "src": [
+   "hansard",
+   "cso_pop"
+  ]
+ },
+ "cpi_util_same": {
+  "value": 30.0,
+  "unit": "months",
+  "how": "Consecutive months, January 2024 to June 2026, in which the water, electricity, gas and fuels section of the price index reads 100.7",
+  "src": [
+   "cso_cpi"
+  ]
+ },
+ "imf_gap_net": {
+  "value": 6.625599999999998,
+  "unit": "TT$ bn",
+  "how": "IMF projection for 2027 less the budget estimate, less the usual difference in definition",
+  "src": [
+   "imf26120",
+   "hansard",
+   "roe26"
+  ]
+ },
+ "imf_gap_gdp": {
+  "value": 3.4834910620399566,
+  "unit": "% of GDP",
+  "how": "IMF projection of 2027 energy revenue less the budget estimate and the usual difference in definition / the IMF's GDP projection for 2027 (TT$190.2bn)",
+  "src": [
+   "imf26120",
+   "hansard",
+   "roe26"
+  ]
+ },
+ "reserves_erev_fy27": {
+  "value": 2.1266666666666665,
+  "unit": "US$ bn",
+  "how": "Budget oil revenue for fiscal 2027 (TT$14.355bn) at TT$6.75",
+  "src": [
+   "hansard"
+  ]
+ },
+ "erev_fy26_growth": {
+  "value": 4.003624179846899,
+  "unit": "%",
+  "how": "Energy revenue, fiscal 2026 estimate (TT$17,103.5m) against fiscal 2025 (TT$16,445.1m)",
+  "src": [
+   "roe26"
+  ]
+ },
+ "part_fall": {
+  "value": 7.134974356563127,
+  "unit": "points",
+  "how": "Participation rate, 2014 less 2025",
+  "src": [
+   "cso_lfs"
+  ]
+ },
+ "weo_bias_1x": {
+  "value": 2.568483870967742,
+  "unit": "points",
+  "how": "Mean of (forecast less outturn) for growth 1 year(s) ahead, all April and October vintages from 2008, leaving out 2020",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "weo_bias_3x": {
+  "value": 2.3326153846153845,
+  "unit": "points",
+  "how": "Mean of (forecast less outturn) for growth 3 year(s) ahead, all April and October vintages from 2008, leaving out 2020",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "weo_bias_5x": {
+  "value": 2.035727272727273,
+  "unit": "points",
+  "how": "Mean of (forecast less outturn) for growth 5 year(s) ahead, all April and October vintages from 2008, leaving out 2020",
+  "src": [
+   "weo_2025_04",
+   "imf26120"
+  ]
+ },
+ "queue_step": {
+  "value": 1000.0,
+  "unit": "US$ m a year",
+  "how": "Hidden demand assumed in the example",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "alc_cpi": {
+  "value": 21.226053639846732,
+  "unit": "%",
+  "how": "Consumer price index for alcoholic beverages and tobacco, November 2025 (158.2) against October 2025 (130.5)",
+  "src": [
+   "cso_cpi"
+  ]
+ },
+ "cbtt_mfg_avg": {
+  "value": -0.35000000000000003,
+  "unit": "%",
+  "how": "Mean year-on-year change in the Central Bank's manufacturing activity index over 8 quarters, third quarter of 2024 to second quarter of 2026",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "cbtt_q126": {
+  "value": -3.6,
+  "unit": "%",
+  "how": "Central Bank activity index, all sectors, first quarter of 2026, year on year",
+  "src": [
+   "cbtt_dp26"
+  ]
+ },
+ "rep_mfg_now": {
+  "value": 38.89010268734979,
+  "unit": "% of manufacturing weight",
+  "how": "Weight of the 36 manufacturing industries (energy, electricity and water left out) whose year-on-year growth rate in the first quarter of 2026 equals the previous quarter's to within 0.005 percentage points / their total weight of 274.6",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "rep5_mfg": {
+  "value": 34.59325613575122,
+  "unit": "% of manufacturing weight",
+  "how": "Weight of manufacturing industries that have repeated the same growth rate for five quarters or longer, first quarter of 2026 / weight of all 36 manufacturing industries (energy, electricity and water left out)",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "rep_mfg_1319": {
+  "value": 14.026115548218819,
+  "unit": "% of manufacturing weight",
+  "how": "Weight of manufacturing industries whose growth rate equals the previous quarter's / weight of all 36 manufacturing industries, average of the quarters from the second of 2013 to the end of 2019",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "alc_rate": {
+  "value": 18.39,
+  "unit": "%",
+  "how": "Year-on-year growth recorded for alcoholic drinks in each quarter from 2024Q1 to 2025Q1",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "alc_rate_n": {
+  "value": 5.0,
+  "unit": "quarters",
+  "how": "Number of consecutive quarters with that rate",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "alc_next": {
+  "value": 48.71,
+  "unit": "%",
+  "how": "Year-on-year growth recorded for alcoholic drinks in the second quarter of 2025",
+  "src": [
+   "cso_idp"
+  ]
+ },
+ "move25_debt": {
+  "value": 10.273875,
+  "unit": "TT$ bn",
+  "how": "25% of external public debt of TT$41,095.5m",
+  "src": [
+   "roe26"
+  ]
+ },
+ "move25_debt_gdp": {
+  "value": 5.720512747700269,
+  "unit": "% of GDP",
+  "how": "25% of external public debt / fiscal 2026 GDP (TT$179,597.1m)",
+  "src": [
+   "roe26"
+  ]
+ },
+ "move25_imports": {
+  "value": 16.19544375,
+  "unit": "TT$ bn",
+  "how": "25% of 2025 imports of goods and services (US$9,597m) at TT$6.75",
+  "src": [
+   "wb"
+  ]
+ },
+ "fx_buy_2025": {
+  "value": 4030.6,
+  "unit": "US$ m",
+  "how": "US$ sold to banks by the public in 2025",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "fx_sell_2025": {
+  "value": 5462.6,
+  "unit": "US$ m",
+  "how": "US$ sold to the public by authorised dealers in 2025",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "fx_buy_2023": {
+  "value": 4614.6,
+  "unit": "US$ m",
+  "how": "US$ sold to banks by the public in 2023",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "phi_crit": {
+  "value": 10.76086956521739,
+  "unit": "%",
+  "how": "(1 - energy companies' share of supply) x response of other sellers / energy companies' share = 0.264 x 0.3 / 0.736: the fixed share of local bills above which total supply falls when the dollar gets dearer",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "fx_sales_yoy": {
+  "value": -7.4041427941824445,
+  "unit": "%",
+  "how": "US$ sold to the public by authorised dealers, 2025 against 2024",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "moodys_room": {
+  "value": 0.5,
+  "unit": "US$ bn",
+  "how": "Reserves as Moody's counts them in October 2026 (US$4.0bn) less the level it names as pressure on its rating (US$3.5bn)",
+  "src": [
+   "moodys_dec",
+   "roe26"
+  ]
+ },
+ "ext_avg": {
+  "value": 539.0123456790124,
+  "unit": "US$ m a year",
+  "how": "Government net external financing, including fund withdrawals, average of fiscal 2021 to 2026, at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "cpi_util": {
+  "value": 100.7,
+  "unit": "Jan 2015 = 100",
+  "how": "Water, electricity, gas and fuels section of the retail price index, June 2026",
+  "src": [
+   "cso_cpi"
+  ]
+ },
+ "imf_erev25": {
+  "value": 17.321,
+  "unit": "TT$ bn",
+  "how": "Energy revenue in fiscal 2025 on the IMF's wider definition",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "weo_sets": {
+  "value": 34.0,
+  "unit": "sets",
+  "how": "April and October forecasts read, April 2008 to April 2025; October 2011 was not available",
+  "src": [
+   "weo_2025_04"
+  ]
+ },
+ "gas_ex_eog": {
+  "value": -11.030455385221261,
+  "unit": "%",
+  "how": "Gas output of every company except EOG, January-June 2026 against January-June 2025, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_lng_yoy": {
+  "value": 3.5067546783013492,
+  "unit": "%",
+  "how": "Gas used for lng, January-June 2026 against January-June 2025, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "use_ammonia_yoy": {
+  "value": -27.73085682242136,
+  "unit": "%",
+  "how": "Gas used for ammonia, January-June 2026 against January-June 2025, Table 3B",
+  "src": [
+   "meei"
+  ]
+ },
+ "und_own_fund": {
+  "value": 3.836407407407407,
+  "unit": "US$ bn",
+  "how": "The underlying loss of reserves over fiscal 2021 to 2026 if withdrawals from the Heritage and Stabilisation Fund are counted as the country's own money and not as outside money",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "und26_own_fund": {
+  "value": 14.122222222222888,
+  "unit": "US$ m",
+  "how": "The underlying flow in fiscal 2026 on the same basis: the published flow plus the withdrawal from the fund",
+  "src": [
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "reer_new": {
+  "value": -2.0000000000000004,
+  "unit": "%",
+  "how": "The IMF's formula on the later figure for the 2025 surplus: (4.8 - 0.3 - 3.9) / -0.3. Below zero means the currency is too cheap",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "reer_untraced": {
+  "value": 5.333333333333334,
+  "unit": "%",
+  "how": "The same with errors and omissions counted as imports: (4.8 - 2.2 - 0.3 - 3.9) / -0.3",
+  "src": [
+   "imf26120"
+  ]
+ },
+ "eba_eta": {
+  "value": -0.3023596636862246,
+  "unit": "% of GDP for 1%",
+  "how": "Response of exports (-0.46) x exports / GDP less response of imports (0.25) x imports / GDP, average of 2015 to 2025",
+  "src": [
+   "ebalite",
+   "wb"
+  ]
+ },
+ "energy_x_share": {
+  "value": 74.05651365949393,
+  "unit": "%",
+  "how": "Energy exports / exports of goods and services, 2025",
+  "src": [
+   "roe26",
+   "wb"
+  ]
+ },
+ "fx_imf_all": {
+  "value": 8.12100171239292,
+  "unit": "TT$ per US$",
+  "how": "Price at which exports x (r^0.46 - 1) + imports x (1 - r^-0.25) equals the 2025 gap of US$1,432m between dollars sold to and bought from the public; r is the price of a dollar relative to today's",
+  "src": [
+   "ebalite",
+   "wb",
+   "cbtt_mpr26"
+  ]
+ },
+ "fx_imf_fixed": {
+  "value": 9.877979590539791,
+  "unit": "TT$ per US$",
+  "how": "The same with energy exports of US$8,528m held fixed",
+  "src": [
+   "ebalite",
+   "wb",
+   "roe26",
+   "cbtt_mpr26"
+  ]
+ },
+ "bench_alt_lo": {
+  "value": 8.12100171239292,
+  "unit": "TT$ per US$",
+  "how": "Lowest clearing price among the other settings and methods tried (js/models.js and the IMF's trade responses)",
+  "src": [
+   "ebalite",
+   "wb",
+   "cbtt_mpr26"
+  ]
+ },
+ "bench_alt_hi": {
+  "value": 15.030618740828096,
+  "unit": "TT$ per US$",
+  "how": "Highest clearing price among the other settings and methods tried (js/models.js and the IMF's trade responses)",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "tob_air_fall": {
+  "value": -41.394416740457665,
+  "unit": "%",
+  "how": "International air arrivals to Tobago, 2025 against 2019",
+  "src": [
+   "roe26",
+   "roe23"
+  ]
+ },
+ "tri_air_fall": {
+  "value": -2.5681046200278335,
+  "unit": "%",
+  "how": "International air arrivals to Trinidad, 2025 against 2019",
+  "src": [
+   "roe26",
+   "roe23"
+  ]
+ },
+ "tob_air_5m": {
+  "value": -23.621735689791613,
+  "unit": "%",
+  "how": "International air arrivals to Tobago, January-May 2026 against January-May 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "fx_alt_lo": {
+  "value": 4.0960268364776296,
+  "unit": "%",
+  "how": "Lowest response of dollar sales to a 10% rise in exports among the other samples and methods tried",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "wb",
+   "cso_trade"
+  ]
+ },
+ "fx_alt_hi": {
+  "value": 6.928196439503282,
+  "unit": "%",
+  "how": "Highest response of dollar sales to a 10% rise in exports among the other samples and methods tried",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "wb",
+   "cso_trade"
+  ]
+ }
+}

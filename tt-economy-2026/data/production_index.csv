@@ -1,0 +1,3250 @@
+quarter,industry,weight,index_1995_100
+2012Q1,Food Processing,58,855.299697
+2012Q2,Food Processing,58,774.291553
+2012Q3,Food Processing,58,846.627666
+2012Q4,Food Processing,58,738.860667
+2013Q1,Food Processing,58,738.585634
+2013Q2,Food Processing,58,678.355009
+2013Q3,Food Processing,58,778.741455
+2013Q4,Food Processing,58,698.299487
+2014Q1,Food Processing,58,678.414079
+2014Q2,Food Processing,58,698.664146
+2014Q3,Food Processing,58,735.520994
+2014Q4,Food Processing,58,815.829416
+2015Q1,Food Processing,58,757.379815
+2015Q2,Food Processing,58,943.657229
+2015Q3,Food Processing,58,925.213529
+2015Q4,Food Processing,58,707.66489
+2016Q1,Food Processing,58,1048.880895
+2016Q2,Food Processing,58,892.775997
+2016Q3,Food Processing,58,1358.442535
+2016Q4,Food Processing,58,990.116165
+2017Q1,Food Processing,58,1065.662052
+2017Q2,Food Processing,58,1410.618782
+2017Q3,Food Processing,58,1484.500841
+2017Q4,Food Processing,58,959.728749
+2018Q1,Food Processing,58,1381.267094
+2018Q2,Food Processing,58,1071.875367
+2018Q3,Food Processing,58,1869.555944
+2018Q4,Food Processing,58,1458.189905
+2019Q1,Food Processing,58,1862.31831
+2019Q2,Food Processing,58,2154.585957
+2019Q3,Food Processing,58,1942.711051
+2019Q4,Food Processing,58,1529.143496
+2020Q1,Food Processing,58,2419.831741
+2020Q2,Food Processing,58,2358.421573
+2020Q3,Food Processing,58,2317.785396
+2020Q4,Food Processing,58,2480.964582
+2021Q1,Food Processing,58,3135.216061
+2021Q2,Food Processing,58,2907.834703
+2021Q3,Food Processing,58,3058.013624
+2021Q4,Food Processing,58,2808.414631
+2022Q1,Food Processing,58,4005.195943
+2022Q2,Food Processing,58,4882.30314
+2022Q3,Food Processing,58,5039.453327
+2022Q4,Food Processing,58,6678.743457
+2023Q1,Food Processing,58,5989.671168
+2023Q2,Food Processing,58,4920.037434
+2023Q3,Food Processing,58,7030.831685
+2023Q4,Food Processing,58,4831.69745
+2024Q1,Food Processing,58,11259.433335
+2024Q2,Food Processing,58,12196.879253
+2024Q3,Food Processing,58,12655.505939
+2024Q4,Food Processing,58,8568.9
+2025Q1,Food Processing,58,14421.093754
+2025Q2,Food Processing,58,13232.314736
+2025Q3,Food Processing,58,18087.617397
+2025Q4,Food Processing,58,14091.822977
+2026Q1,Food Processing,58,16686.011782
+2012Q1,"Meat, poultry and fish",2,524.20401
+2012Q2,"Meat, poultry and fish",2,559.468615
+2012Q3,"Meat, poultry and fish",2,455.779526
+2012Q4,"Meat, poultry and fish",2,501.947341
+2013Q1,"Meat, poultry and fish",2,455.74219
+2013Q2,"Meat, poultry and fish",2,511.491896
+2013Q3,"Meat, poultry and fish",2,453.250158
+2013Q4,"Meat, poultry and fish",2,496.65033
+2014Q1,"Meat, poultry and fish",2,441.130887
+2014Q2,"Meat, poultry and fish",2,485.857196
+2014Q3,"Meat, poultry and fish",2,477.288655
+2014Q4,"Meat, poultry and fish",2,539.375312
+2015Q1,"Meat, poultry and fish",2,450.453172
+2015Q2,"Meat, poultry and fish",2,461.409335
+2015Q3,"Meat, poultry and fish",2,492.436441
+2015Q4,"Meat, poultry and fish",2,465.568983
+2016Q1,"Meat, poultry and fish",2,421.578248
+2016Q2,"Meat, poultry and fish",2,477.781936
+2016Q3,"Meat, poultry and fish",2,493.663225
+2016Q4,"Meat, poultry and fish",2,506.374895
+2017Q1,"Meat, poultry and fish",2,462.305938
+2017Q2,"Meat, poultry and fish",2,468.872771
+2017Q3,"Meat, poultry and fish",2,465.929942
+2017Q4,"Meat, poultry and fish",2,556.757141
+2018Q1,"Meat, poultry and fish",2,526.493478
+2018Q2,"Meat, poultry and fish",2,511.426306
+2018Q3,"Meat, poultry and fish",2,526.811597
+2018Q4,"Meat, poultry and fish",2,578.860151
+2019Q1,"Meat, poultry and fish",2,563.632518
+2019Q2,"Meat, poultry and fish",2,569.833298
+2019Q3,"Meat, poultry and fish",2,598.092936
+2019Q4,"Meat, poultry and fish",2,655.717004
+2020Q1,"Meat, poultry and fish",2,711.018548
+2020Q2,"Meat, poultry and fish",2,638.707246
+2020Q3,"Meat, poultry and fish",2,621.365837
+2020Q4,"Meat, poultry and fish",2,712.514741
+2021Q1,"Meat, poultry and fish",2,717.009593
+2021Q2,"Meat, poultry and fish",2,582.463619
+2021Q3,"Meat, poultry and fish",2,635.763306
+2021Q4,"Meat, poultry and fish",2,745.004675
+2022Q1,"Meat, poultry and fish",2,746.043395
+2022Q2,"Meat, poultry and fish",2,780.319486
+2022Q3,"Meat, poultry and fish",2,797.566425
+2022Q4,"Meat, poultry and fish",2,839.427669
+2023Q1,"Meat, poultry and fish",2,817.7397
+2023Q2,"Meat, poultry and fish",2,801.393058
+2023Q3,"Meat, poultry and fish",2,825.458466
+2023Q4,"Meat, poultry and fish",2,887.235505
+2024Q1,"Meat, poultry and fish",2,839.902226
+2024Q2,"Meat, poultry and fish",2,767.283093
+2024Q3,"Meat, poultry and fish",2,859.845468
+2024Q4,"Meat, poultry and fish",2,897.554529
+2025Q1,"Meat, poultry and fish",2,891.729702
+2025Q2,"Meat, poultry and fish",2,869.617303
+2025Q3,"Meat, poultry and fish",2,909.503335
+2025Q4,"Meat, poultry and fish",2,889.72449
+2026Q1,"Meat, poultry and fish",2,909.043356
+2012Q1,Dairy Products,10,150.108058
+2012Q2,Dairy Products,10,155.109985
+2012Q3,Dairy Products,10,151.908709
+2012Q4,Dairy Products,10,146.768136
+2013Q1,Dairy Products,10,141.573489
+2013Q2,Dairy Products,10,145.813553
+2013Q3,Dairy Products,10,146.325486
+2013Q4,Dairy Products,10,146.410495
+2014Q1,Dairy Products,10,134.488707
+2014Q2,Dairy Products,10,143.652104
+2014Q3,Dairy Products,10,147.752111
+2014Q4,Dairy Products,10,144.194071
+2015Q1,Dairy Products,10,144.651336
+2015Q2,Dairy Products,10,153.142164
+2015Q3,Dairy Products,10,156.546752
+2015Q4,Dairy Products,10,150.138608
+2016Q1,Dairy Products,10,150.986235
+2016Q2,Dairy Products,10,147.37636
+2016Q3,Dairy Products,10,154.584147
+2016Q4,Dairy Products,10,141.799567
+2017Q1,Dairy Products,10,134.038904
+2017Q2,Dairy Products,10,193.928417
+2017Q3,Dairy Products,10,218.615556
+2017Q4,Dairy Products,10,149.919603
+2018Q1,Dairy Products,10,147.238821
+2018Q2,Dairy Products,10,147.268745
+2018Q3,Dairy Products,10,144.704239
+2018Q4,Dairy Products,10,139.984745
+2019Q1,Dairy Products,10,138.786303
+2019Q2,Dairy Products,10,139.627302
+2019Q3,Dairy Products,10,140.023219
+2019Q4,Dairy Products,10,143.09603
+2020Q1,Dairy Products,10,141.271858
+2020Q2,Dairy Products,10,143.177504
+2020Q3,Dairy Products,10,143.086529
+2020Q4,Dairy Products,10,147.338159
+2021Q1,Dairy Products,10,144.899083
+2021Q2,Dairy Products,10,147.917166
+2021Q3,Dairy Products,10,147.434831
+2021Q4,Dairy Products,10,152.823623
+2022Q1,Dairy Products,10,149.878834
+2022Q2,Dairy Products,10,153.844547
+2022Q3,Dairy Products,10,152.851662
+2022Q4,Dairy Products,10,159.145542
+2023Q1,Dairy Products,10,155.820307
+2023Q2,Dairy Products,10,160.491604
+2023Q3,Dairy Products,10,159.269491
+2023Q4,Dairy Products,10,166.265237
+2024Q1,Dairy Products,10,162.644807
+2024Q2,Dairy Products,10,167.840009
+2024Q3,Dairy Products,10,166.458867
+2024Q4,Dairy Products,10,174.017529
+2025Q1,Dairy Products,10,170.150526
+2025Q2,Dairy Products,10,175.758155
+2025Q3,Dairy Products,10,174.257222
+2025Q4,Dairy Products,10,182.303221
+2026Q1,Dairy Products,10,178.212526
+2012Q1,Fruit and vegetable processing,3,13393.016354
+2012Q2,Fruit and vegetable processing,3,11554.926935
+2012Q3,Fruit and vegetable processing,3,13018.927664
+2012Q4,Fruit and vegetable processing,3,10928.969184
+2013Q1,Fruit and vegetable processing,3,10976.56525
+2013Q2,Fruit and vegetable processing,3,9774.579657
+2013Q3,Fruit and vegetable processing,3,11794.838371
+2013Q4,Fruit and vegetable processing,3,10216.68805
+2014Q1,Fruit and vegetable processing,3,9969.340589
+2014Q2,Fruit and vegetable processing,3,10287.312154
+2014Q3,Fruit and vegetable processing,3,10908.330512
+2014Q4,Fruit and vegetable processing,3,12447.349624
+2015Q1,Fruit and vegetable processing,3,11132.973321
+2015Q2,Fruit and vegetable processing,3,14639.168892
+2015Q3,Fruit and vegetable processing,3,14459.702177
+2015Q4,Fruit and vegetable processing,3,10041.433634
+2016Q1,Fruit and vegetable processing,3,16793.261561
+2016Q2,Fruit and vegetable processing,3,13768.658524
+2016Q3,Fruit and vegetable processing,3,22772.063427
+2016Q4,Fruit and vegetable processing,3,15589.536467
+2017Q1,Fruit and vegetable processing,3,16857.535422
+2017Q2,Fruit and vegetable processing,3,23455.495758
+2017Q3,Fruit and vegetable processing,3,24584.253616
+2017Q4,Fruit and vegetable processing,3,14527.482017
+2018Q1,Fruit and vegetable processing,3,22636.601334
+2018Q2,Fruit and vegetable processing,3,16938.16151
+2018Q3,Fruit and vegetable processing,3,30744.770366
+2018Q4,Fruit and vegetable processing,3,22785.553366
+2019Q1,Fruit and vegetable processing,3,30252.611977
+2019Q2,Fruit and vegetable processing,3,36127.111292
+2019Q3,Fruit and vegetable processing,3,31780.434417
+2019Q4,Fruit and vegetable processing,3,23757.296779
+2020Q1,Fruit and vegetable processing,3,40909.094279
+2020Q2,Fruit and vegetable processing,3,39516.718937
+2020Q3,Fruit and vegetable processing,3,38735.478243
+2020Q4,Fruit and vegetable processing,3,41984.5239
+2021Q1,Fruit and vegetable processing,3,54345.47055
+2021Q2,Fruit and vegetable processing,3,50215.163919
+2021Q3,Fruit and vegetable processing,3,53108.680646
+2021Q4,Fruit and vegetable processing,3,48134.491537
+2022Q1,Fruit and vegetable processing,3,71142.52407
+2022Q2,Fruit and vegetable processing,3,88214.882059
+2022Q3,Fruit and vegetable processing,3,91455.23822
+2022Q4,Fruit and vegetable processing,3,122881.860173
+2023Q1,Fruit and vegetable processing,3,109779.665167
+2023Q2,Fruit and vegetable processing,3,89086.109655
+2023Q3,Fruit and vegetable processing,3,130026.95475
+2023Q4,Fruit and vegetable processing,3,87424.316994
+2024Q1,Fruit and vegetable processing,3,211769.469481
+2024Q2,Fruit and vegetable processing,3,229829.913017
+2024Q3,Fruit and vegetable processing,3,238750.80947
+2024Q4,Fruit and vegetable processing,3,159710.425401
+2025Q1,Fruit and vegetable processing,3,272845.139098
+2025Q2,Fruit and vegetable processing,3,249815.004862
+2025Q3,Fruit and vegetable processing,3,343639.848384
+2025Q4,Fruit and vegetable processing,3,266269.801147
+2026Q1,Fruit and vegetable processing,3,316452.636009
+2012Q1,Grain and feed mills,12,82.758925
+2012Q2,Grain and feed mills,12,84.628859
+2012Q3,Grain and feed mills,12,84.34935
+2012Q4,Grain and feed mills,12,85.092531
+2013Q1,Grain and feed mills,12,83.120138
+2013Q2,Grain and feed mills,12,84.919753
+2013Q3,Grain and feed mills,12,85.572511
+2013Q4,Grain and feed mills,12,83.955078
+2014Q1,Grain and feed mills,12,80.474815
+2014Q2,Grain and feed mills,12,82.123899
+2014Q3,Grain and feed mills,12,80.991443
+2014Q4,Grain and feed mills,12,83.598013
+2015Q1,Grain and feed mills,12,86.989499
+2015Q2,Grain and feed mills,12,89.171735
+2015Q3,Grain and feed mills,12,89.886491
+2015Q4,Grain and feed mills,12,92.52147
+2016Q1,Grain and feed mills,12,99.78686
+2016Q2,Grain and feed mills,12,101.101121
+2016Q3,Grain and feed mills,12,99.76123
+2016Q4,Grain and feed mills,12,100.514667
+2017Q1,Grain and feed mills,12,98.722082
+2017Q2,Grain and feed mills,12,99.116549
+2017Q3,Grain and feed mills,12,100.498652
+2017Q4,Grain and feed mills,12,105.591143
+2018Q1,Grain and feed mills,12,111.292715
+2018Q2,Grain and feed mills,12,110.895436
+2018Q3,Grain and feed mills,12,110.360277
+2018Q4,Grain and feed mills,12,110.505846
+2019Q1,Grain and feed mills,12,125.622906
+2019Q2,Grain and feed mills,12,125.19426
+2019Q3,Grain and feed mills,12,126.394767
+2019Q4,Grain and feed mills,12,132.460023
+2020Q1,Grain and feed mills,12,153.65966
+2020Q2,Grain and feed mills,12,150.101742
+2020Q3,Grain and feed mills,12,152.427534
+2020Q4,Grain and feed mills,12,146.382173
+2021Q1,Grain and feed mills,12,173.793132
+2021Q2,Grain and feed mills,12,165.487327
+2021Q3,Grain and feed mills,12,166.662773
+2021Q4,Grain and feed mills,12,176.898701
+2022Q1,Grain and feed mills,12,191.8387
+2022Q2,Grain and feed mills,12,189.32258
+2022Q3,Grain and feed mills,12,195.026968
+2022Q4,Grain and feed mills,12,202.324834
+2023Q1,Grain and feed mills,12,199.865163
+2023Q2,Grain and feed mills,12,199.006423
+2023Q3,Grain and feed mills,12,203.563897
+2023Q4,Grain and feed mills,12,212.101914
+2024Q1,Grain and feed mills,12,214.117173
+2024Q2,Grain and feed mills,12,215.796114
+2024Q3,Grain and feed mills,12,213.861966
+2024Q4,Grain and feed mills,12,223.931808
+2025Q1,Grain and feed mills,12,221.865956
+2025Q2,Grain and feed mills,12,224.324438
+2025Q3,Grain and feed mills,12,223.452958
+2025Q4,Grain and feed mills,12,233.67439
+2026Q1,Grain and feed mills,12,209.658063
+2012Q1,"Vegetable oils, animal fats/fats",6,128.921156
+2012Q2,"Vegetable oils, animal fats/fats",6,130.773768
+2012Q3,"Vegetable oils, animal fats/fats",6,129.0005
+2012Q4,"Vegetable oils, animal fats/fats",6,132.164928
+2013Q1,"Vegetable oils, animal fats/fats",6,128.469556
+2013Q2,"Vegetable oils, animal fats/fats",6,129.259372
+2013Q3,"Vegetable oils, animal fats/fats",6,129.242357
+2013Q4,"Vegetable oils, animal fats/fats",6,131.479944
+2014Q1,"Vegetable oils, animal fats/fats",6,126.907677
+2014Q2,"Vegetable oils, animal fats/fats",6,128.582418
+2014Q3,"Vegetable oils, animal fats/fats",6,125.581673
+2014Q4,"Vegetable oils, animal fats/fats",6,129.344717
+2015Q1,"Vegetable oils, animal fats/fats",6,124.378746
+2015Q2,"Vegetable oils, animal fats/fats",6,125.755062
+2015Q3,"Vegetable oils, animal fats/fats",6,124.907327
+2015Q4,"Vegetable oils, animal fats/fats",6,122.453702
+2016Q1,"Vegetable oils, animal fats/fats",6,117.872934
+2016Q2,"Vegetable oils, animal fats/fats",6,119.097635
+2016Q3,"Vegetable oils, animal fats/fats",6,118.387116
+2016Q4,"Vegetable oils, animal fats/fats",6,116.169414
+2017Q1,"Vegetable oils, animal fats/fats",6,113.777577
+2017Q2,"Vegetable oils, animal fats/fats",6,111.861148
+2017Q3,"Vegetable oils, animal fats/fats",6,111.749778
+2017Q4,"Vegetable oils, animal fats/fats",6,109.477404
+2018Q1,"Vegetable oils, animal fats/fats",6,106.715612
+2018Q2,"Vegetable oils, animal fats/fats",6,107.986999
+2018Q3,"Vegetable oils, animal fats/fats",6,107.730537
+2018Q4,"Vegetable oils, animal fats/fats",6,105.591362
+2019Q1,"Vegetable oils, animal fats/fats",6,102.976384
+2019Q2,"Vegetable oils, animal fats/fats",6,104.684945
+2019Q3,"Vegetable oils, animal fats/fats",6,104.250779
+2019Q4,"Vegetable oils, animal fats/fats",6,102.2446
+2020Q1,"Vegetable oils, animal fats/fats",6,99.883457
+2020Q2,"Vegetable oils, animal fats/fats",6,101.597162
+2020Q3,"Vegetable oils, animal fats/fats",6,100.953493
+2020Q4,"Vegetable oils, animal fats/fats",6,99.089843
+2021Q1,"Vegetable oils, animal fats/fats",6,97.027799
+2021Q2,"Vegetable oils, animal fats/fats",6,98.681419
+2021Q3,"Vegetable oils, animal fats/fats",6,97.793801
+2021Q4,"Vegetable oils, animal fats/fats",6,96.084255
+2022Q1,"Vegetable oils, animal fats/fats",6,94.357917
+2022Q2,"Vegetable oils, animal fats/fats",6,95.936931
+2022Q3,"Vegetable oils, animal fats/fats",6,94.774428
+2022Q4,"Vegetable oils, animal fats/fats",6,93.230403
+2023Q1,"Vegetable oils, animal fats/fats",6,90.661976
+2023Q2,"Vegetable oils, animal fats/fats",6,92.147764
+2023Q3,"Vegetable oils, animal fats/fats",6,90.706887
+2023Q4,"Vegetable oils, animal fats/fats",6,89.355691
+2024Q1,"Vegetable oils, animal fats/fats",6,87.241516
+2024Q2,"Vegetable oils, animal fats/fats",6,88.638905
+2024Q3,"Vegetable oils, animal fats/fats",6,86.917075
+2024Q4,"Vegetable oils, animal fats/fats",6,85.758871
+2025Q1,"Vegetable oils, animal fats/fats",6,84.096028
+2025Q2,"Vegetable oils, animal fats/fats",6,85.41125
+2025Q3,"Vegetable oils, animal fats/fats",6,83.420522
+2025Q4,"Vegetable oils, animal fats/fats",6,82.449815
+2026Q1,"Vegetable oils, animal fats/fats",6,81.219609
+2012Q1,Bakeries,10,216.695611
+2012Q2,Bakeries,10,218.057633
+2012Q3,Bakeries,10,210.442538
+2012Q4,Bakeries,10,216.166889
+2013Q1,Bakeries,10,228.128855
+2013Q2,Bakeries,10,215.885128
+2013Q3,Bakeries,10,214.08123
+2013Q4,Bakeries,10,221.986123
+2014Q1,Bakeries,10,204.921876
+2014Q2,Bakeries,10,222.839363
+2014Q3,Bakeries,10,230.910335
+2014Q4,Bakeries,10,231.828923
+2015Q1,Bakeries,10,230.135417
+2015Q2,Bakeries,10,247.470447
+2015Q3,Bakeries,10,222.895671
+2015Q4,Bakeries,10,264.942342
+2016Q1,Bakeries,10,249.9813
+2016Q2,Bakeries,10,250.665964
+2016Q3,Bakeries,10,244.095575
+2016Q4,Bakeries,10,273.053063
+2017Q1,Bakeries,10,258.980794
+2017Q2,Bakeries,10,238.50499
+2017Q3,Bakeries,10,260.557392
+2017Q4,Bakeries,10,303.47669
+2018Q1,Bakeries,10,291.259541
+2018Q2,Bakeries,10,264.074943
+2018Q3,Bakeries,10,276.407273
+2018Q4,Bakeries,10,282.654853
+2019Q1,Bakeries,10,293.5239
+2019Q2,Bakeries,10,276.719821
+2019Q3,Bakeries,10,291.534235
+2019Q4,Bakeries,10,299.798536
+2020Q1,Bakeries,10,277.93974
+2020Q2,Bakeries,10,294.285046
+2020Q3,Bakeries,10,325.580325
+2020Q4,Bakeries,10,288.620242
+2021Q1,Bakeries,10,298.225715
+2021Q2,Bakeries,10,292.179118
+2021Q3,Bakeries,10,296.360301
+2021Q4,Bakeries,10,299.735364
+2022Q1,Bakeries,10,300.304227
+2022Q2,Bakeries,10,307.99321
+2022Q3,Bakeries,10,306.59224
+2022Q4,Bakeries,10,334.575121
+2023Q1,Bakeries,10,302.437406
+2023Q2,Bakeries,10,309.66282
+2023Q3,Bakeries,10,307.535149
+2023Q4,Bakeries,10,302.907554
+2024Q1,Bakeries,10,311.400205
+2024Q2,Bakeries,10,313.794969
+2024Q3,Bakeries,10,322.471091
+2024Q4,Bakeries,10,319.019653
+2025Q1,Bakeries,10,327.972759
+2025Q2,Bakeries,10,325.566674
+2025Q3,Bakeries,10,332.301425
+2025Q4,Bakeries,10,325.92069
+2026Q1,Bakeries,10,324.308852
+2012Q1,Miscellaneous,15,196.350309
+2012Q2,Miscellaneous,15,239.55513
+2012Q3,Miscellaneous,15,248.423662
+2012Q4,Miscellaneous,15,241.311084
+2013Q1,Miscellaneous,15,235.433615
+2013Q2,Miscellaneous,15,239.085845
+2013Q3,Miscellaneous,15,231.306501
+2013Q4,Miscellaneous,15,225.17991
+2014Q1,Miscellaneous,15,229.09889
+2014Q2,Miscellaneous,15,217.798242
+2014Q3,Miscellaneous,15,231.242466
+2014Q4,Miscellaneous,15,223.85548
+2015Q1,Miscellaneous,15,272.679263
+2015Q2,Miscellaneous,15,270.738441
+2015Q3,Miscellaneous,15,245.059945
+2015Q4,Miscellaneous,15,266.222359
+2016Q1,Miscellaneous,15,246.519696
+2016Q2,Miscellaneous,15,240.749723
+2016Q3,Miscellaneous,15,239.459709
+2016Q4,Miscellaneous,15,239.577305
+2017Q1,Miscellaneous,15,300.91023
+2017Q2,Miscellaneous,15,288.450468
+2017Q3,Miscellaneous,15,316.547739
+2017Q4,Miscellaneous,15,300.692402
+2018Q1,Miscellaneous,15,319.327376
+2018Q2,Miscellaneous,15,282.622003
+2018Q3,Miscellaneous,15,597.632585
+2018Q4,Miscellaneous,15,591.641321
+2019Q1,Miscellaneous,15,645.395055
+2019Q2,Miscellaneous,15,610.071535
+2019Q3,Miscellaneous,15,645.46236
+2019Q4,Miscellaneous,15,631.670991
+2020Q1,Miscellaneous,15,637.705895
+2020Q2,Miscellaneous,15,678.363369
+2020Q3,Miscellaneous,15,657.391109
+2020Q4,Miscellaneous,15,653.775694
+2021Q1,Miscellaneous,15,684.877888
+2021Q2,Miscellaneous,15,657.672967
+2021Q3,Miscellaneous,15,649.503614
+2021Q4,Miscellaneous,15,651.312321
+2022Q1,Miscellaneous,15,667.444211
+2022Q2,Miscellaneous,15,633.495124
+2022Q3,Miscellaneous,15,588.269084
+2022Q4,Miscellaneous,15,607.879839
+2023Q1,Miscellaneous,15,593.434792
+2023Q2,Miscellaneous,15,590.56988
+2023Q3,Miscellaneous,15,560.09347
+2023Q4,Miscellaneous,15,561.19634
+2024Q1,Miscellaneous,15,548.374347
+2024Q2,Miscellaneous,15,563.796991
+2024Q3,Miscellaneous,15,538.0053
+2024Q4,Miscellaneous,15,529.3
+2025Q1,Miscellaneous,15,530.424035
+2025Q2,Miscellaneous,15,538.159763
+2025Q3,Miscellaneous,15,539.714143
+2025Q4,Miscellaneous,15,557.056636
+2026Q1,Miscellaneous,15,572.28403
+2012Q1,Drink and Tobacco,63,1135.2087
+2012Q2,Drink and Tobacco,63,1110.357304
+2012Q3,Drink and Tobacco,63,1099.708457
+2012Q4,Drink and Tobacco,63,1208.396855
+2013Q1,Drink and Tobacco,63,1105.560653
+2013Q2,Drink and Tobacco,63,1092.87424
+2013Q3,Drink and Tobacco,63,1133.970304
+2013Q4,Drink and Tobacco,63,1214.650212
+2014Q1,Drink and Tobacco,63,1016.203395
+2014Q2,Drink and Tobacco,63,1114.441639
+2014Q3,Drink and Tobacco,63,989.423831
+2014Q4,Drink and Tobacco,63,1215.400761
+2015Q1,Drink and Tobacco,63,1083.205002
+2015Q2,Drink and Tobacco,63,1098.62628
+2015Q3,Drink and Tobacco,63,1009.918232
+2015Q4,Drink and Tobacco,63,1173.190314
+2016Q1,Drink and Tobacco,63,1044.766613
+2016Q2,Drink and Tobacco,63,1138.102572
+2016Q3,Drink and Tobacco,63,977.234184
+2016Q4,Drink and Tobacco,63,963.696635
+2017Q1,Drink and Tobacco,63,903.048687
+2017Q2,Drink and Tobacco,63,893.646353
+2017Q3,Drink and Tobacco,63,945.032802
+2017Q4,Drink and Tobacco,63,976.788646
+2018Q1,Drink and Tobacco,63,809.336596
+2018Q2,Drink and Tobacco,63,1124.270161
+2018Q3,Drink and Tobacco,63,1364.970186
+2018Q4,Drink and Tobacco,63,1186.958298
+2019Q1,Drink and Tobacco,63,1217.293805
+2019Q2,Drink and Tobacco,63,1296.788569
+2019Q3,Drink and Tobacco,63,1307.43785
+2019Q4,Drink and Tobacco,63,1194.008656
+2020Q1,Drink and Tobacco,63,809.565341
+2020Q2,Drink and Tobacco,63,971.378943
+2020Q3,Drink and Tobacco,63,1170.400696
+2020Q4,Drink and Tobacco,63,1128.044786
+2021Q1,Drink and Tobacco,63,885.920972
+2021Q2,Drink and Tobacco,63,1631.260163
+2021Q3,Drink and Tobacco,63,1967.83539
+2021Q4,Drink and Tobacco,63,2432.674657
+2022Q1,Drink and Tobacco,63,2572.075128
+2022Q2,Drink and Tobacco,63,2962.095214
+2022Q3,Drink and Tobacco,63,3039.986749
+2022Q4,Drink and Tobacco,63,2992.734699
+2023Q1,Drink and Tobacco,63,2853.054168
+2023Q2,Drink and Tobacco,63,2715.759176
+2023Q3,Drink and Tobacco,63,3037.12375
+2023Q4,Drink and Tobacco,63,3276.022851
+2024Q1,Drink and Tobacco,63,3354.627209
+2024Q2,Drink and Tobacco,63,3192.449268
+2024Q3,Drink and Tobacco,63,3574.580883
+2024Q4,Drink and Tobacco,63,3855.730251
+2025Q1,Drink and Tobacco,63,3953.030441
+2025Q2,Drink and Tobacco,63,4710.602935
+2025Q3,Drink and Tobacco,63,5180.910261
+2025Q4,Drink and Tobacco,63,5589.101301
+2026Q1,Drink and Tobacco,63,5352.652373
+2012Q1,Tobacco,17,851.255734
+2012Q2,Tobacco,17,815.30611
+2012Q3,Tobacco,17,785.979927
+2012Q4,Tobacco,17,917.809332
+2013Q1,Tobacco,17,758.991368
+2013Q2,Tobacco,17,726.938129
+2013Q3,Tobacco,17,800.209169
+2013Q4,Tobacco,17,934.424748
+2014Q1,Tobacco,17,772.732012
+2014Q2,Tobacco,17,740.098241
+2014Q3,Tobacco,17,744.453267
+2014Q4,Tobacco,17,733.61735
+2015Q1,Tobacco,17,606.671855
+2015Q2,Tobacco,17,581.050956
+2015Q3,Tobacco,17,584.470106
+2015Q4,Tobacco,17,591.390011
+2016Q1,Tobacco,17,628.472809
+2016Q2,Tobacco,17,601.931529
+2016Q3,Tobacco,17,605.473603
+2016Q4,Tobacco,17,612.642455
+2017Q1,Tobacco,17,651.057792
+2017Q2,Tobacco,17,621.20066
+2017Q3,Tobacco,17,236.634097
+2017Q4,Tobacco,17,239.435528
+2018Q1,Tobacco,17,190.207796
+2018Q2,Tobacco,17,273.611214
+2018Q3,Tobacco,17,236.923996
+2018Q4,Tobacco,17,275.531293
+2019Q1,Tobacco,17,218.882114
+2019Q2,Tobacco,17,314.858814
+2019Q3,Tobacco,17,272.640889
+2019Q4,Tobacco,17,317.068424
+2020Q1,Tobacco,17,251.879181
+2020Q2,Tobacco,17,251.879181
+2020Q3,Tobacco,17,218.105511
+2020Q4,Tobacco,17,253.646682
+2021Q1,Tobacco,17,201.49683
+2021Q2,Tobacco,17,201.49683
+2021Q3,Tobacco,17,174.47858
+2021Q4,Tobacco,17,202.910316
+2022Q1,Tobacco,17,161.19188
+2022Q2,Tobacco,17,161.19188
+2022Q3,Tobacco,17,139.577721
+2022Q4,Tobacco,17,162.322272
+2023Q1,Tobacco,17,128.948714
+2023Q2,Tobacco,17,128.948714
+2023Q3,Tobacco,17,111.658028
+2023Q4,Tobacco,17,129.852993
+2024Q1,Tobacco,17,103.155139
+2024Q2,Tobacco,17,103.155139
+2024Q3,Tobacco,17,89.323104
+2024Q4,Tobacco,17,103.878536
+2025Q1,Tobacco,17,82.521045
+2025Q2,Tobacco,17,82.521045
+2025Q3,Tobacco,17,71.455829
+2025Q4,Tobacco,17,83.099741
+2026Q1,Tobacco,17,66.014384
+2012Q1,Alcoholic drinks,37,1447.243318
+2012Q2,Alcoholic drinks,37,1421.649274
+2012Q3,Alcoholic drinks,37,1411.82686
+2012Q4,Alcoholic drinks,37,1518.309665
+2013Q1,Alcoholic drinks,37,1437.96216
+2013Q2,Alcoholic drinks,37,1433.589876
+2013Q3,Alcoholic drinks,37,1460.235821
+2013Q4,Alcoholic drinks,37,1546.164552
+2014Q1,Alcoholic drinks,37,1286.713079
+2014Q2,Alcoholic drinks,37,1473.723704
+2014Q3,Alcoholic drinks,37,1240.394143
+2014Q4,Alcoholic drinks,37,1630.921231
+2015Q1,Alcoholic drinks,37,1475.271578
+2015Q2,Alcoholic drinks,37,1516.161974
+2015Q3,Alcoholic drinks,37,1352.537423
+2015Q4,Alcoholic drinks,37,1630.738007
+2016Q1,Alcoholic drinks,37,1356.651785
+2016Q2,Alcoholic drinks,37,1532.333258
+2016Q3,Alcoholic drinks,37,1249.948639
+2016Q4,Alcoholic drinks,37,1216.002534
+2017Q1,Alcoholic drinks,37,1167.143038
+2017Q2,Alcoholic drinks,37,1152.072457
+2017Q3,Alcoholic drinks,37,1416.83165
+2017Q4,Alcoholic drinks,37,1446.507309
+2018Q1,Alcoholic drinks,37,1197.204476
+2018Q2,Alcoholic drinks,37,1689.306523
+2018Q3,Alcoholic drinks,37,2106.993059
+2018Q4,Alcoholic drinks,37,1789.771702
+2019Q1,Alcoholic drinks,37,1887.580969
+2019Q2,Alcoholic drinks,37,1964.654452
+2019Q3,Alcoholic drinks,37,1995.879553
+2019Q4,Alcoholic drinks,37,1779.71674
+2020Q1,Alcoholic drinks,37,1172.239384
+2020Q2,Alcoholic drinks,37,1455.727817
+2020Q3,Alcoholic drinks,37,1805.760859
+2020Q4,Alcoholic drinks,37,1715.350892
+2021Q1,Alcoholic drinks,37,1342.654785
+2021Q2,Alcoholic drinks,37,2612.380384
+2021Q3,Alcoholic drinks,37,3192.372866
+2021Q4,Alcoholic drinks,37,3972.360307
+2022Q1,Alcoholic drinks,37,4239.166212
+2022Q2,Alcoholic drinks,37,4903.427942
+2022Q3,Alcoholic drinks,37,5042.641876
+2022Q4,Alcoholic drinks,37,4953.448225
+2023Q1,Alcoholic drinks,37,4738.648998
+2023Q2,Alcoholic drinks,37,4505.116474
+2023Q3,Alcoholic drinks,37,5056.446397
+2023Q4,Alcoholic drinks,37,5457.945241
+2024Q1,Alcoholic drinks,37,5610.255592
+2024Q2,Alcoholic drinks,37,5333.768106
+2024Q3,Alcoholic drinks,37,5986.507271
+2024Q4,Alcoholic drinks,37,6461.856075
+2025Q1,Alcoholic drinks,37,6642.181733
+2025Q2,Alcoholic drinks,37,7931.648039
+2025Q3,Alcoholic drinks,37,8732.638269
+2025Q4,Alcoholic drinks,37,9426.039107
+2026Q1,Alcoholic drinks,37,9034.825917
+2012Q1,Non-alcoholic drinks,9,388.755317
+2012Q2,Non-alcoholic drinks,9,387.920348
+2012Q3,Non-alcoholic drinks,9,409.153355
+2012Q4,Non-alcoholic drinks,9,483.198403
+2013Q1,Non-alcoholic drinks,9,393.651994
+2013Q2,Non-alcoholic drinks,9,383.367057
+2013Q3,Non-alcoholic drinks,9,423.094215
+2013Q4,Non-alcoholic drinks,9,381.072686
+2014Q1,Non-alcoholic drinks,9,363.998421
+2014Q2,Non-alcoholic drinks,9,344.486238
+2014Q3,Non-alcoholic drinks,9,420.37917
+2014Q4,Non-alcoholic drinks,9,417.185267
+2015Q1,Non-alcoholic drinks,9,371.493913
+2015Q2,Non-alcoholic drinks,9,359.732926
+2015Q3,Non-alcoholic drinks,9,404.996902
+2015Q4,Non-alcoholic drinks,9,391.117035
+2016Q1,Non-alcoholic drinks,9,548.904755
+2016Q2,Non-alcoholic drinks,9,530.143943
+2016Q3,Non-alcoholic drinks,9,558.289188
+2016Q4,Non-alcoholic drinks,9,589.541392
+2017Q1,Non-alcoholic drinks,9,293.310267
+2017Q2,Non-alcoholic drinks,9,345.847569
+2017Q3,Non-alcoholic drinks,9,343.501757
+2017Q4,Non-alcoholic drinks,9,438.501147
+2018Q1,Non-alcoholic drinks,9,384.234156
+2018Q2,Non-alcoholic drinks,9,408.143127
+2018Q3,Non-alcoholic drinks,9,445.185621
+2018Q4,Non-alcoholic drinks,9,430.309761
+2019Q1,Non-alcoholic drinks,9,347.557552
+2019Q2,Non-alcoholic drinks,9,405.873924
+2019Q3,Non-alcoholic drinks,9,431.793996
+2019Q4,Non-alcoholic drinks,9,442.540304
+2020Q1,Non-alcoholic drinks,9,371.979244
+2020Q2,Non-alcoholic drinks,9,339.222011
+2020Q3,Non-alcoholic drinks,9,357.144265
+2020Q4,Non-alcoholic drinks,9,365.204993
+2021Q1,Non-alcoholic drinks,9,301.03868
+2021Q2,Non-alcoholic drinks,9,298.429994
+2021Q3,Non-alcoholic drinks,9,321.077518
+2021Q4,Non-alcoholic drinks,9,314.632958
+2022Q1,Non-alcoholic drinks,9,272.369029
+2022Q2,Non-alcoholic drinks,9,271.655852
+2022Q3,Non-alcoholic drinks,9,285.399388
+2022Q4,Non-alcoholic drinks,9,278.35812
+2023Q1,Non-alcoholic drinks,9,246.69684
+2023Q2,Non-alcoholic drinks,9,245.710051
+2023Q3,Non-alcoholic drinks,9,261.343672
+2023Q4,Non-alcoholic drinks,9,248.662757
+2024Q1,Non-alcoholic drinks,9,223.157769
+2024Q2,Non-alcoholic drinks,9,224.582955
+2024Q3,Non-alcoholic drinks,9,242.148204
+2024Q4,Non-alcoholic drinks,9,228.488435
+2025Q1,Non-alcoholic drinks,9,208.592877
+2025Q2,Non-alcoholic drinks,9,210.461077
+2025Q3,Non-alcoholic drinks,9,230.553492
+2025Q4,Non-alcoholic drinks,9,215.248821
+2026Q1,Non-alcoholic drinks,9,200.699561
+2012Q1,"Textiles, Garments and Footwear",6,2104.814911
+2012Q2,"Textiles, Garments and Footwear",6,2143.713764
+2012Q3,"Textiles, Garments and Footwear",6,2060.737527
+2012Q4,"Textiles, Garments and Footwear",6,1898.511687
+2013Q1,"Textiles, Garments and Footwear",6,1905.134436
+2013Q2,"Textiles, Garments and Footwear",6,1936.322922
+2013Q3,"Textiles, Garments and Footwear",6,1870.611801
+2013Q4,"Textiles, Garments and Footwear",6,1723.93324
+2014Q1,"Textiles, Garments and Footwear",6,1737.866094
+2014Q2,"Textiles, Garments and Footwear",6,1758.357909
+2014Q3,"Textiles, Garments and Footwear",6,1680.294153
+2014Q4,"Textiles, Garments and Footwear",6,1552.210412
+2015Q1,"Textiles, Garments and Footwear",6,1570.074895
+2015Q2,"Textiles, Garments and Footwear",6,1571.247045
+2015Q3,"Textiles, Garments and Footwear",6,1499.387531
+2015Q4,"Textiles, Garments and Footwear",6,1254.947753
+2016Q1,"Textiles, Garments and Footwear",6,1319.242936
+2016Q2,"Textiles, Garments and Footwear",6,1320.244313
+2016Q3,"Textiles, Garments and Footwear",6,1253.90607
+2016Q4,"Textiles, Garments and Footwear",6,1283.880033
+2017Q1,"Textiles, Garments and Footwear",6,1334.217088
+2017Q2,"Textiles, Garments and Footwear",6,1351.259426
+2017Q3,"Textiles, Garments and Footwear",6,1283.351641
+2017Q4,"Textiles, Garments and Footwear",6,1314.031838
+2018Q1,"Textiles, Garments and Footwear",6,1365.503061
+2018Q2,"Textiles, Garments and Footwear",6,1382.92333
+2018Q3,"Textiles, Garments and Footwear",6,1313.460142
+2018Q4,"Textiles, Garments and Footwear",6,1273.319658
+2019Q1,"Textiles, Garments and Footwear",6,1392.478684
+2019Q2,"Textiles, Garments and Footwear",6,1410.381239
+2019Q3,"Textiles, Garments and Footwear",6,1339.567474
+2019Q4,"Textiles, Garments and Footwear",6,1298.626808
+2020Q1,"Textiles, Garments and Footwear",6,1420.252611
+2020Q2,"Textiles, Garments and Footwear",6,1420.252611
+2020Q3,"Textiles, Garments and Footwear",6,1357.499994
+2020Q4,"Textiles, Garments and Footwear",6,1316.010054
+2021Q1,"Textiles, Garments and Footwear",6,1390.283185
+2021Q2,"Textiles, Garments and Footwear",6,1390.283185
+2021Q3,"Textiles, Garments and Footwear",6,1328.753829
+2021Q4,"Textiles, Garments and Footwear",6,1288.145208
+2022Q1,"Textiles, Garments and Footwear",6,1288.145208
+2022Q2,"Textiles, Garments and Footwear",6,1358.305092
+2022Q3,"Textiles, Garments and Footwear",6,1298.233584
+2022Q4,"Textiles, Garments and Footwear",6,1258.560265
+2023Q1,"Textiles, Garments and Footwear",6,1258.559956
+2023Q2,"Textiles, Garments and Footwear",6,1327.103893
+2023Q3,"Textiles, Garments and Footwear",6,1268.415972
+2023Q4,"Textiles, Garments and Footwear",6,1229.656423
+2024Q1,"Textiles, Garments and Footwear",6,1229.656121
+2024Q2,"Textiles, Garments and Footwear",6,1296.621331
+2024Q3,"Textiles, Garments and Footwear",6,1239.285131
+2024Q4,"Textiles, Garments and Footwear",6,1201.418304
+2025Q1,"Textiles, Garments and Footwear",6,1201.418009
+2025Q2,"Textiles, Garments and Footwear",6,1266.840854
+2025Q3,"Textiles, Garments and Footwear",6,1210.82524
+2025Q4,"Textiles, Garments and Footwear",6,1173.830576
+2026Q1,"Textiles, Garments and Footwear",6,1173.830288
+2012Q1,Textiles and garments,5,2521.303003
+2012Q2,Textiles and garments,5,2567.981626
+2012Q3,Textiles and garments,5,2468.410141
+2012Q4,Textiles and garments,5,2273.739134
+2013Q1,Textiles and garments,5,2281.750359
+2013Q2,Textiles and garments,5,2319.176542
+2013Q3,Textiles and garments,5,2240.323197
+2013Q4,Textiles and garments,5,2064.308924
+2014Q1,Textiles and garments,5,2081.075918
+2014Q2,Textiles and garments,5,2105.666096
+2014Q3,Textiles and garments,5,2011.989589
+2014Q4,Textiles and garments,5,1858.2891
+2015Q1,Textiles and garments,5,1879.726479
+2015Q2,Textiles and garments,5,1881.13306
+2015Q3,Textiles and garments,5,1794.901643
+2015Q4,Textiles and garments,5,1501.573909
+2016Q1,Textiles and garments,5,1578.728129
+2016Q2,Textiles and garments,5,1579.929781
+2016Q3,Textiles and garments,5,1500.323889
+2016Q4,Textiles and garments,5,1536.292645
+2017Q1,Textiles and garments,5,1596.697111
+2017Q2,Textiles and garments,5,1617.147917
+2017Q3,Textiles and garments,5,1535.658575
+2017Q4,Textiles and garments,5,1572.474811
+2018Q1,Textiles and garments,5,1634.240279
+2018Q2,Textiles and garments,5,1655.144602
+2018Q3,Textiles and garments,5,1571.788776
+2018Q4,Textiles and garments,5,1523.620195
+2019Q1,Textiles and garments,5,1666.611026
+2019Q2,Textiles and garments,5,1688.094093
+2019Q3,Textiles and garments,5,1603.117575
+2019Q4,Textiles and garments,5,1553.988775
+2020Q1,Textiles and garments,5,1699.939739
+2020Q2,Textiles and garments,5,1699.939739
+2020Q3,Textiles and garments,5,1624.636598
+2020Q4,Textiles and garments,5,1574.84867
+2021Q1,Textiles and garments,5,1663.976427
+2021Q2,Textiles and garments,5,1663.976427
+2021Q3,Textiles and garments,5,1590.1412
+2021Q4,Textiles and garments,5,1541.410855
+2022Q1,Textiles and garments,5,1541.410855
+2022Q2,Textiles and garments,5,1625.602716
+2022Q3,Textiles and garments,5,1553.516906
+2022Q4,Textiles and garments,5,1505.908923
+2023Q1,Textiles and garments,5,1505.908552
+2023Q2,Textiles and garments,5,1588.161277
+2023Q3,Textiles and garments,5,1517.735772
+2023Q4,Textiles and garments,5,1471.224313
+2024Q1,Textiles and garments,5,1471.223951
+2024Q2,Textiles and garments,5,1551.582203
+2024Q3,Textiles and garments,5,1482.778762
+2024Q4,Textiles and garments,5,1437.33857
+2025Q1,Textiles and garments,5,1437.338217
+2025Q2,Textiles and garments,5,1515.84563
+2025Q3,Textiles and garments,5,1448.626894
+2025Q4,Textiles and garments,5,1404.233296
+2026Q1,Textiles and garments,5,1404.232951
+2012Q1,Footwear,1,22.374454
+2012Q2,Footwear,1,22.374454
+2012Q3,Footwear,1,22.374454
+2012Q4,Footwear,1,22.374454
+2013Q1,Footwear,1,22.054819
+2013Q2,Footwear,1,22.054819
+2013Q3,Footwear,1,22.054819
+2013Q4,Footwear,1,22.054819
+2014Q1,Footwear,1,21.816973
+2014Q2,Footwear,1,21.816973
+2014Q3,Footwear,1,21.816973
+2014Q4,Footwear,1,21.816973
+2015Q1,Footwear,1,21.816973
+2015Q2,Footwear,1,21.816973
+2015Q3,Footwear,1,21.816973
+2015Q4,Footwear,1,21.816973
+2016Q1,Footwear,1,21.816973
+2016Q2,Footwear,1,21.816973
+2016Q3,Footwear,1,21.816973
+2016Q4,Footwear,1,21.816973
+2017Q1,Footwear,1,21.816973
+2017Q2,Footwear,1,21.816973
+2017Q3,Footwear,1,21.816973
+2017Q4,Footwear,1,21.816973
+2018Q1,Footwear,1,21.816973
+2018Q2,Footwear,1,21.816973
+2018Q3,Footwear,1,21.816973
+2018Q4,Footwear,1,21.816973
+2019Q1,Footwear,1,21.816973
+2019Q2,Footwear,1,21.816973
+2019Q3,Footwear,1,21.816973
+2019Q4,Footwear,1,21.816973
+2020Q1,Footwear,1,21.816973
+2020Q2,Footwear,1,21.816973
+2020Q3,Footwear,1,21.816973
+2020Q4,Footwear,1,21.816973
+2021Q1,Footwear,1,21.816973
+2021Q2,Footwear,1,21.816973
+2021Q3,Footwear,1,21.816973
+2021Q4,Footwear,1,21.816973
+2022Q1,Footwear,1,21.816973
+2022Q2,Footwear,1,21.816973
+2022Q3,Footwear,1,21.816973
+2022Q4,Footwear,1,21.816973
+2023Q1,Footwear,1,21.816973
+2023Q2,Footwear,1,21.816973
+2023Q3,Footwear,1,21.816973
+2023Q4,Footwear,1,21.816973
+2024Q1,Footwear,1,21.816973
+2024Q2,Footwear,1,21.816973
+2024Q3,Footwear,1,21.816973
+2024Q4,Footwear,1,21.816973
+2025Q1,Footwear,1,21.816973
+2025Q2,Footwear,1,21.816973
+2025Q3,Footwear,1,21.816973
+2025Q4,Footwear,1,21.816973
+2026Q1,Footwear,1,21.816973
+2012Q1,"Printing, Publishing and Paper Converters",26.62,286.901631
+2012Q2,"Printing, Publishing and Paper Converters",26.62,297.65843
+2012Q3,"Printing, Publishing and Paper Converters",26.62,308.849831
+2012Q4,"Printing, Publishing and Paper Converters",26.62,305.178588
+2013Q1,"Printing, Publishing and Paper Converters",26.62,303.389328
+2013Q2,"Printing, Publishing and Paper Converters",26.62,342.204902
+2013Q3,"Printing, Publishing and Paper Converters",26.62,351.174502
+2013Q4,"Printing, Publishing and Paper Converters",26.62,352.247679
+2014Q1,"Printing, Publishing and Paper Converters",26.62,327.175255
+2014Q2,"Printing, Publishing and Paper Converters",26.62,334.056358
+2014Q3,"Printing, Publishing and Paper Converters",26.62,334.456658
+2014Q4,"Printing, Publishing and Paper Converters",26.62,341.050007
+2015Q1,"Printing, Publishing and Paper Converters",26.62,296.772384
+2015Q2,"Printing, Publishing and Paper Converters",26.62,304.197774
+2015Q3,"Printing, Publishing and Paper Converters",26.62,291.358137
+2015Q4,"Printing, Publishing and Paper Converters",26.62,330.810655
+2016Q1,"Printing, Publishing and Paper Converters",26.62,293.971629
+2016Q2,"Printing, Publishing and Paper Converters",26.62,275.313797
+2016Q3,"Printing, Publishing and Paper Converters",26.62,288.670485
+2016Q4,"Printing, Publishing and Paper Converters",26.62,350.421483
+2017Q1,"Printing, Publishing and Paper Converters",26.62,294.067436
+2017Q2,"Printing, Publishing and Paper Converters",26.62,267.176593
+2017Q3,"Printing, Publishing and Paper Converters",26.62,274.956141
+2017Q4,"Printing, Publishing and Paper Converters",26.62,268.47052
+2018Q1,"Printing, Publishing and Paper Converters",26.62,235.061627
+2018Q2,"Printing, Publishing and Paper Converters",26.62,222.528894
+2018Q3,"Printing, Publishing and Paper Converters",26.62,233.205753
+2018Q4,"Printing, Publishing and Paper Converters",26.62,228.042204
+2019Q1,"Printing, Publishing and Paper Converters",26.62,203.463343
+2019Q2,"Printing, Publishing and Paper Converters",26.62,202.665284
+2019Q3,"Printing, Publishing and Paper Converters",26.62,211.559194
+2019Q4,"Printing, Publishing and Paper Converters",26.62,205.729183
+2020Q1,"Printing, Publishing and Paper Converters",26.62,185.374659
+2020Q2,"Printing, Publishing and Paper Converters",26.62,178.789455
+2020Q3,"Printing, Publishing and Paper Converters",26.62,186.816152
+2020Q4,"Printing, Publishing and Paper Converters",26.62,181.295943
+2021Q1,"Printing, Publishing and Paper Converters",26.62,164.315248
+2021Q2,"Printing, Publishing and Paper Converters",26.62,159.843446
+2021Q3,"Printing, Publishing and Paper Converters",26.62,165.412905
+2021Q4,"Printing, Publishing and Paper Converters",26.62,160.346946
+2022Q1,"Printing, Publishing and Paper Converters",26.62,147.971408
+2022Q2,"Printing, Publishing and Paper Converters",26.62,144.390485
+2022Q3,"Printing, Publishing and Paper Converters",26.62,148.308492
+2022Q4,"Printing, Publishing and Paper Converters",26.62,143.647668
+2023Q1,"Printing, Publishing and Paper Converters",26.62,130.148906
+2023Q2,"Printing, Publishing and Paper Converters",26.62,129.965288
+2023Q3,"Printing, Publishing and Paper Converters",26.62,133.112384
+2023Q4,"Printing, Publishing and Paper Converters",26.62,129.75675
+2024Q1,"Printing, Publishing and Paper Converters",26.62,129.046346
+2024Q2,"Printing, Publishing and Paper Converters",26.62,126.934122
+2024Q3,"Printing, Publishing and Paper Converters",26.62,130.863377
+2024Q4,"Printing, Publishing and Paper Converters",26.62,127.069564
+2025Q1,"Printing, Publishing and Paper Converters",26.62,122.506607
+2025Q2,"Printing, Publishing and Paper Converters",26.62,125.574125
+2025Q3,"Printing, Publishing and Paper Converters",26.62,129.83786
+2025Q4,"Printing, Publishing and Paper Converters",26.62,125.637029
+2026Q1,"Printing, Publishing and Paper Converters",26.62,119.942395
+2012Q1,Newspaper publishers,5.8,463.952371
+2012Q2,Newspaper publishers,5.8,500.984165
+2012Q3,Newspaper publishers,5.8,486.233948
+2012Q4,Newspaper publishers,5.8,516.531919
+2013Q1,Newspaper publishers,5.8,463.486988
+2013Q2,Newspaper publishers,5.8,470.052325
+2013Q3,Newspaper publishers,5.8,455.829361
+2013Q4,Newspaper publishers,5.8,455.942272
+2014Q1,Newspaper publishers,5.8,409.968214
+2014Q2,Newspaper publishers,5.8,402.951895
+2014Q3,Newspaper publishers,5.8,390.684831
+2014Q4,Newspaper publishers,5.8,390.477014
+2015Q1,Newspaper publishers,5.8,348.487205
+2015Q2,Newspaper publishers,5.8,342.996334
+2015Q3,Newspaper publishers,5.8,332.626928
+2015Q4,Newspaper publishers,5.8,332.623936
+2016Q1,Newspaper publishers,5.8,296.808046
+2016Q2,Newspaper publishers,5.8,292.234452
+2016Q3,Newspaper publishers,5.8,283.465194
+2016Q4,Newspaper publishers,5.8,283.601447
+2017Q1,Newspaper publishers,5.8,253.025333
+2017Q2,Newspaper publishers,5.8,249.206359
+2017Q3,Newspaper publishers,5.8,241.788179
+2017Q4,Newspaper publishers,5.8,242.009928
+2018Q1,Newspaper publishers,5.8,215.885192
+2018Q2,Newspaper publishers,5.8,212.687426
+2018Q3,Newspaper publishers,5.8,206.411302
+2018Q4,Newspaper publishers,5.8,206.675876
+2019Q1,Newspaper publishers,5.8,184.340938
+2019Q2,Newspaper publishers,5.8,181.655131
+2019Q3,Newspaper publishers,5.8,176.345791
+2019Q4,Newspaper publishers,5.8,176.625807
+2020Q1,Newspaper publishers,5.8,157.515717
+2020Q2,Newspaper publishers,5.8,155.253473
+2020Q3,Newspaper publishers,5.8,150.761634
+2020Q4,Newspaper publishers,5.8,151.03958
+2021Q1,Newspaper publishers,5.8,134.679262
+2021Q2,Newspaper publishers,5.8,132.766448
+2021Q3,Newspaper publishers,5.8,128.96526
+2021Q4,Newspaper publishers,5.8,129.228795
+2022Q1,Newspaper publishers,5.8,115.216764
+2022Q2,Newspaper publishers,5.8,113.597526
+2022Q3,Newspaper publishers,5.8,110.384584
+2022Q4,Newspaper publishers,5.8,110.628323
+2023Q1,Newspaper publishers,5.8,98.622257
+2023Q2,Newspaper publishers,5.8,97.248882
+2023Q3,Newspaper publishers,5.8,94.530264
+2023Q4,Newspaper publishers,5.8,94.752899
+2024Q1,Newspaper publishers,5.8,85.066585
+2024Q2,Newspaper publishers,5.8,83.905507
+2024Q3,Newspaper publishers,5.8,81.583667
+2024Q4,Newspaper publishers,5.8,81.77042
+2025Q1,Newspaper publishers,5.8,73.41842
+2025Q2,Newspaper publishers,5.8,72.435233
+2025Q3,Newspaper publishers,5.8,70.452119
+2025Q4,Newspaper publishers,5.8,70.605742
+2026Q1,Newspaper publishers,5.8,63.396392
+2012Q1,Printers,6.82,614.88441
+2012Q2,Printers,6.82,626.457538
+2012Q3,Printers,6.82,676.39298
+2012Q4,Printers,6.82,644.186571
+2013Q1,Printers,6.82,685.732005
+2013Q2,Printers,6.82,835.159473
+2013Q3,Printers,6.82,875.997609
+2013Q4,Printers,6.82,887.426113
+2014Q1,Printers,6.82,831.719986
+2014Q2,Printers,6.82,863.655967
+2014Q3,Printers,6.82,875.389591
+2014Q4,Printers,6.82,908.756397
+2015Q1,Printers,6.82,771.278941
+2015Q2,Printers,6.82,804.195236
+2015Q3,Printers,6.82,761.736631
+2015Q4,Printers,6.82,920.333302
+2016Q1,Printers,6.82,807.517454
+2016Q2,Printers,6.82,735.619815
+2016Q3,Printers,6.82,795.116101
+2016Q4,Printers,6.82,1039.568141
+2017Q1,Printers,6.82,847.797576
+2017Q2,Printers,6.82,745.365103
+2017Q3,Printers,6.82,782.310468
+2017Q4,Printers,6.82,759.659001
+2018Q1,Printers,6.82,652.695604
+2018Q2,Printers,6.82,605.428724
+2018Q3,Printers,6.82,650.265983
+2018Q4,Printers,6.82,632.49616
+2019Q1,Printers,6.82,556.768476
+2019Q2,Printers,6.82,554.872463
+2019Q3,Printers,6.82,591.854258
+2019Q4,Printers,6.82,571.470481
+2020Q1,Printers,6.82,509.481494
+2020Q2,Printers,6.82,484.6805
+2020Q3,Printers,6.82,517.066063
+2020Q4,Printers,6.82,497.857846
+2021Q1,Printers,6.82,447.401146
+2021Q2,Printers,6.82,430.72536
+2021Q3,Printers,6.82,452.956148
+2021Q4,Printers,6.82,435.329826
+2022Q1,Printers,6.82,393.089952
+2022Q2,Printers,6.82,381.06901
+2022Q3,Printers,6.82,400.835887
+2022Q4,Printers,6.82,385.06829
+2023Q1,Printers,6.82,343.809287
+2023Q2,Printers,6.82,334.670499
+2023Q3,Printers,6.82,351.973933
+2023Q4,Printers,6.82,338.123459
+2024Q1,Printers,6.82,346.718554
+2024Q2,Printers,6.82,325.160901
+2024Q3,Printers,6.82,346.205408
+2024Q4,Printers,6.82,333.995375
+2025Q1,Printers,6.82,319.282189
+2025Q2,Printers,6.82,329.60245
+2025Q3,Printers,6.82,349.204522
+2025Q4,Printers,6.82,336.952954
+2026Q1,Printers,6.82,321.796924
+2012Q1,Paper converters,14,53.77757
+2012Q2,Paper converters,14,53.251346
+2012Q3,Paper converters,14,56.316105
+2012Q4,Paper converters,14,52.472606
+2013Q1,Paper converters,14,50.807651
+2013Q2,Paper converters,14,49.100242
+2013Q3,Paper converters,14,52.15366
+2013Q4,Paper converters,14,48.58014
+2014Q1,Paper converters,14,47.089952
+2014Q2,Paper converters,14,47.523254
+2014Q3,Paper converters,14,47.650515
+2014Q4,Paper converters,14,44.01899
+2015Q1,Paper converters,14,44.195193
+2015Q2,Paper converters,14,44.553893
+2015Q3,Paper converters,14,45.119542
+2015Q4,Paper converters,14,42.877692
+2016Q1,Paper converters,14,42.626362
+2016Q2,Paper converters,14,44.069023
+2016Q3,Paper converters,14,44.115599
+2016Q4,Paper converters,14,42.391198
+2017Q1,Paper converters,14,41.32491
+2017Q2,Paper converters,14,41.675287
+2017Q3,Paper converters,14,41.543117
+2017Q4,Paper converters,14,40.153805
+2018Q1,Paper converters,14,39.558741
+2018Q2,Paper converters,14,40.079156
+2018Q3,Paper converters,14,41.1384
+2018Q4,Paper converters,14,39.867113
+2019Q1,Paper converters,14,39.275411
+2019Q2,Paper converters,14,39.794279
+2019Q3,Paper converters,14,40.889581
+2019Q4,Paper converters,14,39.618034
+2020Q1,Paper converters,14,39.02989
+2020Q2,Paper converters,14,39.527438
+2020Q3,Paper converters,14,40.874138
+2020Q4,Paper converters,14,39.619853
+2021Q1,Paper converters,14,38.68974
+2021Q2,Paper converters,14,39.102869
+2021Q3,Paper converters,14,40.438006
+2021Q4,Paper converters,14,39.282805
+2022Q1,Paper converters,14,42.13344
+2022Q2,Paper converters,14,41.851315
+2022Q3,Paper converters,14,41.002909
+2022Q4,Paper converters,14,39.72078
+2023Q1,Paper converters,14,39.126818
+2023Q2,Paper converters,14,43.798546
+2023Q3,Paper converters,14,42.479564
+2023Q4,Paper converters,14,42.753991
+2024Q1,Paper converters,14,41.229072
+2024Q2,Paper converters,14,48.195502
+2024Q3,Paper converters,14,46.376925
+2024Q4,Paper converters,14,45.033921
+2025Q1,Paper converters,14,46.985323
+2025Q2,Paper converters,14,48.197868
+2025Q3,Paper converters,14,47.577623
+2025Q4,Paper converters,14,45.494661
+2026Q1,Paper converters,14,45.036604
+2012Q1,Wood and Related Products,7,1064.742067
+2012Q2,Wood and Related Products,7,1062.398575
+2012Q3,Wood and Related Products,7,1039.474663
+2012Q4,Wood and Related Products,7,1022.718905
+2013Q1,Wood and Related Products,7,990.589937
+2013Q2,Wood and Related Products,7,989.870335
+2013Q3,Wood and Related Products,7,967.505315
+2013Q4,Wood and Related Products,7,951.502506
+2014Q1,Wood and Related Products,7,936.38756
+2014Q2,Wood and Related Products,7,935.264383
+2014Q3,Wood and Related Products,7,939.365812
+2014Q4,Wood and Related Products,7,923.367824
+2015Q1,Wood and Related Products,7,922.016593
+2015Q2,Wood and Related Products,7,920.282914
+2015Q3,Wood and Related Products,7,897.250659
+2015Q4,Wood and Related Products,7,890.653604
+2016Q1,Wood and Related Products,7,860.758685
+2016Q2,Wood and Related Products,7,868.350118
+2016Q3,Wood and Related Products,7,860.78623
+2016Q4,Wood and Related Products,7,766.267156
+2017Q1,Wood and Related Products,7,750.313951
+2017Q2,Wood and Related Products,7,747.920165
+2017Q3,Wood and Related Products,7,747.106349
+2017Q4,Wood and Related Products,7,694.813978
+2018Q1,Wood and Related Products,7,690.532811
+2018Q2,Wood and Related Products,7,689.214187
+2018Q3,Wood and Related Products,7,693.753511
+2018Q4,Wood and Related Products,7,666.376224
+2019Q1,Wood and Related Products,7,669.669394
+2019Q2,Wood and Related Products,7,668.993152
+2019Q3,Wood and Related Products,7,676.847216
+2019Q4,Wood and Related Products,7,663.932149
+2020Q1,Wood and Related Products,7,670.154084
+2020Q2,Wood and Related Products,7,669.369715
+2020Q3,Wood and Related Products,7,679.425837
+2020Q4,Wood and Related Products,7,664.827578
+2021Q1,Wood and Related Products,7,672.225185
+2021Q2,Wood and Related Products,7,671.427377
+2021Q3,Wood and Related Products,7,682.929845
+2021Q4,Wood and Related Products,7,671.196593
+2022Q1,Wood and Related Products,7,679.947962
+2022Q2,Wood and Related Products,7,679.15219
+2022Q3,Wood and Related Products,7,692.289623
+2022Q4,Wood and Related Products,7,680.636741
+2023Q1,Wood and Related Products,7,688.423036
+2023Q2,Wood and Related Products,7,687.668592
+2023Q3,Wood and Related Products,7,702.659211
+2023Q4,Wood and Related Products,7,694.128927
+2024Q1,Wood and Related Products,7,701.656686
+2024Q2,Wood and Related Products,7,701.081326
+2024Q3,Wood and Related Products,7,709.830378
+2024Q4,Wood and Related Products,7,697.581418
+2025Q1,Wood and Related Products,7,705.51343
+2025Q2,Wood and Related Products,7,704.773643
+2025Q3,Wood and Related Products,7,715.861798
+2025Q4,Wood and Related Products,7,703.858469
+2026Q1,Wood and Related Products,7,710.604888
+2012Q1,Sawmills and other wooden building materials,4,43.784309
+2012Q2,Sawmills and other wooden building materials,4,41.12347
+2012Q3,Sawmills and other wooden building materials,4,43.74529
+2012Q4,Sawmills and other wooden building materials,4,41.531685
+2013Q1,Sawmills and other wooden building materials,4,42.187452
+2013Q2,Sawmills and other wooden building materials,4,42.603962
+2013Q3,Sawmills and other wooden building materials,4,41.498326
+2013Q4,Sawmills and other wooden building materials,4,38.600903
+2014Q1,Sawmills and other wooden building materials,4,39.928581
+2014Q2,Sawmills and other wooden building materials,4,39.870046
+2014Q3,Sawmills and other wooden building materials,4,39.243811
+2014Q4,Sawmills and other wooden building materials,4,35.66545
+2015Q1,Sawmills and other wooden building materials,4,38.930403
+2015Q2,Sawmills and other wooden building materials,4,37.791234
+2015Q3,Sawmills and other wooden building materials,4,38.054286
+2015Q4,Sawmills and other wooden building materials,4,34.595064
+2016Q1,Sawmills and other wooden building materials,4,37.459095
+2016Q2,Sawmills and other wooden building materials,4,36.85811
+2016Q3,Sawmills and other wooden building materials,4,35.624823
+2016Q4,Sawmills and other wooden building materials,4,31.895655
+2017Q1,Sawmills and other wooden building materials,4,35.652817
+2017Q2,Sawmills and other wooden building materials,4,35.010867
+2017Q3,Sawmills and other wooden building materials,4,35.103977
+2017Q4,Sawmills and other wooden building materials,4,31.342924
+2018Q1,Sawmills and other wooden building materials,4,34.441339
+2018Q2,Sawmills and other wooden building materials,4,33.879192
+2018Q3,Sawmills and other wooden building materials,4,32.693231
+2018Q4,Sawmills and other wooden building materials,4,29.195272
+2019Q1,Sawmills and other wooden building materials,4,33.761877
+2019Q2,Sawmills and other wooden building materials,4,33.270172
+2019Q3,Sawmills and other wooden building materials,4,30.934367
+2019Q4,Sawmills and other wooden building materials,4,27.452107
+2020Q1,Sawmills and other wooden building materials,4,31.689403
+2020Q2,Sawmills and other wooden building materials,4,30.358598
+2020Q3,Sawmills and other wooden building materials,4,28.747906
+2020Q4,Sawmills and other wooden building materials,4,25.64713
+2021Q1,Sawmills and other wooden building materials,4,29.89651
+2021Q2,Sawmills and other wooden building materials,4,28.542384
+2021Q3,Sawmills and other wooden building materials,4,27.234949
+2021Q4,Sawmills and other wooden building materials,4,24.59099
+2022Q1,Sawmills and other wooden building materials,4,28.754855
+2022Q2,Sawmills and other wooden building materials,4,27.404828
+2022Q3,Sawmills and other wooden building materials,4,28.693172
+2022Q4,Sawmills and other wooden building materials,4,26.418422
+2023Q1,Sawmills and other wooden building materials,4,28.687307
+2023Q2,Sawmills and other wooden building materials,4,27.410153
+2023Q3,Sawmills and other wooden building materials,4,31.662943
+2023Q4,Sawmills and other wooden building materials,4,35.085212
+2024Q1,Sawmills and other wooden building materials,4,36.755934
+2024Q2,Sawmills and other wooden building materials,4,35.79273
+2024Q3,Sawmills and other wooden building materials,4,28.840568
+2024Q4,Sawmills and other wooden building materials,4,25.990616
+2025Q1,Sawmills and other wooden building materials,4,28.221183
+2025Q2,Sawmills and other wooden building materials,4,26.97079
+2025Q3,Sawmills and other wooden building materials,4,23.826221
+2025Q4,Sawmills and other wooden building materials,4,21.644607
+2026Q1,Sawmills and other wooden building materials,4,21.650892
+2012Q1,Furniture and other wood products,3,2426.019076
+2012Q2,Furniture and other wood products,3,2424.098716
+2012Q3,Furniture and other wood products,3,2367.113828
+2012Q4,Furniture and other wood products,3,2330.968531
+2013Q1,Furniture and other wood products,3,2255.126585
+2013Q2,Furniture and other wood products,3,2252.892165
+2013Q3,Furniture and other wood products,3,2202.1813
+2013Q4,Furniture and other wood products,3,2168.704642
+2014Q1,Furniture and other wood products,3,2131.666198
+2014Q2,Furniture and other wood products,3,2129.123498
+2014Q3,Furniture and other wood products,3,2139.528481
+2014Q4,Furniture and other wood products,3,2106.97099
+2015Q1,Furniture and other wood products,3,2099.464845
+2015Q2,Furniture and other wood products,3,2096.938489
+2015Q3,Furniture and other wood products,3,2042.845822
+2015Q4,Furniture and other wood products,3,2032.064992
+2016Q1,Furniture and other wood products,3,1958.491472
+2016Q2,Furniture and other wood products,3,1977.006129
+2016Q3,Furniture and other wood products,3,1961.001441
+2016Q4,Furniture and other wood products,3,1745.429158
+2017Q1,Furniture and other wood products,3,1703.195464
+2017Q2,Furniture and other wood products,3,1698.465895
+2017Q3,Furniture and other wood products,3,1696.442845
+2017Q4,Furniture and other wood products,3,1579.442051
+2018Q1,Furniture and other wood products,3,1565.32144
+2018Q2,Furniture and other wood products,3,1562.994181
+2018Q3,Furniture and other wood products,3,1575.167219
+2018Q4,Furniture and other wood products,3,1515.950827
+2019Q1,Furniture and other wood products,3,1517.546083
+2019Q2,Furniture and other wood products,3,1516.623793
+2019Q3,Furniture and other wood products,3,1538.064347
+2019Q4,Furniture and other wood products,3,1512.572204
+2020Q1,Furniture and other wood products,3,1521.440324
+2020Q2,Furniture and other wood products,3,1521.384538
+2020Q3,Furniture and other wood products,3,1546.996411
+2020Q4,Furniture and other wood products,3,1517.068176
+2021Q1,Furniture and other wood products,3,1528.663418
+2021Q2,Furniture and other wood products,3,1528.607367
+2021Q3,Furniture and other wood products,3,1557.189708
+2021Q4,Furniture and other wood products,3,1533.337396
+2022Q1,Furniture and other wood products,3,1548.205439
+2022Q2,Furniture and other wood products,3,1548.148672
+2022Q3,Furniture and other wood products,3,1577.084891
+2022Q4,Furniture and other wood products,3,1552.927834
+2023Q1,Furniture and other wood products,3,1568.070674
+2023Q2,Furniture and other wood products,3,1568.013178
+2023Q3,Furniture and other wood products,3,1597.320902
+2023Q4,Furniture and other wood products,3,1572.853879
+2024Q1,Furniture and other wood products,3,1588.191021
+2024Q2,Furniture and other wood products,3,1588.132787
+2024Q3,Furniture and other wood products,3,1617.816791
+2024Q4,Furniture and other wood products,3,1593.035821
+2025Q1,Furniture and other wood products,3,1608.569761
+2025Q2,Furniture and other wood products,3,1608.51078
+2025Q3,Furniture and other wood products,3,1638.575901
+2025Q4,Furniture and other wood products,3,1613.476953
+2026Q1,Furniture and other wood products,3,1629.210217
+2012Q1,Chemicals,43,364.108954
+2012Q2,Chemicals,43,326.160179
+2012Q3,Chemicals,43,346.421775
+2012Q4,Chemicals,43,340.05423
+2013Q1,Chemicals,43,343.761599
+2013Q2,Chemicals,43,347.430305
+2013Q3,Chemicals,43,338.058153
+2013Q4,Chemicals,43,332.994604
+2014Q1,Chemicals,43,324.584322
+2014Q2,Chemicals,43,332.808695
+2014Q3,Chemicals,43,329.694855
+2014Q4,Chemicals,43,313.585293
+2015Q1,Chemicals,43,303.840647
+2015Q2,Chemicals,43,315.449208
+2015Q3,Chemicals,43,304.591425
+2015Q4,Chemicals,43,298.503865
+2016Q1,Chemicals,43,287.763619
+2016Q2,Chemicals,43,300.54436
+2016Q3,Chemicals,43,280.019654
+2016Q4,Chemicals,43,298.757801
+2017Q1,Chemicals,43,294.341824
+2017Q2,Chemicals,43,309.234151
+2017Q3,Chemicals,43,302.937926
+2017Q4,Chemicals,43,323.724636
+2018Q1,Chemicals,43,309.982423
+2018Q2,Chemicals,43,331.964186
+2018Q3,Chemicals,43,306.66209
+2018Q4,Chemicals,43,332.750714
+2019Q1,Chemicals,43,313.292965
+2019Q2,Chemicals,43,329.111781
+2019Q3,Chemicals,43,322.05552
+2019Q4,Chemicals,43,337.202506
+2020Q1,Chemicals,43,364.779301
+2020Q2,Chemicals,43,344.765498
+2020Q3,Chemicals,43,359.093322
+2020Q4,Chemicals,43,381.328495
+2021Q1,Chemicals,43,391.682017
+2021Q2,Chemicals,43,376.504328
+2021Q3,Chemicals,43,360.820276
+2021Q4,Chemicals,43,388.445163
+2022Q1,Chemicals,43,400.259987
+2022Q2,Chemicals,43,399.443306
+2022Q3,Chemicals,43,374.220732
+2022Q4,Chemicals,43,398.273557
+2023Q1,Chemicals,43,401.006664
+2023Q2,Chemicals,43,408.468893
+2023Q3,Chemicals,43,377.984895
+2023Q4,Chemicals,43,383.154766
+2024Q1,Chemicals,43,425.423286
+2024Q2,Chemicals,43,447.899307
+2024Q3,Chemicals,43,429.227174
+2024Q4,Chemicals,43,442.698654
+2025Q1,Chemicals,43,442.49862
+2025Q2,Chemicals,43,422.187528
+2025Q3,Chemicals,43,400.744075
+2025Q4,Chemicals,43,407.751641
+2026Q1,Chemicals,43,397.768056
+2012Q1,Industrial gases and paints,6,390.849667
+2012Q2,Industrial gases and paints,6,268.664496
+2012Q3,Industrial gases and paints,6,255.086437
+2012Q4,Industrial gases and paints,6,251.243258
+2013Q1,Industrial gases and paints,6,249.172851
+2013Q2,Industrial gases and paints,6,246.914647
+2013Q3,Industrial gases and paints,6,254.808507
+2013Q4,Industrial gases and paints,6,200.915923
+2014Q1,Industrial gases and paints,6,202.118211
+2014Q2,Industrial gases and paints,6,193.438746
+2014Q3,Industrial gases and paints,6,203.097965
+2014Q4,Industrial gases and paints,6,164.521169
+2015Q1,Industrial gases and paints,6,158.581932
+2015Q2,Industrial gases and paints,6,152.591678
+2015Q3,Industrial gases and paints,6,157.917874
+2015Q4,Industrial gases and paints,6,131.356608
+2016Q1,Industrial gases and paints,6,132.633499
+2016Q2,Industrial gases and paints,6,164.753348
+2016Q3,Industrial gases and paints,6,154.547436
+2016Q4,Industrial gases and paints,6,158.662506
+2017Q1,Industrial gases and paints,6,148.817397
+2017Q2,Industrial gases and paints,6,143.684565
+2017Q3,Industrial gases and paints,6,142.342743
+2017Q4,Industrial gases and paints,6,143.820521
+2018Q1,Industrial gases and paints,6,131.006119
+2018Q2,Industrial gases and paints,6,127.112889
+2018Q3,Industrial gases and paints,6,126.3736
+2018Q4,Industrial gases and paints,6,127.999559
+2019Q1,Industrial gases and paints,6,112.70625
+2019Q2,Industrial gases and paints,6,110.391835
+2019Q3,Industrial gases and paints,6,110.704155
+2019Q4,Industrial gases and paints,6,120.198676
+2020Q1,Industrial gases and paints,6,98.238455
+2020Q2,Industrial gases and paints,6,97.504317
+2020Q3,Industrial gases and paints,6,99.475599
+2020Q4,Industrial gases and paints,6,111.407988
+2021Q1,Industrial gases and paints,6,100.117317
+2021Q2,Industrial gases and paints,6,93.793876
+2021Q3,Industrial gases and paints,6,94.019157
+2021Q4,Industrial gases and paints,6,105.747215
+2022Q1,Industrial gases and paints,6,94.52285
+2022Q2,Industrial gases and paints,6,93.492858
+2022Q3,Industrial gases and paints,6,91.615905
+2022Q4,Industrial gases and paints,6,100.164289
+2023Q1,Industrial gases and paints,6,106.570084
+2023Q2,Industrial gases and paints,6,103.864043
+2023Q3,Industrial gases and paints,6,100.511281
+2023Q4,Industrial gases and paints,6,128.555237
+2024Q1,Industrial gases and paints,6,121.538589
+2024Q2,Industrial gases and paints,6,118.685269
+2024Q3,Industrial gases and paints,6,115.872991
+2024Q4,Industrial gases and paints,6,126.671078
+2025Q1,Industrial gases and paints,6,119.757147
+2025Q2,Industrial gases and paints,6,116.97959
+2025Q3,Industrial gases and paints,6,114.324876
+2025Q4,Industrial gases and paints,6,124.97945
+2026Q1,Industrial gases and paints,6,118.157721
+2012Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,875.456392
+2012Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,787.872097
+2012Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,805.337504
+2012Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,797.898472
+2013Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,824.743529
+2013Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,815.514578
+2013Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,813.588216
+2013Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,811.999505
+2014Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,775.389966
+2014Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,781.03462
+2014Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,773.995121
+2014Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,759.351064
+2015Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,730.95915
+2015Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,748.433654
+2015Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,712.416509
+2015Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,764.129409
+2016Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,736.055973
+2016Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,758.450471
+2016Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,721.836529
+2016Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,774.399336
+2017Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,759.194808
+2017Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,800.929348
+2017Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,819.368976
+2017Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,878.334158
+2018Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,831.637122
+2018Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,861.065769
+2018Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,807.186174
+2018Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,891.695583
+2019Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,873.313788
+2019Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,882.270571
+2019Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,869.351593
+2019Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,921.810944
+2020Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,901.432847
+2020Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,910.455252
+2020Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,936.98906
+2020Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,993.375474
+2021Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,971.370227
+2021Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,1025.715574
+2021Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,978.724866
+2021Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,1001.069602
+2022Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,1011.982137
+2022Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,1073.928787
+2022Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,1029.502948
+2022Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,1072.676961
+2023Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,1035.11434
+2023Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,1119.841027
+2023Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,1073.41106
+2023Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,1091.593835
+2024Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,1284.493658
+2024Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,1402.630427
+2024Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,1376.843834
+2024Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,1451.813349
+2025Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,1432.174215
+2025Q2,"Pharmaceuticals, cosmetics and other household chemicals",10,1373.193063
+2025Q3,"Pharmaceuticals, cosmetics and other household chemicals",10,1323.466601
+2025Q4,"Pharmaceuticals, cosmetics and other household chemicals",10,1369.820688
+2026Q1,"Pharmaceuticals, cosmetics and other household chemicals",10,1322.959298
+2012Q1,"Clay bricks, blocks and tiles",3,748.245443
+2012Q2,"Clay bricks, blocks and tiles",3,714.435423
+2012Q3,"Clay bricks, blocks and tiles",3,715.77556
+2012Q4,"Clay bricks, blocks and tiles",3,713.208563
+2013Q1,"Clay bricks, blocks and tiles",3,701.428581
+2013Q2,"Clay bricks, blocks and tiles",3,694.484168
+2013Q3,"Clay bricks, blocks and tiles",3,695.722779
+2013Q4,"Clay bricks, blocks and tiles",3,705.186463
+2014Q1,"Clay bricks, blocks and tiles",3,697.053829
+2014Q2,"Clay bricks, blocks and tiles",3,683.251581
+2014Q3,"Clay bricks, blocks and tiles",3,710.485618
+2014Q4,"Clay bricks, blocks and tiles",3,718.668582
+2015Q1,"Clay bricks, blocks and tiles",3,681.166623
+2015Q2,"Clay bricks, blocks and tiles",3,665.888897
+2015Q3,"Clay bricks, blocks and tiles",3,664.84311
+2015Q4,"Clay bricks, blocks and tiles",3,654.298487
+2016Q1,"Clay bricks, blocks and tiles",3,654.851134
+2016Q2,"Clay bricks, blocks and tiles",3,621.834565
+2016Q3,"Clay bricks, blocks and tiles",3,598.913362
+2016Q4,"Clay bricks, blocks and tiles",3,612.538036
+2017Q1,"Clay bricks, blocks and tiles",3,604.762735
+2017Q2,"Clay bricks, blocks and tiles",3,575.634768
+2017Q3,"Clay bricks, blocks and tiles",3,552.224281
+2017Q4,"Clay bricks, blocks and tiles",3,546.985361
+2018Q1,"Clay bricks, blocks and tiles",3,511.937644
+2018Q2,"Clay bricks, blocks and tiles",3,513.160162
+2018Q3,"Clay bricks, blocks and tiles",3,496.654576
+2018Q4,"Clay bricks, blocks and tiles",3,508.200527
+2019Q1,"Clay bricks, blocks and tiles",3,501.383631
+2019Q2,"Clay bricks, blocks and tiles",3,483.685436
+2019Q3,"Clay bricks, blocks and tiles",3,594.674373
+2019Q4,"Clay bricks, blocks and tiles",3,514.213075
+2020Q1,"Clay bricks, blocks and tiles",3,617.34713
+2020Q2,"Clay bricks, blocks and tiles",3,525.165044
+2020Q3,"Clay bricks, blocks and tiles",3,704.931073
+2020Q4,"Clay bricks, blocks and tiles",3,571.209888
+2021Q1,"Clay bricks, blocks and tiles",3,685.787143
+2021Q2,"Clay bricks, blocks and tiles",3,583.359946
+2021Q3,"Clay bricks, blocks and tiles",3,583.742187
+2021Q4,"Clay bricks, blocks and tiles",3,583.742187
+2022Q1,"Clay bricks, blocks and tiles",3,700.847351
+2022Q2,"Clay bricks, blocks and tiles",3,596.170805
+2022Q3,"Clay bricks, blocks and tiles",3,616.89894
+2022Q4,"Clay bricks, blocks and tiles",3,595.250273
+2023Q1,"Clay bricks, blocks and tiles",3,609.827811
+2023Q2,"Clay bricks, blocks and tiles",3,518.745682
+2023Q3,"Clay bricks, blocks and tiles",3,536.780401
+2023Q4,"Clay bricks, blocks and tiles",3,517.943312
+2024Q1,"Clay bricks, blocks and tiles",3,517.9831
+2024Q2,"Clay bricks, blocks and tiles",3,440.618633
+2024Q3,"Clay bricks, blocks and tiles",3,455.937218
+2024Q4,"Clay bricks, blocks and tiles",3,439.937137
+2025Q1,"Clay bricks, blocks and tiles",3,439.970935
+2025Q2,"Clay bricks, blocks and tiles",3,374.258141
+2025Q3,"Clay bricks, blocks and tiles",3,387.269657
+2025Q4,"Clay bricks, blocks and tiles",3,373.679308
+2026Q1,"Clay bricks, blocks and tiles",3,373.708018
+2012Q1,Cement,11,66.222623
+2012Q2,Cement,11,66.179434
+2012Q3,Cement,11,124.608451
+2012Q4,Cement,11,119.63768
+2013Q1,Cement,11,117.457497
+2013Q2,Cement,11,129.780195
+2013Q3,Cement,11,96.616192
+2013Q4,Cement,11,117.741969
+2014Q1,Cement,11,104.003822
+2014Q2,Cement,11,135.668877
+2014Q3,Cement,11,127.813078
+2014Q4,Cement,11,114.217167
+2015Q1,Cement,11,117.690142
+2015Q2,Cement,11,136.958789
+2015Q3,Cement,11,129.028129
+2015Q4,Cement,11,109.735296
+2016Q1,Cement,11,103.198202
+2016Q2,Cement,11,108.154001
+2016Q3,Cement,11,97.220263
+2016Q4,Cement,11,106.742007
+2017Q1,Cement,11,90.669349
+2017Q2,Cement,11,108.29451
+2017Q3,Cement,11,99.084302
+2017Q4,Cement,11,108.788592
+2018Q1,Cement,11,92.407852
+2018Q2,Cement,11,110.371039
+2018Q3,Cement,11,100.984044
+2018Q4,Cement,11,90.4845
+2019Q1,Cement,11,91.973658
+2019Q2,Cement,11,109.852442
+2019Q3,Cement,11,97.104516
+2019Q4,Cement,11,98.333389
+2020Q1,Cement,11,94.833925
+2020Q2,Cement,11,62.150184
+2020Q3,Cement,11,106.374613
+2020Q4,Cement,11,100.511844
+2021Q1,Cement,11,114.862123
+2021Q2,Cement,11,67.488926
+2021Q3,Cement,11,111.849256
+2021Q4,Cement,11,117.685535
+2022Q1,Cement,11,105.800486
+2022Q2,Cement,11,106.822051
+2022Q3,Cement,11,108.980927
+2022Q4,Cement,11,85.574194
+2023Q1,Cement,11,99.950962
+2023Q2,Cement,11,111.218696
+2023Q3,Cement,11,97.706284
+2023Q4,Cement,11,105.37493
+2024Q1,Cement,11,83.628959
+2024Q2,Cement,11,108.693
+2024Q3,Cement,11,101.425724
+2024Q4,Cement,11,93.931561
+2025Q1,Cement,11,104.396554
+2025Q2,Cement,11,112.733767
+2025Q3,Cement,11,102.161665
+2025Q4,Cement,11,91.709917
+2026Q1,Cement,11,92.021454
+2012Q1,Concrete products,4,183.869297
+2012Q2,Concrete products,4,203.634734
+2012Q3,Concrete products,4,199.517009
+2012Q4,Concrete products,4,184.992972
+2013Q1,Concrete products,4,193.262783
+2013Q2,Concrete products,4,230.481945
+2013Q3,Concrete products,4,210.298961
+2013Q4,Concrete products,4,197.895641
+2014Q1,Concrete products,4,232.158324
+2014Q2,Concrete products,4,280.387261
+2014Q3,Concrete products,4,249.119543
+2014Q4,Concrete products,4,217.752975
+2015Q1,Concrete products,4,217.453513
+2015Q2,Concrete products,4,269.298842
+2015Q3,Concrete products,4,254.455564
+2015Q4,Concrete products,4,174.516442
+2016Q1,Concrete products,4,158.965648
+2016Q2,Concrete products,4,175.386405
+2016Q3,Concrete products,4,135.578652
+2016Q4,Concrete products,4,127.0011
+2017Q1,Concrete products,4,145.876562
+2017Q2,Concrete products,4,137.744379
+2017Q3,Concrete products,4,111.927295
+2017Q4,Concrete products,4,104.95636
+2018Q1,Concrete products,4,105.769757
+2018Q2,Concrete products,4,151.737956
+2018Q3,Concrete products,4,123.103432
+2018Q4,Concrete products,4,116.328205
+2019Q1,Concrete products,4,115.878148
+2019Q2,Concrete products,4,168.56818
+2019Q3,Concrete products,4,136.599505
+2019Q4,Concrete products,4,130.20892
+2020Q1,Concrete products,4,128.3219
+2020Q2,Concrete products,4,127.382592
+2020Q3,Concrete products,4,102.956073
+2020Q4,Concrete products,4,98.26414
+2021Q1,Concrete products,4,97.194909
+2021Q2,Concrete products,4,96.556395
+2021Q3,Concrete products,4,77.844746
+2021Q4,Concrete products,4,74.496747
+2022Q1,Concrete products,4,73.991297
+2022Q2,Concrete products,4,73.560057
+2022Q3,Concrete products,4,59.143487
+2022Q4,Concrete products,4,56.63488
+2023Q1,Concrete products,4,56.416466
+2023Q2,Concrete products,4,56.128144
+2023Q3,Concrete products,4,45.048141
+2023Q4,Concrete products,4,43.158924
+2024Q1,Concrete products,4,43.161669
+2024Q2,Concrete products,4,42.970596
+2024Q3,Concrete products,4,34.411163
+2024Q4,Concrete products,4,32.981616
+2025Q1,Concrete products,4,33.111302
+2025Q2,Concrete products,4,32.985871
+2025Q3,Concrete products,4,27.002183
+2025Q4,Concrete products,4,25.967648
+2026Q1,Concrete products,4,26.163713
+2012Q1,Glass and palstic products for construction,9,94.262306
+2012Q2,Glass and palstic products for construction,9,94.262306
+2012Q3,Glass and palstic products for construction,9,110.683888
+2012Q4,Glass and palstic products for construction,9,104.475062
+2013Q1,Glass and palstic products for construction,9,96.656335
+2013Q2,Glass and palstic products for construction,9,96.656335
+2013Q3,Glass and palstic products for construction,9,97.847233
+2013Q4,Glass and palstic products for construction,9,87.885975
+2014Q1,Glass and palstic products for construction,9,91.853344
+2014Q2,Glass and palstic products for construction,9,75.125976
+2014Q3,Glass and palstic products for construction,9,76.051211
+2014Q4,Glass and palstic products for construction,9,68.902607
+2015Q1,Glass and palstic products for construction,9,66.239918
+2015Q2,Glass and palstic products for construction,9,64.780068
+2015Q3,Glass and palstic products for construction,9,66.010879
+2015Q4,Glass and palstic products for construction,9,59.79811
+2016Q1,Glass and palstic products for construction,9,53.542077
+2016Q2,Glass and palstic products for construction,9,65.95993
+2016Q3,Glass and palstic products for construction,9,54.079739
+2016Q4,Glass and palstic products for construction,9,70.092941
+2017Q1,Glass and palstic products for construction,9,86.298744
+2017Q2,Glass and palstic products for construction,9,106.282913
+2017Q3,Glass and palstic products for construction,9,87.141698
+2017Q4,Glass and palstic products for construction,9,112.937622
+2018Q1,Glass and palstic products for construction,9,139.050881
+2018Q2,Glass and palstic products for construction,9,171.179027
+2018Q3,Glass and palstic products for construction,9,140.351619
+2018Q4,Glass and palstic products for construction,9,182.009292
+2019Q1,Glass and palstic products for construction,9,120.31649
+2019Q2,Glass and palstic products for construction,9,148.115996
+2019Q3,Glass and palstic products for construction,9,121.341743
+2019Q4,Glass and palstic products for construction,9,157.251566
+2020Q1,Glass and palstic products for construction,9,297.027618
+2020Q2,Glass and palstic products for construction,9,262.962276
+2020Q3,Glass and palstic products for construction,9,197.503376
+2020Q4,Glass and palstic products for construction,9,286.956233
+2021Q1,Glass and palstic products for construction,9,313.144016
+2021Q2,Glass and palstic products for construction,9,276.787055
+2021Q3,Glass and palstic products for construction,9,207.884546
+2021Q4,Glass and palstic products for construction,9,301.578697
+2022Q1,Glass and palstic products for construction,9,329.100933
+2022Q2,Glass and palstic products for construction,9,290.891327
+2022Q3,Glass and palstic products for construction,9,217.856177
+2022Q4,Glass and palstic products for construction,9,316.04457
+2023Q1,Glass and palstic products for construction,9,344.234753
+2023Q2,Glass and palstic products for construction,9,304.268065
+2023Q3,Glass and palstic products for construction,9,227.874368
+2023Q4,Glass and palstic products for construction,9,211.4217
+2024Q1,Glass and palstic products for construction,9,230.279852
+2024Q2,Glass and palstic products for construction,9,203.54367
+2024Q3,Glass and palstic products for construction,9,152.439216
+2024Q4,Glass and palstic products for construction,9,141.433011
+2025Q1,Glass and palstic products for construction,9,154.048392
+2025Q2,Glass and palstic products for construction,9,136.162911
+2025Q3,Glass and palstic products for construction,9,101.975991
+2025Q4,Glass and palstic products for construction,9,94.613262
+2026Q1,Glass and palstic products for construction,9,103.052468
+2012Q1,Assembly Type and Related Products,61,1435.798689
+2012Q2,Assembly Type and Related Products,61,1498.532896
+2012Q3,Assembly Type and Related Products,61,1616.071029
+2012Q4,Assembly Type and Related Products,61,1510.251208
+2013Q1,Assembly Type and Related Products,61,1454.765904
+2013Q2,Assembly Type and Related Products,61,1400.609095
+2013Q3,Assembly Type and Related Products,61,1509.125882
+2013Q4,Assembly Type and Related Products,61,1411.357159
+2014Q1,Assembly Type and Related Products,61,1449.143517
+2014Q2,Assembly Type and Related Products,61,1266.151767
+2014Q3,Assembly Type and Related Products,61,1369.938956
+2014Q4,Assembly Type and Related Products,61,1191.535349
+2015Q1,Assembly Type and Related Products,61,970.584322
+2015Q2,Assembly Type and Related Products,61,1031.478602
+2015Q3,Assembly Type and Related Products,61,999.865468
+2015Q4,Assembly Type and Related Products,61,359.32361
+2016Q1,Assembly Type and Related Products,61,262.820206
+2016Q2,Assembly Type and Related Products,61,259.857725
+2016Q3,Assembly Type and Related Products,61,264.361273
+2016Q4,Assembly Type and Related Products,61,252.227153
+2017Q1,Assembly Type and Related Products,61,239.644403
+2017Q2,Assembly Type and Related Products,61,246.091467
+2017Q3,Assembly Type and Related Products,61,249.026575
+2017Q4,Assembly Type and Related Products,61,244.27072
+2018Q1,Assembly Type and Related Products,61,225.755531
+2018Q2,Assembly Type and Related Products,61,231.667181
+2018Q3,Assembly Type and Related Products,61,238.099072
+2018Q4,Assembly Type and Related Products,61,232.16473
+2019Q1,Assembly Type and Related Products,61,252.549313
+2019Q2,Assembly Type and Related Products,61,259.733433
+2019Q3,Assembly Type and Related Products,61,263.488781
+2019Q4,Assembly Type and Related Products,61,257.915099
+2020Q1,Assembly Type and Related Products,61,267.501365
+2020Q2,Assembly Type and Related Products,61,216.239859
+2020Q3,Assembly Type and Related Products,61,366.069181
+2020Q4,Assembly Type and Related Products,61,432.789583
+2021Q1,Assembly Type and Related Products,61,405.778532
+2021Q2,Assembly Type and Related Products,61,265.009363
+2021Q3,Assembly Type and Related Products,61,1061.591274
+2021Q4,Assembly Type and Related Products,61,1105.930323
+2022Q1,Assembly Type and Related Products,61,4578.903048
+2022Q2,Assembly Type and Related Products,61,6888.926529
+2022Q3,Assembly Type and Related Products,61,8761.372329
+2022Q4,Assembly Type and Related Products,61,7597.822206
+2023Q1,Assembly Type and Related Products,61,6071.847573
+2023Q2,Assembly Type and Related Products,61,23893.54176
+2023Q3,Assembly Type and Related Products,61,13501.27957
+2023Q4,Assembly Type and Related Products,61,33865.646966
+2024Q1,Assembly Type and Related Products,61,20254.947529
+2024Q2,Assembly Type and Related Products,61,43318.967647
+2024Q3,Assembly Type and Related Products,61,46603.871041
+2024Q4,Assembly Type and Related Products,61,61022.0
+2025Q1,Assembly Type and Related Products,61,93601.865507
+2025Q2,Assembly Type and Related Products,61,63145.755652
+2025Q3,Assembly Type and Related Products,61,156308.740294
+2025Q4,Assembly Type and Related Products,61,229452.887235
+2026Q1,Assembly Type and Related Products,61,294618.120925
+2012Q1,Motor vehicle parts,2,77.432944
+2012Q2,Motor vehicle parts,2,77.432944
+2012Q3,Motor vehicle parts,2,77.432944
+2012Q4,Motor vehicle parts,2,77.432944
+2013Q1,Motor vehicle parts,2,77.432944
+2013Q2,Motor vehicle parts,2,77.432944
+2013Q3,Motor vehicle parts,2,77.432944
+2013Q4,Motor vehicle parts,2,77.432944
+2014Q1,Motor vehicle parts,2,77.432944
+2014Q2,Motor vehicle parts,2,77.432944
+2014Q3,Motor vehicle parts,2,77.432944
+2014Q4,Motor vehicle parts,2,77.432944
+2015Q1,Motor vehicle parts,2,77.432944
+2015Q2,Motor vehicle parts,2,77.432944
+2015Q3,Motor vehicle parts,2,77.432944
+2015Q4,Motor vehicle parts,2,77.432944
+2016Q1,Motor vehicle parts,2,77.432944
+2016Q2,Motor vehicle parts,2,77.432944
+2016Q3,Motor vehicle parts,2,77.432944
+2016Q4,Motor vehicle parts,2,77.432944
+2017Q1,Motor vehicle parts,2,77.432944
+2017Q2,Motor vehicle parts,2,77.432944
+2017Q3,Motor vehicle parts,2,77.432944
+2017Q4,Motor vehicle parts,2,77.432944
+2018Q1,Motor vehicle parts,2,77.432944
+2018Q2,Motor vehicle parts,2,77.432944
+2018Q3,Motor vehicle parts,2,77.432944
+2018Q4,Motor vehicle parts,2,77.432944
+2019Q1,Motor vehicle parts,2,77.432944
+2019Q2,Motor vehicle parts,2,77.432944
+2019Q3,Motor vehicle parts,2,77.432944
+2019Q4,Motor vehicle parts,2,77.432944
+2020Q1,Motor vehicle parts,2,77.432944
+2020Q2,Motor vehicle parts,2,77.432944
+2020Q3,Motor vehicle parts,2,77.432944
+2020Q4,Motor vehicle parts,2,77.432944
+2021Q1,Motor vehicle parts,2,77.432944
+2021Q2,Motor vehicle parts,2,77.432944
+2021Q3,Motor vehicle parts,2,77.432944
+2021Q4,Motor vehicle parts,2,77.432944
+2022Q1,Motor vehicle parts,2,77.432944
+2022Q2,Motor vehicle parts,2,77.432944
+2022Q3,Motor vehicle parts,2,77.432944
+2022Q4,Motor vehicle parts,2,77.432944
+2023Q1,Motor vehicle parts,2,77.432944
+2023Q2,Motor vehicle parts,2,77.432944
+2023Q3,Motor vehicle parts,2,77.432944
+2023Q4,Motor vehicle parts,2,77.432944
+2024Q1,Motor vehicle parts,2,77.432944
+2024Q2,Motor vehicle parts,2,77.432944
+2024Q3,Motor vehicle parts,2,77.432944
+2024Q4,Motor vehicle parts,2,77.432944
+2025Q1,Motor vehicle parts,2,77.432944
+2025Q2,Motor vehicle parts,2,77.432944
+2025Q3,Motor vehicle parts,2,77.432944
+2025Q4,Motor vehicle parts,2,77.432944
+2026Q1,Motor vehicle parts,2,77.432944
+2012Q1,"Batteries, mufflers and tyres",4,215.84249
+2012Q2,"Batteries, mufflers and tyres",4,159.349778
+2012Q3,"Batteries, mufflers and tyres",4,149.103539
+2012Q4,"Batteries, mufflers and tyres",4,193.138337
+2013Q1,"Batteries, mufflers and tyres",4,226.433159
+2013Q2,"Batteries, mufflers and tyres",4,170.687783
+2013Q3,"Batteries, mufflers and tyres",4,159.709118
+2013Q4,"Batteries, mufflers and tyres",4,180.290703
+2014Q1,"Batteries, mufflers and tyres",4,216.768244
+2014Q2,"Batteries, mufflers and tyres",4,154.39117
+2014Q3,"Batteries, mufflers and tyres",4,169.694231
+2014Q4,"Batteries, mufflers and tyres",4,204.123469
+2015Q1,"Batteries, mufflers and tyres",4,236.930908
+2015Q2,"Batteries, mufflers and tyres",4,179.786298
+2015Q3,"Batteries, mufflers and tyres",4,193.249075
+2015Q4,"Batteries, mufflers and tyres",4,192.714769
+2016Q1,"Batteries, mufflers and tyres",4,222.806583
+2016Q2,"Batteries, mufflers and tyres",4,171.92527
+2016Q3,"Batteries, mufflers and tyres",4,182.372666
+2016Q4,"Batteries, mufflers and tyres",4,181.842864
+2017Q1,"Batteries, mufflers and tyres",4,211.492168
+2017Q2,"Batteries, mufflers and tyres",4,160.987648
+2017Q3,"Batteries, mufflers and tyres",4,167.208881
+2017Q4,"Batteries, mufflers and tyres",4,166.066349
+2018Q1,"Batteries, mufflers and tyres",4,191.495631
+2018Q2,"Batteries, mufflers and tyres",4,144.146135
+2018Q3,"Batteries, mufflers and tyres",4,151.30965
+2018Q4,"Batteries, mufflers and tyres",4,149.101325
+2019Q1,"Batteries, mufflers and tyres",4,173.182305
+2019Q2,"Batteries, mufflers and tyres",4,128.284108
+2019Q3,"Batteries, mufflers and tyres",4,133.465298
+2019Q4,"Batteries, mufflers and tyres",4,131.773462
+2020Q1,"Batteries, mufflers and tyres",4,154.504247
+2020Q2,"Batteries, mufflers and tyres",4,111.432604
+2020Q3,"Batteries, mufflers and tyres",4,115.890573
+2020Q4,"Batteries, mufflers and tyres",4,117.513066
+2021Q1,"Batteries, mufflers and tyres",4,136.460665
+2021Q2,"Batteries, mufflers and tyres",4,98.781996
+2021Q3,"Batteries, mufflers and tyres",4,106.957378
+2021Q4,"Batteries, mufflers and tyres",4,103.153205
+2022Q1,"Batteries, mufflers and tyres",4,118.306356
+2022Q2,"Batteries, mufflers and tyres",4,85.660006
+2022Q3,"Batteries, mufflers and tyres",4,92.152196
+2022Q4,"Batteries, mufflers and tyres",4,92.249421
+2023Q1,"Batteries, mufflers and tyres",4,106.489269
+2023Q2,"Batteries, mufflers and tyres",4,78.462238
+2023Q3,"Batteries, mufflers and tyres",4,84.400198
+2023Q4,"Batteries, mufflers and tyres",4,84.501701
+2024Q1,"Batteries, mufflers and tyres",4,84.795803
+2024Q2,"Batteries, mufflers and tyres",4,62.766851
+2024Q3,"Batteries, mufflers and tyres",4,67.515667
+2024Q4,"Batteries, mufflers and tyres",4,67.59877
+2025Q1,"Batteries, mufflers and tyres",4,67.864809
+2025Q2,"Batteries, mufflers and tyres",4,50.276138
+2025Q3,"Batteries, mufflers and tyres",4,54.079752
+2025Q4,"Batteries, mufflers and tyres",4,54.146574
+2026Q1,"Batteries, mufflers and tyres",4,54.363819
+2012Q1,Office machinery and electrical apparatus,3,100.290414
+2012Q2,Office machinery and electrical apparatus,3,128.71762
+2012Q3,Office machinery and electrical apparatus,3,114.041477
+2012Q4,Office machinery and electrical apparatus,3,110.70032
+2013Q1,Office machinery and electrical apparatus,3,109.839342
+2013Q2,Office machinery and electrical apparatus,3,115.049757
+2013Q3,Office machinery and electrical apparatus,3,101.809312
+2013Q4,Office machinery and electrical apparatus,3,98.907499
+2014Q1,Office machinery and electrical apparatus,3,97.911511
+2014Q2,Office machinery and electrical apparatus,3,98.916084
+2014Q3,Office machinery and electrical apparatus,3,87.514118
+2014Q4,Office machinery and electrical apparatus,3,85.180942
+2015Q1,Office machinery and electrical apparatus,3,84.581769
+2015Q2,Office machinery and electrical apparatus,3,85.183375
+2015Q3,Office machinery and electrical apparatus,3,75.64189
+2015Q4,Office machinery and electrical apparatus,3,73.547937
+2016Q1,Office machinery and electrical apparatus,3,72.829989
+2016Q2,Office machinery and electrical apparatus,3,73.553821
+2016Q3,Office machinery and electrical apparatus,3,64.977095
+2016Q4,Office machinery and electrical apparatus,3,63.291456
+2017Q1,Office machinery and electrical apparatus,3,62.426497
+2017Q2,Office machinery and electrical apparatus,3,63.303086
+2017Q3,Office machinery and electrical apparatus,3,55.550883
+2017Q4,Office machinery and electrical apparatus,3,54.524098
+2018Q1,Office machinery and electrical apparatus,3,53.4809
+2018Q2,Office machinery and electrical apparatus,3,54.54537
+2018Q3,Office machinery and electrical apparatus,3,48.312915
+2018Q4,Office machinery and electrical apparatus,3,47.092466
+2019Q1,Office machinery and electrical apparatus,3,45.841062
+2019Q2,Office machinery and electrical apparatus,3,46.753471
+2019Q3,Office machinery and electrical apparatus,3,40.832527
+2019Q4,Office machinery and electrical apparatus,3,39.326611
+2020Q1,Office machinery and electrical apparatus,3,37.759053
+2020Q2,Office machinery and electrical apparatus,3,37.758065
+2020Q3,Office machinery and electrical apparatus,3,32.852694
+2020Q4,Office machinery and electrical apparatus,3,30.885596
+2021Q1,Office machinery and electrical apparatus,3,28.775139
+2021Q2,Office machinery and electrical apparatus,3,28.774388
+2021Q3,Office machinery and electrical apparatus,3,24.201997
+2021Q4,Office machinery and electrical apparatus,3,24.199912
+2022Q1,Office machinery and electrical apparatus,3,22.546297
+2022Q2,Office machinery and electrical apparatus,3,21.197665
+2022Q3,Office machinery and electrical apparatus,3,21.20901
+2022Q4,Office machinery and electrical apparatus,3,21.207183
+2023Q1,Office machinery and electrical apparatus,3,21.207186
+2023Q2,Office machinery and electrical apparatus,3,19.938655
+2023Q3,Office machinery and electrical apparatus,3,19.949326
+2023Q4,Office machinery and electrical apparatus,3,19.947608
+2024Q1,Office machinery and electrical apparatus,3,19.947611
+2024Q2,Office machinery and electrical apparatus,3,18.754422
+2024Q3,Office machinery and electrical apparatus,3,18.764459
+2024Q4,Office machinery and electrical apparatus,3,18.762843
+2025Q1,Office machinery and electrical apparatus,3,18.762846
+2025Q2,Office machinery and electrical apparatus,3,17.640525
+2025Q3,Office machinery and electrical apparatus,3,17.649966
+2025Q4,Office machinery and electrical apparatus,3,17.648446
+2026Q1,Office machinery and electrical apparatus,3,17.648449
+2012Q1,"Ship, boat building and repairs",1,17.532124
+2012Q2,"Ship, boat building and repairs",1,17.532124
+2012Q3,"Ship, boat building and repairs",1,17.532124
+2012Q4,"Ship, boat building and repairs",1,17.532124
+2013Q1,"Ship, boat building and repairs",1,17.549833
+2013Q2,"Ship, boat building and repairs",1,17.532124
+2013Q3,"Ship, boat building and repairs",1,17.532124
+2013Q4,"Ship, boat building and repairs",1,17.532124
+2014Q1,"Ship, boat building and repairs",1,17.549833
+2014Q2,"Ship, boat building and repairs",1,17.532124
+2014Q3,"Ship, boat building and repairs",1,17.355032
+2014Q4,"Ship, boat building and repairs",1,17.355032
+2015Q1,"Ship, boat building and repairs",1,17.372741
+2015Q2,"Ship, boat building and repairs",1,17.355032
+2015Q3,"Ship, boat building and repairs",1,17.17794
+2015Q4,"Ship, boat building and repairs",1,17.17794
+2016Q1,"Ship, boat building and repairs",1,17.17794
+2016Q2,"Ship, boat building and repairs",1,17.17794
+2016Q3,"Ship, boat building and repairs",1,17.036266
+2016Q4,"Ship, boat building and repairs",1,17.000848
+2017Q1,"Ship, boat building and repairs",1,17.000848
+2017Q2,"Ship, boat building and repairs",1,17.000848
+2017Q3,"Ship, boat building and repairs",1,16.859174
+2017Q4,"Ship, boat building and repairs",1,16.823756
+2018Q1,"Ship, boat building and repairs",1,16.806046
+2018Q2,"Ship, boat building and repairs",1,16.806046
+2018Q3,"Ship, boat building and repairs",1,16.628954
+2018Q4,"Ship, boat building and repairs",1,16.628954
+2019Q1,"Ship, boat building and repairs",1,16.628954
+2019Q2,"Ship, boat building and repairs",1,16.628954
+2019Q3,"Ship, boat building and repairs",1,16.451862
+2019Q4,"Ship, boat building and repairs",1,16.451862
+2020Q1,"Ship, boat building and repairs",1,16.451862
+2020Q2,"Ship, boat building and repairs",1,16.451862
+2020Q3,"Ship, boat building and repairs",1,16.27477
+2020Q4,"Ship, boat building and repairs",1,16.27477
+2021Q1,"Ship, boat building and repairs",1,16.27477
+2021Q2,"Ship, boat building and repairs",1,16.27477
+2021Q3,"Ship, boat building and repairs",1,16.097678
+2021Q4,"Ship, boat building and repairs",1,16.097678
+2022Q1,"Ship, boat building and repairs",1,16.097678
+2022Q2,"Ship, boat building and repairs",1,16.097678
+2022Q3,"Ship, boat building and repairs",1,15.920586
+2022Q4,"Ship, boat building and repairs",1,15.920586
+2023Q1,"Ship, boat building and repairs",1,15.920586
+2023Q2,"Ship, boat building and repairs",1,15.920586
+2023Q3,"Ship, boat building and repairs",1,15.745442
+2023Q4,"Ship, boat building and repairs",1,15.745442
+2024Q1,"Ship, boat building and repairs",1,15.745442
+2024Q2,"Ship, boat building and repairs",1,15.745442
+2024Q3,"Ship, boat building and repairs",1,15.572224
+2024Q4,"Ship, boat building and repairs",1,15.572224
+2025Q1,"Ship, boat building and repairs",1,15.572224
+2025Q2,"Ship, boat building and repairs",1,15.572224
+2025Q3,"Ship, boat building and repairs",1,15.400913
+2025Q4,"Ship, boat building and repairs",1,15.400913
+2026Q1,"Ship, boat building and repairs",1,15.400913
+2012Q1,Metal building materials,3,1689.056674
+2012Q2,Metal building materials,3,1726.953184
+2012Q3,Metal building materials,3,1620.78858
+2012Q4,Metal building materials,3,2310.824088
+2013Q1,Metal building materials,3,2388.794614
+2013Q2,Metal building materials,3,2056.124661
+2013Q3,Metal building materials,3,2004.476476
+2013Q4,Metal building materials,3,2383.01678
+2014Q1,Metal building materials,3,2252.883932
+2014Q2,Metal building materials,3,2042.537499
+2014Q3,Metal building materials,3,2099.687005
+2014Q4,Metal building materials,3,2197.268845
+2015Q1,Metal building materials,3,2035.752454
+2015Q2,Metal building materials,3,1946.243326
+2015Q3,Metal building materials,3,2571.023505
+2015Q4,Metal building materials,3,2490.913653
+2016Q1,Metal building materials,3,2240.39804
+2016Q2,Metal building materials,3,2359.542456
+2016Q3,Metal building materials,3,2383.219122
+2016Q4,Metal building materials,3,2247.335383
+2017Q1,Metal building materials,3,2266.950778
+2017Q2,Metal building materials,3,2403.568356
+2017Q3,Metal building materials,3,2414.502434
+2017Q4,Metal building materials,3,2385.486056
+2018Q1,Metal building materials,3,2394.824621
+2018Q2,Metal building materials,3,2468.852981
+2018Q3,Metal building materials,3,2563.669775
+2018Q4,Metal building materials,3,2465.270052
+2019Q1,Metal building materials,3,2296.742015
+2019Q2,Metal building materials,3,2247.331158
+2019Q3,Metal building materials,3,2259.27093
+2019Q4,Metal building materials,3,2255.936828
+2020Q1,Metal building materials,3,2021.080506
+2020Q2,Metal building materials,3,1938.266673
+2020Q3,Metal building materials,3,2574.187447
+2020Q4,Metal building materials,3,2651.183602
+2021Q1,Metal building materials,3,2237.675305
+2021Q2,Metal building materials,3,2268.365502
+2021Q3,Metal building materials,3,2515.322023
+2021Q4,Metal building materials,3,2740.426475
+2022Q1,Metal building materials,3,2298.207248
+2022Q2,Metal building materials,3,2350.759524
+2022Q3,Metal building materials,3,2346.196112
+2022Q4,Metal building materials,3,2244.177246
+2023Q1,Metal building materials,3,2133.200843
+2023Q2,Metal building materials,3,2232.556218
+2023Q3,Metal building materials,3,2158.201338
+2023Q4,Metal building materials,3,2330.437117
+2024Q1,Metal building materials,3,2200.481963
+2024Q2,Metal building materials,3,2430.387874
+2024Q3,Metal building materials,3,2787.993855
+2024Q4,Metal building materials,3,2587.308929
+2025Q1,Metal building materials,3,2531.13341
+2025Q2,Metal building materials,3,2430.869658
+2025Q3,Metal building materials,3,2644.896961
+2025Q4,Metal building materials,3,2517.99295
+2026Q1,Metal building materials,3,2403.822994
+2012Q1,"Iron, steel and related products",42,1634.193846
+2012Q2,"Iron, steel and related products",42,1653.945688
+2012Q3,"Iron, steel and related products",42,1819.35731
+2012Q4,"Iron, steel and related products",42,1655.468569
+2013Q1,"Iron, steel and related products",42,1661.456864
+2013Q2,"Iron, steel and related products",42,1631.231917
+2013Q3,"Iron, steel and related products",42,1785.446315
+2013Q4,"Iron, steel and related products",42,1640.846657
+2014Q1,"Iron, steel and related products",42,1735.97116
+2014Q2,"Iron, steel and related products",42,1490.397297
+2014Q3,"Iron, steel and related products",42,1629.405496
+2014Q4,"Iron, steel and related products",42,1380.435729
+2015Q1,"Iron, steel and related products",42,1072.566046
+2015Q2,"Iron, steel and related products",42,1196.604618
+2015Q3,"Iron, steel and related products",42,1099.738799
+2015Q4,"Iron, steel and related products",42,190.613794
+2016Q1,"Iron, steel and related products",42,76.792404
+2016Q2,"Iron, steel and related products",42,76.514526
+2016Q3,"Iron, steel and related products",42,76.45799
+2016Q4,"Iron, steel and related products",42,80.50514
+2017Q1,"Iron, steel and related products",42,79.59512
+2017Q2,"Iron, steel and related products",42,79.310194
+2017Q3,"Iron, steel and related products",42,79.251514
+2017Q4,"Iron, steel and related products",42,83.438645
+2018Q1,"Iron, steel and related products",42,82.493043
+2018Q2,"Iron, steel and related products",42,82.199534
+2018Q3,"Iron, steel and related products",42,82.138652
+2018Q4,"Iron, steel and related products",42,86.481603
+2019Q1,"Iron, steel and related products",42,85.502492
+2019Q2,"Iron, steel and related products",42,85.194191
+2019Q3,"Iron, steel and related products",42,85.126795
+2019Q4,"Iron, steel and related products",42,89.629529
+2020Q1,"Iron, steel and related products",42,88.619443
+2020Q2,"Iron, steel and related products",42,88.298228
+2020Q3,"Iron, steel and related products",42,88.232541
+2020Q4,"Iron, steel and related products",42,92.896924
+2021Q1,"Iron, steel and related products",42,91.861995
+2021Q2,"Iron, steel and related products",42,91.526954
+2021Q3,"Iron, steel and related products",42,91.460003
+2021Q4,"Iron, steel and related products",42,96.294999
+2022Q1,"Iron, steel and related products",42,95.214698
+2022Q2,"Iron, steel and related products",42,94.86763
+2022Q3,"Iron, steel and related products",42,94.796013
+2022Q4,"Iron, steel and related products",42,99.810834
+2023Q1,"Iron, steel and related products",42,98.683592
+2023Q2,"Iron, steel and related products",42,98.32601
+2023Q3,"Iron, steel and related products",42,98.249995
+2023Q4,"Iron, steel and related products",42,98.289056
+2024Q1,"Iron, steel and related products",42,98.283946
+2024Q2,"Iron, steel and related products",42,97.925154
+2024Q3,"Iron, steel and related products",42,97.851229
+2024Q4,"Iron, steel and related products",42,97.886744
+2025Q1,"Iron, steel and related products",42,97.894045
+2025Q2,"Iron, steel and related products",42,97.535319
+2025Q3,"Iron, steel and related products",42,97.466247
+2025Q4,"Iron, steel and related products",42,97.501623
+2026Q1,"Iron, steel and related products",42,97.506172
+2012Q1,Metal furniture,1,12299.124932
+2012Q2,Metal furniture,1,15331.272897
+2012Q3,Metal furniture,1,15956.788831
+2012Q4,Metal furniture,1,14148.884656
+2013Q1,Metal furniture,1,10148.776326
+2013Q2,Metal furniture,1,9327.71091
+2013Q3,Metal furniture,1,9708.281515
+2013Q4,Metal furniture,1,8608.333219
+2014Q1,Metal furniture,1,7166.059833
+2014Q2,Metal furniture,1,7202.626602
+2014Q3,Metal furniture,1,7496.493767
+2014Q4,Metal furniture,1,6647.141023
+2015Q1,Metal furniture,1,6445.366769
+2015Q2,Metal furniture,1,5436.229009
+2015Q3,Metal furniture,1,5658.027153
+2015Q4,Metal furniture,1,5016.972676
+2016Q1,Metal furniture,1,4534.709291
+2016Q2,Metal furniture,1,4200.201846
+2016Q3,Metal furniture,1,4371.570082
+2016Q4,Metal furniture,1,3876.271191
+2017Q1,Metal furniture,1,2962.708228
+2017Q2,Metal furniture,1,3148.094124
+2017Q3,Metal furniture,1,3276.536364
+2017Q4,Metal furniture,1,2905.304794
+2018Q1,Metal furniture,1,1679.620475
+2018Q2,Metal furniture,1,2007.29048
+2018Q3,Metal furniture,1,2089.187932
+2018Q4,Metal furniture,1,1852.482939
+2019Q1,Metal furniture,1,3540.692063
+2019Q2,Metal furniture,1,4306.399216
+2019Q3,Metal furniture,1,4482.100304
+2019Q4,Metal furniture,1,3974.278339
+2020Q1,Metal furniture,1,5210.425096
+2020Q2,Metal furniture,1,2508.307829
+2020Q3,Metal furniture,1,9721.179308
+2020Q4,Metal furniture,1,13363.642592
+2021Q1,Metal furniture,1,12921.113863
+2021Q2,Metal furniture,1,4397.525134
+2021Q3,Metal furniture,1,52213.381765
+2021Q4,Metal furniture,1,54054.903577
+2022Q1,Metal furniture,1,267212.357559
+2022Q2,Metal furniture,1,408106.826991
+2022Q3,Metal furniture,1,522298.118233
+2022Q4,Metal furniture,1,451416.611424
+2023Q1,Metal furniture,1,358646.085256
+2023Q2,Metal furniture,1,1445593.090808
+2023Q3,Metal furniture,1,811847.445481
+2023Q4,Metal furniture,1,2053555.10787
+2024Q1,Metal furniture,1,1223681.195794
+2024Q2,Metal furniture,1,2629993.516095
+2024Q3,Metal furniture,1,2829262.108455
+2024Q4,Metal furniture,1,3709370.8
+2025Q1,Metal furniture,1,5696896.187559
+2025Q2,Metal furniture,1,3839452.303335
+2025Q3,Metal furniture,1,9521716.381586
+2025Q4,Metal furniture,1,13983888.308566
+2026Q1,Metal furniture,1,17959297.147215
+2012Q1,Metal containers,1,43.7879
+2012Q2,Metal containers,1,43.7879
+2012Q3,Metal containers,1,43.7879
+2012Q4,Metal containers,1,43.7879
+2013Q1,Metal containers,1,43.7879
+2013Q2,Metal containers,1,43.7879
+2013Q3,Metal containers,1,43.7879
+2013Q4,Metal containers,1,43.7879
+2014Q1,Metal containers,1,43.7879
+2014Q2,Metal containers,1,43.7879
+2014Q3,Metal containers,1,43.7879
+2014Q4,Metal containers,1,43.7879
+2015Q1,Metal containers,1,43.7879
+2015Q2,Metal containers,1,43.7879
+2015Q3,Metal containers,1,43.7879
+2015Q4,Metal containers,1,43.7879
+2016Q1,Metal containers,1,43.7879
+2016Q2,Metal containers,1,43.7879
+2016Q3,Metal containers,1,43.7879
+2016Q4,Metal containers,1,43.7879
+2017Q1,Metal containers,1,43.7879
+2017Q2,Metal containers,1,43.7879
+2017Q3,Metal containers,1,43.7879
+2017Q4,Metal containers,1,43.7879
+2018Q1,Metal containers,1,43.7879
+2018Q2,Metal containers,1,43.7879
+2018Q3,Metal containers,1,43.7879
+2018Q4,Metal containers,1,43.7879
+2019Q1,Metal containers,1,43.7879
+2019Q2,Metal containers,1,43.7879
+2019Q3,Metal containers,1,43.7879
+2019Q4,Metal containers,1,43.7879
+2020Q1,Metal containers,1,43.7879
+2020Q2,Metal containers,1,43.7879
+2020Q3,Metal containers,1,43.7879
+2020Q4,Metal containers,1,43.7879
+2021Q1,Metal containers,1,43.7879
+2021Q2,Metal containers,1,43.7879
+2021Q3,Metal containers,1,43.7879
+2021Q4,Metal containers,1,43.7879
+2022Q1,Metal containers,1,43.7879
+2022Q2,Metal containers,1,43.7879
+2022Q3,Metal containers,1,43.7879
+2022Q4,Metal containers,1,43.7879
+2023Q1,Metal containers,1,43.7879
+2023Q2,Metal containers,1,43.7879
+2023Q3,Metal containers,1,43.7879
+2023Q4,Metal containers,1,43.7879
+2024Q1,Metal containers,1,43.7879
+2024Q2,Metal containers,1,43.7879
+2024Q3,Metal containers,1,43.7879
+2024Q4,Metal containers,1,43.7879
+2025Q1,Metal containers,1,43.7879
+2025Q2,Metal containers,1,43.7879
+2025Q3,Metal containers,1,43.7879
+2025Q4,Metal containers,1,43.7879
+2026Q1,Metal containers,1,43.7879
+2012Q1,All other metal products,4,50.214101
+2012Q2,All other metal products,4,48.229354
+2012Q3,All other metal products,4,48.361671
+2012Q4,All other metal products,4,48.361671
+2013Q1,All other metal products,4,48.229354
+2013Q2,All other metal products,4,46.310765
+2013Q3,All other metal products,4,46.443082
+2013Q4,All other metal products,4,46.443082
+2014Q1,All other metal products,4,46.310765
+2014Q2,All other metal products,4,44.458335
+2014Q3,All other metal products,4,44.590651
+2014Q4,All other metal products,4,44.590651
+2015Q1,All other metal products,4,46.937527
+2015Q2,All other metal products,4,49.284404
+2015Q3,All other metal products,4,53.978157
+2015Q4,All other metal products,4,53.978157
+2016Q1,All other metal products,4,56.325033
+2016Q2,All other metal products,4,58.671909
+2016Q3,All other metal products,4,63.365662
+2016Q4,All other metal products,4,63.365662
+2017Q1,All other metal products,4,65.712538
+2017Q2,All other metal products,4,68.059415
+2017Q3,All other metal products,4,72.753168
+2017Q4,All other metal products,4,72.753168
+2018Q1,All other metal products,4,75.100044
+2018Q2,All other metal products,4,77.44692
+2018Q3,All other metal products,4,82.140673
+2018Q4,All other metal products,4,82.140673
+2019Q1,All other metal products,4,84.487549
+2019Q2,All other metal products,4,87.127785
+2019Q3,All other metal products,4,91.528179
+2019Q4,All other metal products,4,91.528179
+2020Q1,All other metal products,4,93.875055
+2020Q2,All other metal products,4,96.221931
+2020Q3,All other metal products,4,100.915684
+2020Q4,All other metal products,4,100.915684
+2021Q1,All other metal products,4,103.26256
+2021Q2,All other metal products,4,105.609437
+2021Q3,All other metal products,4,110.30319
+2021Q4,All other metal products,4,110.30319
+2022Q1,All other metal products,4,112.86838
+2022Q2,All other metal products,4,114.996942
+2022Q3,All other metal products,4,119.690695
+2022Q4,All other metal products,4,119.690695
+2023Q1,All other metal products,4,122.037571
+2023Q2,All other metal products,4,124.339054
+2023Q3,All other metal products,4,129.414117
+2023Q4,All other metal products,4,129.414117
+2024Q1,All other metal products,4,131.951649
+2024Q2,All other metal products,4,134.440099
+2024Q3,All other metal products,4,139.92745
+2024Q4,All other metal products,4,139.92745
+2025Q1,All other metal products,4,142.671125
+2025Q2,All other metal products,4,145.361731
+2025Q3,All other metal products,4,151.294863
+2025Q4,All other metal products,4,151.294863
+2026Q1,All other metal products,4,154.261429
+2012Q1,Miscellaneous Manufacturing,10.03,213.053777
+2012Q2,Miscellaneous Manufacturing,10.03,213.820842
+2012Q3,Miscellaneous Manufacturing,10.03,204.105762
+2012Q4,Miscellaneous Manufacturing,10.03,204.23748
+2013Q1,Miscellaneous Manufacturing,10.03,210.738554
+2013Q2,Miscellaneous Manufacturing,10.03,211.335723
+2013Q3,Miscellaneous Manufacturing,10.03,202.016219
+2013Q4,Miscellaneous Manufacturing,10.03,202.643117
+2014Q1,Miscellaneous Manufacturing,10.03,201.20811
+2014Q2,Miscellaneous Manufacturing,10.03,199.550485
+2014Q3,Miscellaneous Manufacturing,10.03,197.104135
+2014Q4,Miscellaneous Manufacturing,10.03,198.553949
+2015Q1,Miscellaneous Manufacturing,10.03,191.8865
+2015Q2,Miscellaneous Manufacturing,10.03,192.346697
+2015Q3,Miscellaneous Manufacturing,10.03,195.088345
+2015Q4,Miscellaneous Manufacturing,10.03,194.530918
+2016Q1,Miscellaneous Manufacturing,10.03,190.25
+2016Q2,Miscellaneous Manufacturing,10.03,189.201723
+2016Q3,Miscellaneous Manufacturing,10.03,184.312712
+2016Q4,Miscellaneous Manufacturing,10.03,183.892572
+2017Q1,Miscellaneous Manufacturing,10.03,178.799212
+2017Q2,Miscellaneous Manufacturing,10.03,179.595433
+2017Q3,Miscellaneous Manufacturing,10.03,178.157422
+2017Q4,Miscellaneous Manufacturing,10.03,178.757339
+2018Q1,Miscellaneous Manufacturing,10.03,174.88415
+2018Q2,Miscellaneous Manufacturing,10.03,176.181406
+2018Q3,Miscellaneous Manufacturing,10.03,173.976676
+2018Q4,Miscellaneous Manufacturing,10.03,176.167759
+2019Q1,Miscellaneous Manufacturing,10.03,172.296476
+2019Q2,Miscellaneous Manufacturing,10.03,173.193402
+2019Q3,Miscellaneous Manufacturing,10.03,171.973476
+2019Q4,Miscellaneous Manufacturing,10.03,175.212455
+2020Q1,Miscellaneous Manufacturing,10.03,169.950614
+2020Q2,Miscellaneous Manufacturing,10.03,170.607561
+2020Q3,Miscellaneous Manufacturing,10.03,168.086893
+2020Q4,Miscellaneous Manufacturing,10.03,176.000599
+2021Q1,Miscellaneous Manufacturing,10.03,175.922165
+2021Q2,Miscellaneous Manufacturing,10.03,174.678667
+2021Q3,Miscellaneous Manufacturing,10.03,179.024687
+2021Q4,Miscellaneous Manufacturing,10.03,178.27661
+2022Q1,Miscellaneous Manufacturing,10.03,176.762117
+2022Q2,Miscellaneous Manufacturing,10.03,178.399833
+2022Q3,Miscellaneous Manufacturing,10.03,175.970031
+2022Q4,Miscellaneous Manufacturing,10.03,175.364928
+2023Q1,Miscellaneous Manufacturing,10.03,172.455938
+2023Q2,Miscellaneous Manufacturing,10.03,175.033896
+2023Q3,Miscellaneous Manufacturing,10.03,172.351306
+2023Q4,Miscellaneous Manufacturing,10.03,171.326125
+2024Q1,Miscellaneous Manufacturing,10.03,170.299446
+2024Q2,Miscellaneous Manufacturing,10.03,171.055132
+2024Q3,Miscellaneous Manufacturing,10.03,168.484832
+2024Q4,Miscellaneous Manufacturing,10.03,168.324937
+2025Q1,Miscellaneous Manufacturing,10.03,167.261264
+2025Q2,Miscellaneous Manufacturing,10.03,166.09121
+2025Q3,Miscellaneous Manufacturing,10.03,164.104206
+2025Q4,Miscellaneous Manufacturing,10.03,164.811801
+2026Q1,Miscellaneous Manufacturing,10.03,162.171295
+2012Q1,Leather and ceramic products,1,61.615972
+2012Q2,Leather and ceramic products,1,63.683578
+2012Q3,Leather and ceramic products,1,62.978328
+2012Q4,Leather and ceramic products,1,62.65846
+2013Q1,Leather and ceramic products,1,61.594994
+2013Q2,Leather and ceramic products,1,63.074977
+2013Q3,Leather and ceramic products,1,62.254682
+2013Q4,Leather and ceramic products,1,60.624131
+2014Q1,Leather and ceramic products,1,59.595749
+2014Q2,Leather and ceramic products,1,63.982404
+2014Q3,Leather and ceramic products,1,63.058353
+2014Q4,Leather and ceramic products,1,63.559521
+2015Q1,Leather and ceramic products,1,62.526748
+2015Q2,Leather and ceramic products,1,63.576597
+2015Q3,Leather and ceramic products,1,60.843861
+2015Q4,Leather and ceramic products,1,61.958865
+2016Q1,Leather and ceramic products,1,62.467685
+2016Q2,Leather and ceramic products,1,63.50415
+2016Q3,Leather and ceramic products,1,60.783214
+2016Q4,Leather and ceramic products,1,61.915485
+2017Q1,Leather and ceramic products,1,62.423319
+2017Q2,Leather and ceramic products,1,63.46988
+2017Q3,Leather and ceramic products,1,66.997187
+2017Q4,Leather and ceramic products,1,68.226862
+2018Q1,Leather and ceramic products,1,68.375169
+2018Q2,Leather and ceramic products,1,69.507871
+2018Q3,Leather and ceramic products,1,69.004808
+2018Q4,Leather and ceramic products,1,70.294689
+2019Q1,Leather and ceramic products,1,70.447486
+2019Q2,Leather and ceramic products,1,71.614519
+2019Q3,Leather and ceramic products,1,71.096346
+2019Q4,Leather and ceramic products,1,72.33388
+2020Q1,Leather and ceramic products,1,67.214598
+2020Q2,Leather and ceramic products,1,67.214598
+2020Q3,Leather and ceramic products,1,65.525242
+2020Q4,Leather and ceramic products,1,63.258123
+2021Q1,Leather and ceramic products,1,58.782957
+2021Q2,Leather and ceramic products,1,58.782957
+2021Q3,Leather and ceramic products,1,124.833447
+2021Q4,Leather and ceramic products,1,117.868941
+2022Q1,Leather and ceramic products,1,117.868941
+2022Q2,Leather and ceramic products,1,133.713145
+2022Q3,Leather and ceramic products,1,134.924617
+2022Q4,Leather and ceramic products,1,136.381646
+2023Q1,Leather and ceramic products,1,140.178519
+2023Q2,Leather and ceramic products,1,159.021627
+2023Q3,Leather and ceramic products,1,160.462399
+2023Q4,Leather and ceramic products,1,153.391552
+2024Q1,Leather and ceramic products,1,153.799601
+2024Q2,Leather and ceramic products,1,158.349532
+2024Q3,Leather and ceramic products,1,156.595611
+2024Q4,Leather and ceramic products,1,158.881194
+2025Q1,Leather and ceramic products,1,161.294261
+2025Q2,Leather and ceramic products,1,156.053633
+2025Q3,Leather and ceramic products,1,154.325142
+2025Q4,Leather and ceramic products,1,155.9368
+2026Q1,Leather and ceramic products,1,150.970747
+2012Q1,Jewellery,1,123.199053
+2012Q2,Jewellery,1,115.489102
+2012Q3,Jewellery,1,113.372768
+2012Q4,Jewellery,1,128.03323
+2013Q1,Jewellery,1,118.973814
+2013Q2,Jewellery,1,112.726727
+2013Q3,Jewellery,1,110.261607
+2013Q4,Jewellery,1,110.402617
+2014Q1,Jewellery,1,104.041793
+2014Q2,Jewellery,1,98.89141
+2014Q3,Jewellery,1,95.919972
+2014Q4,Jewellery,1,96.696319
+2015Q1,Jewellery,1,97.131101
+2015Q2,Jewellery,1,93.393625
+2015Q3,Jewellery,1,145.882803
+2015Q4,Jewellery,1,138.754944
+2016Q1,Jewellery,1,139.543762
+2016Q2,Jewellery,1,135.864321
+2016Q3,Jewellery,1,131.817911
+2016Q4,Jewellery,1,128.195079
+2017Q1,Jewellery,1,128.96999
+2017Q2,Jewellery,1,127.956017
+2017Q3,Jewellery,1,122.277417
+2017Q4,Jewellery,1,122.304733
+2018Q1,Jewellery,1,123.505175
+2018Q2,Jewellery,1,126.09983
+2018Q3,Jewellery,1,118.074477
+2018Q4,Jewellery,1,133.88042
+2019Q1,Jewellery,1,135.75013
+2019Q2,Jewellery,1,150.641165
+2019Q3,Jewellery,1,137.403463
+2019Q4,Jewellery,1,163.904318
+2020Q1,Jewellery,1,167.076421
+2020Q2,Jewellery,1,167.076421
+2020Q3,Jewellery,1,150.40061
+2020Q4,Jewellery,1,184.087438
+2021Q1,Jewellery,1,188.07031
+2021Q2,Jewellery,1,188.07031
+2021Q3,Jewellery,1,167.003598
+2021Q4,Jewellery,1,167.003598
+2022Q1,Jewellery,1,170.292641
+2022Q2,Jewellery,1,170.304806
+2022Q3,Jewellery,1,152.861843
+2022Q4,Jewellery,1,152.861843
+2023Q1,Jewellery,1,155.583367
+2023Q2,Jewellery,1,155.59341
+2023Q3,Jewellery,1,141.127369
+2023Q4,Jewellery,1,141.127369
+2024Q1,Jewellery,1,143.370832
+2024Q2,Jewellery,1,143.379112
+2024Q3,Jewellery,1,131.384697
+2024Q4,Jewellery,1,131.384697
+2025Q1,Jewellery,1,133.231927
+2025Q2,Jewellery,1,133.238747
+2025Q3,Jewellery,1,123.293507
+2025Q4,Jewellery,1,123.293507
+2026Q1,Jewellery,1,124.812821
+2012Q1,Plastic products,4,348.981678
+2012Q2,Plastic products,4,350.361546
+2012Q3,Plastic products,4,327.001015
+2012Q4,Plastic products,4,323.502532
+2013Q1,Plastic products,4,316.426681
+2013Q2,Plastic products,4,315.135015
+2013Q3,Plastic products,4,292.589224
+2013Q4,Plastic products,4,294.613902
+2014Q1,Plastic products,4,288.156331
+2014Q2,Plastic products,4,284.58668
+2014Q3,Plastic products,4,279.276888
+2014Q4,Plastic products,4,282.257181
+2015Q1,Plastic products,4,265.532923
+2015Q2,Plastic products,4,267.6384
+2015Q3,Plastic products,4,262.431039
+2015Q4,Plastic products,4,261.748621
+2016Q1,Plastic products,4,250.782372
+2016Q2,Plastic products,4,249.026391
+2016Q3,Plastic products,4,238.774228
+2016Q4,Plastic products,4,238.05263
+2017Q1,Plastic products,4,225.440761
+2017Q2,Plastic products,4,227.642865
+2017Q3,Plastic products,4,224.181121
+2017Q4,Plastic products,4,225.071446
+2018Q1,Plastic products,4,211.073574
+2018Q2,Plastic products,4,213.610573
+2018Q3,Plastic products,4,209.808191
+2018Q4,Plastic products,4,210.721285
+2019Q1,Plastic products,4,200.55816
+2019Q2,Plastic products,4,199.008718
+2019Q3,Plastic products,4,198.981601
+2019Q4,Plastic products,4,199.847581
+2020Q1,Plastic products,4,187.195476
+2020Q2,Plastic products,4,189.02148
+2020Q3,Plastic products,4,186.873937
+2020Q4,Plastic products,4,183.572304
+2021Q1,Plastic products,4,183.823484
+2021Q2,Plastic products,4,180.900934
+2021Q3,Plastic products,4,180.795877
+2021Q4,Plastic products,4,180.121315
+2022Q1,Plastic products,4,171.233568
+2022Q2,Plastic products,4,171.575548
+2022Q3,Plastic products,4,169.789383
+2022Q4,Plastic products,4,167.355884
+2023Q1,Plastic products,4,158.09509
+2023Q2,Plastic products,4,160.045969
+2023Q3,Plastic products,4,156.824932
+2023Q4,Plastic products,4,155.46884
+2024Q1,Plastic products,4,151.893921
+2024Q2,Plastic products,4,152.849629
+2024Q3,Plastic products,4,150.091474
+2024Q4,Plastic products,4,148.564762
+2025Q1,Plastic products,4,144.49414
+2025Q2,Plastic products,4,143.0695
+2025Q3,Plastic products,4,141.255858
+2025Q4,Plastic products,4,142.071637
+2026Q1,Plastic products,4,135.973119
+2012Q1,All other,4,138.011822
+2012Q2,All other,4,139.951409
+2012Q3,All other,4,139.658966
+2012Q4,All other,4,139.900771
+2013Q1,All other,4,165.615921
+2013Q2,All other,4,169.567131
+2013Q3,All other,4,169.56563
+2013Q4,All other,4,169.485882
+2014Q1,All other,4,174.157438
+2014Q2,All other,4,173.764475
+2014Q3,All other,4,173.912804
+2014Q4,All other,4,174.24604
+2015Q1,All other,4,174.400013
+2015Q2,All other,4,174.12247
+2015Q3,All other,4,173.76806
+2015Q4,All other,4,174.55008
+2016Q1,All other,4,174.458204
+2016Q2,All other,4,174.247952
+2016Q3,All other,4,173.935103
+2016Q4,All other,4,174.223675
+2017Q1,All other,4,173.746836
+2017Q2,All other,4,173.534698
+2017Q3,All other,4,173.925521
+2017Q4,All other,4,174.22301
+2018Q1,All other,4,178.142279
+2018Q2,All other,4,177.927917
+2018Q3,All other,4,178.331021
+2018Q4,All other,4,178.635824
+2019Q1,All other,4,178.586452
+2019Q2,All other,4,178.372025
+2019Q3,All other,4,178.776117
+2019Q4,All other,4,179.094888
+2020Q1,All other,4,179.040132
+2020Q2,All other,4,178.862755
+2020Q3,All other,4,179.2779
+2020Q4,All other,4,194.454399
+2021Q1,All other,4,194.132038
+2021Q2,All other,4,193.937972
+2021Q3,All other,4,193.696542
+2021Q4,All other,4,194.232407
+2022Q1,All other,4,198.46853
+2022Q2,All other,4,198.270517
+2022Q3,All other,4,198.023677
+2022Q4,All other,4,198.571514
+2023Q1,All other,4,198.905908
+2023Q2,All other,4,198.707458
+2023Q3,All other,4,198.460075
+2023Q4,All other,4,199.009119
+2024Q1,All other,4,199.34425
+2024Q2,All other,4,199.145363
+2024Q3,All other,4,198.897434
+2024Q4,All other,4,199.447688
+2025Q1,All other,4,199.783557
+2025Q2,All other,4,199.584232
+2025Q3,All other,4,199.335757
+2025Q4,All other,4,199.887223
+2026Q1,All other,4,200.223833
+2012Q1,Electricity,40,124.53894
+2012Q2,Electricity,40,127.528129
+2012Q3,Electricity,40,133.782801
+2012Q4,Electricity,40,130.612668
+2013Q1,Electricity,40,124.821644
+2013Q2,Electricity,40,129.351607
+2013Q3,Electricity,40,135.6928
+2013Q4,Electricity,40,133.95335
+2014Q1,Electricity,40,124.560303
+2014Q2,Electricity,40,127.125293
+2014Q3,Electricity,40,124.754636
+2014Q4,Electricity,40,115.067918
+2015Q1,Electricity,40,110.772308
+2015Q2,Electricity,40,118.155092
+2015Q3,Electricity,40,123.147992
+2015Q4,Electricity,40,110.679593
+2016Q1,Electricity,40,105.594903
+2016Q2,Electricity,40,90.782977
+2016Q3,Electricity,40,87.339183
+2016Q4,Electricity,40,77.580187
+2017Q1,Electricity,40,70.028279
+2017Q2,Electricity,40,84.628996
+2017Q3,Electricity,40,83.020501
+2017Q4,Electricity,40,83.235983
+2018Q1,Electricity,40,66.818197
+2018Q2,Electricity,40,77.526851
+2018Q3,Electricity,40,81.026189
+2018Q4,Electricity,40,60.41562
+2019Q1,Electricity,40,67.645018
+2019Q2,Electricity,40,72.772647
+2019Q3,Electricity,40,69.031195
+2019Q4,Electricity,40,72.447431
+2020Q1,Electricity,40,66.851523
+2020Q2,Electricity,40,59.492452
+2020Q3,Electricity,40,70.196193
+2020Q4,Electricity,40,74.017686
+2021Q1,Electricity,40,72.321317
+2021Q2,Electricity,40,65.281268
+2021Q3,Electricity,40,70.810665
+2021Q4,Electricity,40,75.026662
+2022Q1,Electricity,40,77.321481
+2022Q2,Electricity,40,72.327726
+2022Q3,Electricity,40,83.860994
+2022Q4,Electricity,40,67.358895
+2023Q1,Electricity,40,62.488477
+2023Q2,Electricity,40,71.64418
+2023Q3,Electricity,40,79.233687
+2023Q4,Electricity,40,71.128476
+2024Q1,Electricity,40,72.055205
+2024Q2,Electricity,40,72.757764
+2024Q3,Electricity,40,77.707369
+2024Q4,Electricity,40,73.037834
+2025Q1,Electricity,40,62.399037
+2025Q2,Electricity,40,79.363289
+2025Q3,Electricity,40,81.280124
+2025Q4,Electricity,40,63.662661
+2026Q1,Electricity,40,62.9
+2012Q1,Water,6,162.330238
+2012Q2,Water,6,161.85337
+2012Q3,Water,6,162.604798
+2012Q4,Water,6,166.47032
+2013Q1,Water,6,152.070348
+2013Q2,Water,6,153.623782
+2013Q3,Water,6,161.889496
+2013Q4,Water,6,158.233507
+2014Q1,Water,6,154.62087
+2014Q2,Water,6,156.203205
+2014Q3,Water,6,164.606199
+2014Q4,Water,6,172.944166
+2015Q1,Water,6,165.487683
+2015Q2,Water,6,164.23771
+2015Q3,Water,6,173.074221
+2015Q4,Water,6,165.494908
+2016Q1,Water,6,158.356337
+2016Q2,Water,6,157.156941
+2016Q3,Water,6,148.790074
+2016Q4,Water,6,142.272876
+2017Q1,Water,6,124.098529
+2017Q2,Water,6,123.155839
+2017Q3,Water,6,116.599852
+2017Q4,Water,6,111.494629
+2018Q1,Water,6,107.8735
+2018Q2,Water,6,112.946271
+2018Q3,Water,6,115.15298
+2018Q4,Water,6,114.87116
+2019Q1,Water,6,110.782101
+2019Q2,Water,6,105.762503
+2019Q3,Water,6,108.878483
+2019Q4,Water,6,108.612614
+2020Q1,Water,6,110.952257
+2020Q2,Water,6,110.952257
+2020Q3,Water,6,114.22244
+2020Q4,Water,6,116.264311
+2021Q1,Water,6,114.84989
+2021Q2,Water,6,117.269294
+2021Q3,Water,6,120.725585
+2021Q4,Water,6,125.255985
+2022Q1,Water,6,126.539192
+2022Q2,Water,6,116.189867
+2022Q3,Water,6,118.215786
+2022Q4,Water,6,117.487306
+2023Q1,Water,6,117.614923
+2023Q2,Water,6,123.40554
+2023Q3,Water,6,119.741871
+2023Q4,Water,6,119.003987
+2024Q1,Water,6,117.061916
+2024Q2,Water,6,108.830626
+2024Q3,Water,6,113.972524
+2024Q4,Water,6,115.98249
+2025Q1,Water,6,116.019712
+2025Q2,Water,6,115.817652
+2025Q3,Water,6,121.416843
+2025Q4,Water,6,121.485969
+2026Q1,Water,6,117.003425
+2012Q1,Sugar,-1.0045,0.0
+2012Q2,Sugar,-1.0045,0.0
+2012Q3,Sugar,-1.0045,0.0
+2012Q4,Sugar,-1.0045,0.0
+2013Q1,Sugar,-1.0045,0.0
+2013Q2,Sugar,-1.0045,0.0
+2013Q3,Sugar,-1.0045,0.0
+2013Q4,Sugar,-1.0045,0.0
+2014Q1,Sugar,-1.0045,0.0
+2014Q2,Sugar,-1.0045,0.0
+2014Q3,Sugar,-1.0045,0.0
+2014Q4,Sugar,-1.0045,0.0
+2015Q1,Sugar,-1.0045,0.0
+2015Q2,Sugar,-1.0045,0.0
+2015Q3,Sugar,-1.0045,0.0
+2015Q4,Sugar,-1.0045,0.0
+2016Q1,Sugar,-1.0045,0.0
+2016Q2,Sugar,-1.0045,0.0
+2016Q3,Sugar,-1.0045,0.0
+2016Q4,Sugar,-1.0045,0.0
+2017Q1,Sugar,-1.0045,0.0
+2017Q2,Sugar,-1.0045,0.0
+2017Q3,Sugar,-1.0045,0.0
+2017Q4,Sugar,-1.0045,0.0
+2018Q1,Sugar,-1.0045,0.0
+2018Q2,Sugar,-1.0045,0.0
+2018Q3,Sugar,-1.0045,0.0
+2018Q4,Sugar,-1.0045,0.0
+2019Q1,Sugar,-1.0045,0.0
+2019Q2,Sugar,-1.0045,0.0
+2019Q3,Sugar,-1.0045,0.0
+2019Q4,Sugar,-1.0045,0.0
+2020Q1,Sugar,-1.0045,0.0
+2020Q2,Sugar,-1.0045,0.0
+2020Q3,Sugar,-1.0045,0.0
+2020Q4,Sugar,-1.0045,0.0
+2021Q1,Sugar,-1.0045,0.0
+2021Q2,Sugar,-1.0045,0.0
+2021Q3,Sugar,-1.0045,0.0
+2021Q4,Sugar,-1.0045,0.0
+2022Q1,Sugar,-1.0045,0.0
+2022Q2,Sugar,-1.0045,0.0
+2022Q3,Sugar,-1.0045,0.0
+2022Q4,Sugar,-1.0045,0.0
+2023Q1,Sugar,-1.0045,0.0
+2023Q2,Sugar,-1.0045,0.0
+2023Q3,Sugar,-1.0045,0.0
+2023Q4,Sugar,-1.0045,0.0
+2024Q1,Sugar,-1.0045,0.0
+2024Q2,Sugar,-1.0045,0.0
+2024Q3,Sugar,-1.0045,0.0
+2024Q4,Sugar,-1.0045,0.0
+2025Q1,Sugar,-1.0045,0.0
+2025Q2,Sugar,-1.0045,0.0
+2025Q3,Sugar,-1.0045,0.0
+2025Q4,Sugar,-1.0045,0.0
+2026Q1,Sugar,-1.0045,0.0
+2012Q1,"natural gas exploration, production and refining)",319.64549999999997,813.957366
+2012Q2,"natural gas exploration, production and refining)",319.64549999999997,803.191107
+2012Q3,"natural gas exploration, production and refining)",319.64549999999997,838.73841
+2012Q4,"natural gas exploration, production and refining)",319.64549999999997,815.517075
+2013Q1,"natural gas exploration, production and refining)",319.64549999999997,783.589672
+2013Q2,"natural gas exploration, production and refining)",319.64549999999997,764.735791
+2013Q3,"natural gas exploration, production and refining)",319.64549999999997,810.178957
+2013Q4,"natural gas exploration, production and refining)",319.64549999999997,788.864176
+2014Q1,"natural gas exploration, production and refining)",319.64549999999997,748.777256
+2014Q2,"natural gas exploration, production and refining)",319.64549999999997,739.230416
+2014Q3,"natural gas exploration, production and refining)",319.64549999999997,739.107583
+2014Q4,"natural gas exploration, production and refining)",319.64549999999997,758.789484
+2015Q1,"natural gas exploration, production and refining)",319.64549999999997,674.384036
+2015Q2,"natural gas exploration, production and refining)",319.64549999999997,725.923438
+2015Q3,"natural gas exploration, production and refining)",319.64549999999997,695.553645
+2015Q4,"natural gas exploration, production and refining)",319.64549999999997,562.034189
+2016Q1,"natural gas exploration, production and refining)",319.64549999999997,575.355171
+2016Q2,"natural gas exploration, production and refining)",319.64549999999997,563.301916
+2016Q3,"natural gas exploration, production and refining)",319.64549999999997,613.14993
+2016Q4,"natural gas exploration, production and refining)",319.64549999999997,546.132277
+2017Q1,"natural gas exploration, production and refining)",319.64549999999997,539.347894
+2017Q2,"natural gas exploration, production and refining)",319.64549999999997,603.183631
+2017Q3,"natural gas exploration, production and refining)",319.64549999999997,625.416569
+2017Q4,"natural gas exploration, production and refining)",319.64549999999997,537.184296
+2018Q1,"natural gas exploration, production and refining)",319.64549999999997,571.133252
+2018Q2,"natural gas exploration, production and refining)",319.64549999999997,581.880737
+2018Q3,"natural gas exploration, production and refining)",319.64549999999997,771.979595
+2018Q4,"natural gas exploration, production and refining)",319.64549999999997,660.330166
+2019Q1,"natural gas exploration, production and refining)",319.64549999999997,741.87954
+2019Q2,"natural gas exploration, production and refining)",319.64549999999997,814.909052
+2019Q3,"natural gas exploration, production and refining)",319.64549999999997,777.465918
+2019Q4,"natural gas exploration, production and refining)",319.64549999999997,680.028805
+2020Q1,"natural gas exploration, production and refining)",319.64549999999997,771.315715
+2020Q2,"natural gas exploration, production and refining)",319.64549999999997,778.124381
+2020Q3,"natural gas exploration, production and refining)",319.64549999999997,841.529602
+2020Q4,"natural gas exploration, production and refining)",319.64549999999997,877.721062
+2021Q1,"natural gas exploration, production and refining)",319.64549999999997,944.853497
+2021Q2,"natural gas exploration, production and refining)",319.64549999999997,1020.326196
+2021Q3,"natural gas exploration, production and refining)",319.64549999999997,1264.273955
+2021Q4,"natural gas exploration, production and refining)",319.64549999999997,1321.926458
+2022Q1,"natural gas exploration, production and refining)",319.64549999999997,2230.342324
+2022Q2,"natural gas exploration, production and refining)",319.64549999999997,2907.289773
+2022Q3,"natural gas exploration, production and refining)",319.64549999999997,3306.021128
+2022Q4,"natural gas exploration, production and refining)",319.64549999999997,3371.86112
+2023Q1,"natural gas exploration, production and refining)",319.64549999999997,2926.802271
+2023Q2,"natural gas exploration, production and refining)",319.64549999999997,6110.278352
+2023Q3,"natural gas exploration, production and refining)",319.64549999999997,4569.585627
+2023Q4,"natural gas exploration, production and refining)",319.64549999999997,8102.340065
+2024Q1,"natural gas exploration, production and refining)",319.64549999999997,6692.573737
+2024Q2,"natural gas exploration, production and refining)",319.64549999999997,11236.21405
+2024Q3,"natural gas exploration, production and refining)",319.64549999999997,12019.193079
+2024Q4,"natural gas exploration, production and refining)",319.64549999999997,14084.569477
+2025Q1,"natural gas exploration, production and refining)",319.64549999999997,21381.447667
+2025Q2,"natural gas exploration, production and refining)",319.64549999999997,15503.737654
+2025Q3,"natural gas exploration, production and refining)",319.64549999999997,34253.26572
+2025Q4,"natural gas exploration, production and refining)",319.64549999999997,47564.697427
+2026Q1,"natural gas exploration, production and refining)",319.64549999999997,60422.780446
+2012Q1,Petrochemicals,182,232.945073
+2012Q2,Petrochemicals,182,246.244212
+2012Q3,Petrochemicals,182,221.731965
+2012Q4,Petrochemicals,182,207.081194
+2013Q1,Petrochemicals,182,237.923525
+2013Q2,Petrochemicals,182,197.476791
+2013Q3,Petrochemicals,182,193.190334
+2013Q4,Petrochemicals,182,217.771469
+2014Q1,Petrochemicals,182,250.570529
+2014Q2,Petrochemicals,182,219.171701
+2014Q3,Petrochemicals,182,210.217069
+2014Q4,Petrochemicals,182,167.664839
+2015Q1,Petrochemicals,182,224.231402
+2015Q2,Petrochemicals,182,209.156626
+2015Q3,Petrochemicals,182,229.722393
+2015Q4,Petrochemicals,182,236.795196
+2016Q1,Petrochemicals,182,223.356028
+2016Q2,Petrochemicals,182,215.537406
+2016Q3,Petrochemicals,182,208.699567
+2016Q4,Petrochemicals,182,231.743968
+2017Q1,Petrochemicals,182,222.393819
+2017Q2,Petrochemicals,182,215.943325
+2017Q3,Petrochemicals,182,235.492686
+2017Q4,Petrochemicals,182,220.517582
+2018Q1,Petrochemicals,182,253.655577
+2018Q2,Petrochemicals,182,228.502909
+2018Q3,Petrochemicals,182,204.254911
+2018Q4,Petrochemicals,182,192.445995
+2019Q1,Petrochemicals,182,249.217396
+2019Q2,Petrochemicals,182,248.628085
+2019Q3,Petrochemicals,182,231.427659
+2019Q4,Petrochemicals,182,172.408979
+2020Q1,Petrochemicals,182,214.67092
+2020Q2,Petrochemicals,182,222.243573
+2020Q3,Petrochemicals,182,177.836
+2020Q4,Petrochemicals,182,201.419145
+2021Q1,Petrochemicals,182,184.993542
+2021Q2,Petrochemicals,182,220.98742
+2021Q3,Petrochemicals,182,222.643231
+2021Q4,Petrochemicals,182,228.122824
+2022Q1,Petrochemicals,182,159.046834
+2022Q2,Petrochemicals,182,172.881903
+2022Q3,Petrochemicals,182,154.191085
+2022Q4,Petrochemicals,182,190.567853
+2023Q1,Petrochemicals,182,131.258908
+2023Q2,Petrochemicals,182,131.575934
+2023Q3,Petrochemicals,182,162.10287
+2023Q4,Petrochemicals,182,109.208955
+2024Q1,Petrochemicals,182,165.220869
+2024Q2,Petrochemicals,182,140.747965
+2024Q3,Petrochemicals,182,153.419892
+2024Q4,Petrochemicals,182,161.770139
+2025Q1,Petrochemicals,182,173.780829
+2025Q2,Petrochemicals,182,147.308364
+2025Q3,Petrochemicals,182,182.733668
+2025Q4,Petrochemicals,182,78.380662
+2026Q1,Petrochemicals,182,77.307036
+2012Q1,Amonia,94.69,312.150871
+2012Q2,Amonia,94.69,312.720344
+2012Q3,Amonia,94.69,302.222482
+2012Q4,Amonia,94.69,276.366354
+2013Q1,Amonia,94.69,318.614264
+2013Q2,Amonia,94.69,279.812378
+2013Q3,Amonia,94.69,250.692632
+2013Q4,Amonia,94.69,282.564528
+2014Q1,Amonia,94.69,323.944184
+2014Q2,Amonia,94.69,315.116801
+2014Q3,Amonia,94.69,275.499558
+2014Q4,Amonia,94.69,255.303504
+2015Q1,Amonia,94.69,296.42998
+2015Q2,Amonia,94.69,285.646469
+2015Q3,Amonia,94.69,300.890914
+2015Q4,Amonia,94.69,316.505645
+2016Q1,Amonia,94.69,290.676147
+2016Q2,Amonia,94.69,299.268955
+2016Q3,Amonia,94.69,255.779221
+2016Q4,Amonia,94.69,298.338682
+2017Q1,Amonia,94.69,293.883949
+2017Q2,Amonia,94.69,304.157086
+2017Q3,Amonia,94.69,297.186602
+2017Q4,Amonia,94.69,304.671472
+2018Q1,Amonia,94.69,324.67381
+2018Q2,Amonia,94.69,280.656191
+2018Q3,Amonia,94.69,253.384223
+2018Q4,Amonia,94.69,290.733058
+2019Q1,Amonia,94.69,319.319448
+2019Q2,Amonia,94.69,314.096054
+2019Q3,Amonia,94.69,291.242702
+2019Q4,Amonia,94.69,206.185433
+2020Q1,Amonia,94.69,244.662271
+2020Q2,Amonia,94.69,276.346289
+2020Q3,Amonia,94.69,203.450429
+2020Q4,Amonia,94.69,236.452517
+2021Q1,Amonia,94.69,195.492032
+2021Q2,Amonia,94.69,258.506199
+2021Q3,Amonia,94.69,265.045473
+2021Q4,Amonia,94.69,281.249742
+2022Q1,Amonia,94.69,211.418312
+2022Q2,Amonia,94.69,180.346451
+2022Q3,Amonia,94.69,235.293871
+2022Q4,Amonia,94.69,233.113748
+2023Q1,Amonia,94.69,177.150688
+2023Q2,Amonia,94.69,150.865175
+2023Q3,Amonia,94.69,196.164017
+2023Q4,Amonia,94.69,156.689051
+2024Q1,Amonia,94.69,187.456293
+2024Q2,Amonia,94.69,170.553773
+2024Q3,Amonia,94.69,201.974031
+2024Q4,Amonia,94.69,189.460212
+2025Q1,Amonia,94.69,198.634167
+2025Q2,Amonia,94.69,180.82941
+2025Q3,Amonia,94.69,204.066773
+2025Q4,Amonia,94.69,97.373135
+2026Q1,Amonia,94.69,94.215752
+2012Q1,Urea,83.42,108.098933
+2012Q2,Urea,83.42,136.997353
+2012Q3,Urea,83.42,93.944135
+2012Q4,Urea,83.42,96.392325
+2013Q1,Urea,83.42,110.993455
+2013Q2,Urea,83.42,69.063401
+2013Q3,Urea,83.42,93.292449
+2013Q4,Urea,83.42,104.422807
+2014Q1,Urea,83.42,131.963371
+2014Q2,Urea,83.42,72.625675
+2014Q3,Urea,83.42,102.490099
+2014Q4,Urea,83.42,33.101203
+2015Q1,Urea,83.42,108.571808
+2015Q2,Urea,83.42,87.352532
+2015Q3,Urea,83.42,115.507065
+2015Q4,Urea,83.42,110.037928
+2016Q1,Urea,83.42,116.088903
+2016Q2,Urea,83.42,89.970454
+2016Q3,Urea,83.42,130.477694
+2016Q4,Urea,83.42,131.101441
+2017Q1,Urea,83.42,115.140361
+2017Q2,Urea,83.42,86.675002
+2017Q3,Urea,83.42,133.249282
+2017Q4,Urea,83.42,91.483373
+2018Q1,Urea,83.42,141.27697
+2018Q2,Urea,83.42,137.012719
+2018Q3,Urea,83.42,121.45676
+2018Q4,Urea,83.42,46.801288
+2019Q1,Urea,83.42,136.142407
+2019Q2,Urea,83.42,140.737041
+2019Q3,Urea,83.42,125.593887
+2019Q4,Urea,83.42,95.560429
+2020Q1,Urea,83.42,142.653684
+2020Q2,Urea,83.42,137.327038
+2020Q3,Urea,83.42,132.492125
+2020Q4,Urea,83.42,138.202239
+2021Q1,Urea,83.42,134.06162
+2021Q2,Urea,83.42,144.828766
+2021Q3,Urea,83.42,137.199215
+2021Q4,Urea,83.42,137.492579
+2022Q1,Urea,83.42,62.911844
+2022Q2,Urea,83.42,131.941718
+2022Q3,Urea,83.42,21.058624
+2022Q4,Urea,83.42,104.414425
+2023Q1,Urea,83.42,38.717721
+2023Q2,Urea,83.42,71.332779
+2023Q3,Urea,83.42,84.182807
+2023Q4,Urea,83.42,26.575957
+2024Q1,Urea,83.42,102.89522
+2024Q2,Urea,83.42,72.031991
+2024Q3,Urea,83.42,58.147478
+2024Q4,Urea,83.42,95.216076
+2025Q1,Urea,83.42,115.729183
+2025Q2,Urea,83.42,81.01643
+2025Q3,Urea,83.42,126.958727
+2025Q4,Urea,83.42,24.332423
+2026Q1,Urea,83.42,29.574538
+2012Q1,Methanol,3.89,982.217051
+2012Q2,Methanol,3.89,970.858111
+2012Q3,Methanol,3.89,1002.815167
+2012Q4,Methanol,3.89,894.241533
+2013Q1,Methanol,3.89,995.738531
+2013Q2,Methanol,3.89,947.062466
+2013Q3,Methanol,3.89,935.758219
+2013Q4,Methanol,3.89,1071.316613
+2014Q1,Methanol,3.89,1008.014658
+2014Q2,Methanol,3.89,1026.325419
+2014Q3,Methanol,3.89,931.292898
+2014Q4,Methanol,3.89,920.053865
+2015Q1,Methanol,3.89,947.069478
+2015Q2,Methanol,3.89,959.304233
+2015Q3,Methanol,3.89,946.662073
+2015Q4,Methanol,3.89,1014.766633
+2016Q1,Methanol,3.89,884.970803
+2016Q2,Methanol,3.89,870.101592
+2016Q3,Methanol,3.89,740.138173
+2016Q4,Methanol,3.89,768.953798
+2017Q1,Methanol,3.89,782.209518
+2017Q2,Methanol,3.89,840.776887
+2017Q3,Methanol,3.89,926.327613
+2017Q4,Methanol,3.89,939.155594
+2018Q1,Methanol,3.89,934.865576
+2018Q2,Methanol,3.89,920.975258
+2018Q3,Methanol,3.89,783.938007
+2018Q4,Methanol,3.89,923.263314
+2019Q1,Methanol,3.89,967.662685
+2019Q2,Methanol,3.89,968.707492
+2019Q3,Methanol,3.89,1044.992396
+2019Q4,Methanol,3.89,998.222226
+2020Q1,Methanol,3.89,1029.014569
+2020Q2,Methanol,3.89,726.292733
+2020Q3,Methanol,3.89,526.71925
+2020Q4,Methanol,3.89,704.309722
+2021Q1,Methanol,3.89,1021.661655
+2021Q2,Methanol,3.89,940.910729
+2021Q3,Methanol,3.89,1022.815851
+2021Q4,Methanol,3.89,878.453734
+2022Q1,Methanol,3.89,945.814307
+2022Q2,Methanol,3.89,869.131816
+2022Q3,Methanol,3.89,1034.984692
+2022Q4,Methanol,3.89,1002.456848
+2023Q1,Methanol,3.89,998.686428
+2023Q2,Methanol,3.89,953.937325
+2023Q3,Methanol,3.89,1003.964455
+2023Q4,Methanol,3.89,725.495454
+2024Q1,Methanol,3.89,960.525044
+2024Q2,Methanol,3.89,888.813447
+2024Q3,Methanol,3.89,1014.610964
+2024Q4,Methanol,3.89,914.974983
+2025Q1,Methanol,3.89,813.705177
+2025Q2,Methanol,3.89,752.954968
+2025Q3,Methanol,3.89,859.523861
+2025Q4,Methanol,3.89,775.117615
+2026Q1,Methanol,3.89,689.32728
+2012Q1,Exploration and Production of Oil and Natural Gas,445,138.991585
+2012Q2,Exploration and Production of Oil and Natural Gas,445,139.125858
+2012Q3,Exploration and Production of Oil and Natural Gas,445,138.537031
+2012Q4,Exploration and Production of Oil and Natural Gas,445,135.021396
+2013Q1,Exploration and Production of Oil and Natural Gas,445,138.369878
+2013Q2,Exploration and Production of Oil and Natural Gas,445,135.565367
+2013Q3,Exploration and Production of Oil and Natural Gas,445,136.517968
+2013Q4,Exploration and Production of Oil and Natural Gas,445,137.50803
+2014Q1,Exploration and Production of Oil and Natural Gas,445,135.140411
+2014Q2,Exploration and Production of Oil and Natural Gas,445,133.031718
+2014Q3,Exploration and Production of Oil and Natural Gas,445,139.454658
+2014Q4,Exploration and Production of Oil and Natural Gas,445,137.391335
+2015Q1,Exploration and Production of Oil and Natural Gas,445,135.633608
+2015Q2,Exploration and Production of Oil and Natural Gas,445,130.319628
+2015Q3,Exploration and Production of Oil and Natural Gas,445,128.837011
+2015Q4,Exploration and Production of Oil and Natural Gas,445,126.628086
+2016Q1,Exploration and Production of Oil and Natural Gas,445,123.101677
+2016Q2,Exploration and Production of Oil and Natural Gas,445,116.647821
+2016Q3,Exploration and Production of Oil and Natural Gas,445,109.569764
+2016Q4,Exploration and Production of Oil and Natural Gas,445,117.640896
+2017Q1,Exploration and Production of Oil and Natural Gas,445,116.768461
+2017Q2,Exploration and Production of Oil and Natural Gas,445,114.733975
+2017Q3,Exploration and Production of Oil and Natural Gas,445,118.384743
+2017Q4,Exploration and Production of Oil and Natural Gas,445,119.085323
+2018Q1,Exploration and Production of Oil and Natural Gas,445,117.661719
+2018Q2,Exploration and Production of Oil and Natural Gas,445,116.069865
+2018Q3,Exploration and Production of Oil and Natural Gas,445,111.217553
+2018Q4,Exploration and Production of Oil and Natural Gas,445,105.637899
+2019Q1,Exploration and Production of Oil and Natural Gas,445,109.346206
+2019Q2,Exploration and Production of Oil and Natural Gas,445,106.992141
+2019Q3,Exploration and Production of Oil and Natural Gas,445,108.298834
+2019Q4,Exploration and Production of Oil and Natural Gas,445,107.783777
+2020Q1,Exploration and Production of Oil and Natural Gas,445,105.640779
+2020Q2,Exploration and Production of Oil and Natural Gas,445,100.682115
+2020Q3,Exploration and Production of Oil and Natural Gas,445,97.540058
+2020Q4,Exploration and Production of Oil and Natural Gas,445,91.725044
+2021Q1,Exploration and Production of Oil and Natural Gas,445,97.160276
+2021Q2,Exploration and Production of Oil and Natural Gas,445,94.085133
+2021Q3,Exploration and Production of Oil and Natural Gas,445,93.813505
+2021Q4,Exploration and Production of Oil and Natural Gas,445,97.098775
+2022Q1,Exploration and Production of Oil and Natural Gas,445,96.544391
+2022Q2,Exploration and Production of Oil and Natural Gas,445,94.457632
+2022Q3,Exploration and Production of Oil and Natural Gas,445,99.014652
+2022Q4,Exploration and Production of Oil and Natural Gas,445,94.846253
+2023Q1,Exploration and Production of Oil and Natural Gas,445,93.454096
+2023Q2,Exploration and Production of Oil and Natural Gas,445,91.989147
+2023Q3,Exploration and Production of Oil and Natural Gas,445,89.617294
+2023Q4,Exploration and Production of Oil and Natural Gas,445,87.055267
+2024Q1,Exploration and Production of Oil and Natural Gas,445,87.320964
+2024Q2,Exploration and Production of Oil and Natural Gas,445,82.338226
+2024Q3,Exploration and Production of Oil and Natural Gas,445,86.180155
+2024Q4,Exploration and Production of Oil and Natural Gas,445,91.280769
+2025Q1,Exploration and Production of Oil and Natural Gas,445,86.34845
+2025Q2,Exploration and Production of Oil and Natural Gas,445,81.421206
+2025Q3,Exploration and Production of Oil and Natural Gas,445,85.220346
+2025Q4,Exploration and Production of Oil and Natural Gas,445,90.264153
+2026Q1,Exploration and Production of Oil and Natural Gas,445,85.386766
+2012Q1,Oil and Natural Gas Refining,53.01,562.168303
+2012Q2,Oil and Natural Gas Refining,53.01,565.908915
+2012Q3,Oil and Natural Gas Refining,53.01,573.224594
+2012Q4,Oil and Natural Gas Refining,53.01,295.687614
+2013Q1,Oil and Natural Gas Refining,53.01,534.937791
+2013Q2,Oil and Natural Gas Refining,53.01,809.788919
+2013Q3,Oil and Natural Gas Refining,53.01,767.367704
+2013Q4,Oil and Natural Gas Refining,53.01,759.854041
+2014Q1,Oil and Natural Gas Refining,53.01,473.514441
+2014Q2,Oil and Natural Gas Refining,53.01,690.561287
+2014Q3,Oil and Natural Gas Refining,53.01,644.965091
+2014Q4,Oil and Natural Gas Refining,53.01,596.087859
+2015Q1,Oil and Natural Gas Refining,53.01,724.860337
+2015Q2,Oil and Natural Gas Refining,53.01,875.423793
+2015Q3,Oil and Natural Gas Refining,53.01,863.971752
+2015Q4,Oil and Natural Gas Refining,53.01,785.909864
+2016Q1,Oil and Natural Gas Refining,53.01,936.741966
+2016Q2,Oil and Natural Gas Refining,53.01,942.776185
+2016Q3,Oil and Natural Gas Refining,53.01,923.867308
+2016Q4,Oil and Natural Gas Refining,53.01,953.354677
+2017Q1,Oil and Natural Gas Refining,53.01,848.045039
+2017Q2,Oil and Natural Gas Refining,53.01,850.808522
+2017Q3,Oil and Natural Gas Refining,53.01,916.669291
+2017Q4,Oil and Natural Gas Refining,53.01,917.494271
+2018Q1,Oil and Natural Gas Refining,53.01,882.201614
+2018Q2,Oil and Natural Gas Refining,53.01,922.690422
+2018Q3,Oil and Natural Gas Refining,53.01,870.565948
+2018Q4,Oil and Natural Gas Refining,53.01,252.087897
+2019Q1,Oil and Natural Gas Refining,53.01,79.231911
+2019Q2,Oil and Natural Gas Refining,53.01,71.959894
+2019Q3,Oil and Natural Gas Refining,53.01,76.385512
+2019Q4,Oil and Natural Gas Refining,53.01,68.321021
+2020Q1,Oil and Natural Gas Refining,53.01,74.042139
+2020Q2,Oil and Natural Gas Refining,53.01,65.557128
+2020Q3,Oil and Natural Gas Refining,53.01,59.93307
+2020Q4,Oil and Natural Gas Refining,53.01,48.487141
+2021Q1,Oil and Natural Gas Refining,53.01,58.462039
+2021Q2,Oil and Natural Gas Refining,53.01,47.973265
+2021Q3,Oil and Natural Gas Refining,53.01,51.005392
+2021Q4,Oil and Natural Gas Refining,53.01,53.984222
+2022Q1,Oil and Natural Gas Refining,53.01,52.666815
+2022Q2,Oil and Natural Gas Refining,53.01,49.126315
+2022Q3,Oil and Natural Gas Refining,53.01,47.710339
+2022Q4,Oil and Natural Gas Refining,53.01,41.918402
+2023Q1,Oil and Natural Gas Refining,53.01,44.893737
+2023Q2,Oil and Natural Gas Refining,53.01,30.715139
+2023Q3,Oil and Natural Gas Refining,53.01,49.319385
+2023Q4,Oil and Natural Gas Refining,53.01,52.679085
+2024Q1,Oil and Natural Gas Refining,53.01,53.544941
+2024Q2,Oil and Natural Gas Refining,53.01,46.488465
+2024Q3,Oil and Natural Gas Refining,53.01,51.488574
+2024Q4,Oil and Natural Gas Refining,53.01,55.223612
+2025Q1,Oil and Natural Gas Refining,53.01,54.463405
+2025Q2,Oil and Natural Gas Refining,53.01,47.285888
+2025Q3,Oil and Natural Gas Refining,53.01,52.371765
+2025Q4,Oil and Natural Gas Refining,53.01,56.170871
+2026Q1,Oil and Natural Gas Refining,53.01,55.397624
+2012Q1,Oil refining,34.01,690.201065
+2012Q2,Oil refining,34.01,712.360986
+2012Q3,Oil refining,34.01,727.070676
+2012Q4,Oil refining,34.01,302.713407
+2013Q1,Oil refining,34.01,662.042536
+2013Q2,Oil refining,34.01,1098.388591
+2013Q3,Oil refining,34.01,1029.503856
+2013Q4,Oil refining,34.01,1024.499755
+2014Q1,Oil refining,34.01,573.920267
+2014Q2,Oil refining,34.01,918.766352
+2014Q3,Oil refining,34.01,842.414694
+2014Q4,Oil refining,34.01,779.942793
+2015Q1,Oil refining,34.01,975.014626
+2015Q2,Oil refining,34.01,1222.820485
+2015Q3,Oil refining,34.01,1196.466446
+2015Q4,Oil refining,34.01,1088.900505
+2016Q1,Oil refining,34.01,1326.870559
+2016Q2,Oil refining,34.01,1347.309485
+2016Q3,Oil refining,34.01,1318.128565
+2016Q4,Oil refining,34.01,1356.352836
+2017Q1,Oil refining,34.01,1195.223658
+2017Q2,Oil refining,34.01,1193.047804
+2017Q3,Oil refining,34.01,1282.748604
+2017Q4,Oil refining,34.01,1291.556315
+2018Q1,Oil refining,34.01,1247.039838
+2018Q2,Oil refining,34.01,1317.454534
+2018Q3,Oil refining,34.01,1245.274385
+2018Q4,Oil refining,34.01,284.657369
+2019Q1,Oil refining,34.01,0.0
+2019Q2,Oil refining,34.01,0.0
+2019Q3,Oil refining,34.01,0.0
+2019Q4,Oil refining,34.01,0.0
+2020Q1,Oil refining,34.01,0.0
+2020Q2,Oil refining,34.01,0.0
+2020Q3,Oil refining,34.01,0.0
+2020Q4,Oil refining,34.01,0.0
+2021Q1,Oil refining,34.01,0.0
+2021Q2,Oil refining,34.01,0.0
+2021Q3,Oil refining,34.01,0.0
+2021Q4,Oil refining,34.01,0.0
+2022Q1,Oil refining,34.01,0.0
+2022Q2,Oil refining,34.01,0.0
+2022Q3,Oil refining,34.01,0.0
+2022Q4,Oil refining,34.01,0.0
+2023Q1,Oil refining,34.01,0.0
+2023Q2,Oil refining,34.01,0.0
+2023Q3,Oil refining,34.01,0.0
+2023Q4,Oil refining,34.01,0.0
+2024Q1,Oil refining,34.01,0.0
+2024Q2,Oil refining,34.01,0.0
+2024Q3,Oil refining,34.01,0.0
+2024Q4,Oil refining,34.01,0.0
+2025Q1,Oil refining,34.01,0.0
+2025Q2,Oil refining,34.01,0.0
+2025Q3,Oil refining,34.01,0.0
+2025Q4,Oil refining,34.01,0.0
+2026Q1,Oil refining,34.01,0.0
+2012Q1,Natural gas refining,19,332.989659
+2012Q2,Natural gas refining,19,303.759709
+2012Q3,Natural gas refining,19,297.840108
+2012Q4,Natural gas refining,19,283.111444
+2013Q1,Natural gas refining,19,307.420299
+2013Q2,Natural gas refining,19,293.195506
+2013Q3,Natural gas refining,19,298.14399
+2013Q4,Natural gas refining,19,286.138212
+2014Q1,Natural gas refining,19,293.788012
+2014Q2,Natural gas refining,19,282.074221
+2014Q3,Natural gas refining,19,291.530301
+2014Q4,Natural gas refining,19,266.987526
+2015Q1,Natural gas refining,19,277.084159
+2015Q2,Natural gas refining,19,253.583716
+2015Q3,Natural gas refining,19,268.80625
+2015Q4,Natural gas refining,19,243.556617
+2016Q1,Natural gas refining,19,238.411785
+2016Q2,Natural gas refining,19,218.661578
+2016Q3,Natural gas refining,19,218.139658
+2016Q4,Natural gas refining,19,231.987973
+2017Q1,Natural gas refining,19,226.59531
+2017Q2,Natural gas refining,19,238.200206
+2017Q3,Natural gas refining,19,261.387319
+2017Q4,Natural gas refining,19,247.923212
+2018Q1,Natural gas refining,19,229.141192
+2018Q2,Natural gas refining,19,216.062663
+2018Q3,Natural gas refining,19,199.837845
+2018Q4,Natural gas refining,19,193.788542
+2019Q1,Natural gas refining,19,221.057031
+2019Q2,Natural gas refining,19,200.768105
+2019Q3,Natural gas refining,19,213.115579
+2019Q4,Natural gas refining,19,190.61565
+2020Q1,Natural gas refining,19,206.577567
+2020Q2,Natural gas refining,19,182.904387
+2020Q3,Natural gas refining,19,167.213265
+2020Q4,Natural gas refining,19,135.279123
+2021Q1,Natural gas refining,19,163.109088
+2021Q2,Natural gas refining,19,133.84541
+2021Q3,Natural gas refining,19,142.305044
+2021Q4,Natural gas refining,19,150.615979
+2022Q1,Natural gas refining,19,146.940415
+2022Q2,Natural gas refining,19,137.062418
+2022Q3,Natural gas refining,19,133.111847
+2022Q4,Natural gas refining,19,116.952341
+2023Q1,Natural gas refining,19,125.253527
+2023Q2,Natural gas refining,19,85.695238
+2023Q3,Natural gas refining,19,137.601083
+2023Q4,Natural gas refining,19,146.974648
+2024Q1,Natural gas refining,19,149.390386
+2024Q2,Natural gas refining,19,129.702818
+2024Q3,Natural gas refining,19,143.653123
+2024Q4,Natural gas refining,19,154.073879
+2025Q1,Natural gas refining,19,151.952901
+2025Q2,Natural gas refining,19,131.927629
+2025Q3,Natural gas refining,19,146.117225
+2025Q4,Natural gas refining,19,156.71673
+2026Q1,Natural gas refining,19,154.559371
+2012Q1,"natural gas exploration, production and refining) (2)",999.6555,394.62023
+2012Q2,"natural gas exploration, production and refining) (2)",999.6555,393.856564
+2012Q3,"natural gas exploration, production and refining) (2)",999.6555,400.890681
+2012Q4,"natural gas exploration, production and refining) (2)",999.6555,374.498561
+2013Q1,"natural gas exploration, production and refining) (2)",999.6555,384.088731
+2013Q2,"natural gas exploration, production and refining) (2)",999.6555,384.022652
+2013Q3,"natural gas exploration, production and refining) (2)",999.6555,395.955312
+2013Q4,"natural gas exploration, production and refining) (2)",999.6555,393.655883
+2014Q1,"natural gas exploration, production and refining) (2)",999.6555,370.556156
+2014Q2,"natural gas exploration, production and refining) (2)",999.6555,372.359053
+2014Q3,"natural gas exploration, production and refining) (2)",999.6555,371.129972
+2014Q4,"natural gas exploration, production and refining) (2)",999.6555,366.162569
+2015Q1,"natural gas exploration, production and refining) (2)",999.6555,355.511251
+2015Q2,"natural gas exploration, production and refining) (2)",999.6555,374.877994
+2015Q3,"natural gas exploration, production and refining) (2)",999.6555,367.63932
+2015Q4,"natural gas exploration, production and refining) (2)",999.6555,321.080086
+2016Q1,"natural gas exploration, production and refining) (2)",999.6555,329.326753
+2016Q2,"natural gas exploration, production and refining) (2)",999.6555,321.491067
+2016Q3,"natural gas exploration, production and refining) (2)",999.6555,332.038727
+2016Q4,"natural gas exploration, production and refining) (2)",999.6555,319.953611
+2017Q1,"natural gas exploration, production and refining) (2)",999.6555,310.102738
+2017Q2,"natural gas exploration, production and refining) (2)",999.6555,328.59319
+2017Q3,"natural gas exploration, production and refining) (2)",999.6555,344.3895
+2017Q4,"natural gas exploration, production and refining) (2)",999.6555,313.785869
+2018Q1,"natural gas exploration, production and refining) (2)",999.6555,328.17864
+2018Q2,"natural gas exploration, production and refining) (2)",999.6555,328.474472
+2018Q3,"natural gas exploration, production and refining) (2)",999.6555,379.954664
+2018Q4,"natural gas exploration, production and refining) (2)",999.6555,306.775557
+2019Q1,"natural gas exploration, production and refining) (2)",999.6555,335.690858
+2019Q2,"natural gas exploration, production and refining) (2)",999.6555,357.515936
+2019Q3,"natural gas exploration, production and refining) (2)",999.6555,343.218712
+2019Q4,"natural gas exploration, production and refining) (2)",999.6555,300.632692
+2020Q1,"natural gas exploration, production and refining) (2)",999.6555,336.889715
+2020Q2,"natural gas exploration, production and refining) (2)",999.6555,337.7888
+2020Q3,"natural gas exploration, production and refining) (2)",999.6555,348.287968
+2020Q4,"natural gas exploration, production and refining) (2)",999.6555,360.966787
+2021Q1,"natural gas exploration, production and refining) (2)",999.6555,382.404794
+2021Q2,"natural gas exploration, production and refining) (2)",999.6555,411.184519
+2021Q3,"natural gas exploration, production and refining) (2)",999.6555,489.580935
+2021Q4,"natural gas exploration, production and refining) (2)",999.6555,510.647504
+2022Q1,"natural gas exploration, production and refining) (2)",999.6555,788.407941
+2022Q2,"natural gas exploration, production and refining) (2)",999.6555,1006.410842
+2022Q3,"natural gas exploration, production and refining) (2)",999.6555,1132.54074
+2022Q4,"natural gas exploration, production and refining) (2)",999.6555,1158.07033
+2023Q1,"natural gas exploration, production and refining) (2)",999.6555,1004.399586
+2023Q2,"natural gas exploration, production and refining) (2)",999.6555,2021.654834
+2023Q3,"natural gas exploration, production and refining) (2)",999.6555,1534.1785
+2023Q4,"natural gas exploration, production and refining) (2)",999.6555,2653.938622
+2024Q1,"natural gas exploration, production and refining) (2)",999.6555,2213.230754
+2024Q2,"natural gas exploration, production and refining) (2)",999.6555,3659.986238
+2024Q3,"natural gas exploration, production and refining) (2)",999.6555,3914.797778
+2024Q4,"natural gas exploration, production and refining) (2)",999.6555,4579.638402
+2025Q1,"natural gas exploration, production and refining) (2)",999.6555,6914.338145
+2025Q2,"natural gas exploration, production and refining) (2)",999.6555,5026.275433
+2025Q3,"natural gas exploration, production and refining) (2)",999.6555,11033.892949
+2025Q4,"natural gas exploration, production and refining) (2)",999.6555,15276.528466
+2026Q1,"natural gas exploration, production and refining) (2)",999.6555,19388.261748

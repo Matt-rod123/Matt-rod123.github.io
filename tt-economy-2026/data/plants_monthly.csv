@@ -1,0 +1,2305 @@
+month,product,plant,output
+2016-01,ammonia,Yara,0.0
+2016-02,ammonia,Yara,6130.0
+2016-03,ammonia,Yara,25954.0
+2016-04,ammonia,Yara,24490.0
+2016-05,ammonia,Yara,9184.0
+2016-06,ammonia,Yara,20446.0
+2016-07,ammonia,Yara,23113.0
+2016-08,ammonia,Yara,1783.0
+2016-09,ammonia,Yara,25307.0
+2016-10,ammonia,Yara,1995.0
+2016-11,ammonia,Yara,17598.0
+2016-12,ammonia,Yara,19243.0
+2016-01,ammonia,Tringen I,45752.0
+2016-02,ammonia,Tringen I,37961.0
+2016-03,ammonia,Tringen I,39279.0
+2016-04,ammonia,Tringen I,26100.0
+2016-05,ammonia,Tringen I,40072.0
+2016-06,ammonia,Tringen I,38485.0
+2016-07,ammonia,Tringen I,35886.0
+2016-08,ammonia,Tringen I,42472.0
+2016-09,ammonia,Tringen I,36038.0
+2016-10,ammonia,Tringen I,43694.0
+2016-11,ammonia,Tringen I,31064.0
+2016-12,ammonia,Tringen I,35085.0
+2016-01,ammonia,Tringen II,34917.0
+2016-02,ammonia,Tringen II,38798.0
+2016-03,ammonia,Tringen II,44205.0
+2016-04,ammonia,Tringen II,38685.0
+2016-05,ammonia,Tringen II,43381.0
+2016-06,ammonia,Tringen II,45249.0
+2016-07,ammonia,Tringen II,10283.0
+2016-08,ammonia,Tringen II,26311.0
+2016-09,ammonia,Tringen II,42203.0
+2016-10,ammonia,Tringen II,43891.0
+2016-11,ammonia,Tringen II,46165.0
+2016-12,ammonia,Tringen II,43587.0
+2016-01,ammonia,Nutrien 1-4,141386.5
+2016-02,ammonia,Nutrien 1-4,161382.7
+2016-03,ammonia,Nutrien 1-4,172401.4
+2016-04,ammonia,Nutrien 1-4,164018.1
+2016-05,ammonia,Nutrien 1-4,153060.2
+2016-06,ammonia,Nutrien 1-4,167414.6
+2016-07,ammonia,Nutrien 1-4,152741.0
+2016-08,ammonia,Nutrien 1-4,183452.7
+2016-09,ammonia,Nutrien 1-4,169749.7
+2016-10,ammonia,Nutrien 1-4,159743.4
+2016-11,ammonia,Nutrien 1-4,152241.9
+2016-12,ammonia,Nutrien 1-4,173778.5
+2016-01,ammonia,Point Lisas Nitrogen,56370.0
+2016-02,ammonia,Point Lisas Nitrogen,52592.0
+2016-03,ammonia,Point Lisas Nitrogen,58282.0
+2016-04,ammonia,Point Lisas Nitrogen,48662.0
+2016-05,ammonia,Point Lisas Nitrogen,27797.4
+2016-06,ammonia,Point Lisas Nitrogen,0.0
+2016-07,ammonia,Point Lisas Nitrogen,43856.0
+2016-08,ammonia,Point Lisas Nitrogen,57925.0
+2016-09,ammonia,Point Lisas Nitrogen,58479.0
+2016-10,ammonia,Point Lisas Nitrogen,57111.0
+2016-11,ammonia,Point Lisas Nitrogen,58424.0
+2016-12,ammonia,Point Lisas Nitrogen,60418.0
+2016-01,ammonia,Caribbean Nitrogen,50080.0
+2016-02,ammonia,Caribbean Nitrogen,47639.0
+2016-03,ammonia,Caribbean Nitrogen,52680.0
+2016-04,ammonia,Caribbean Nitrogen,46156.0
+2016-05,ammonia,Caribbean Nitrogen,33623.0
+2016-06,ammonia,Caribbean Nitrogen,48730.0
+2016-07,ammonia,Caribbean Nitrogen,46586.0
+2016-08,ammonia,Caribbean Nitrogen,50167.0
+2016-09,ammonia,Caribbean Nitrogen,44227.0
+2016-10,ammonia,Caribbean Nitrogen,45668.0
+2016-11,ammonia,Caribbean Nitrogen,48652.0
+2016-12,ammonia,Caribbean Nitrogen,46296.0
+2016-01,ammonia,Nitrogen 2000,52243.0
+2016-02,ammonia,Nitrogen 2000,50042.0
+2016-03,ammonia,Nitrogen 2000,54620.0
+2016-04,ammonia,Nitrogen 2000,47817.0
+2016-05,ammonia,Nitrogen 2000,48951.0
+2016-06,ammonia,Nitrogen 2000,53689.0
+2016-07,ammonia,Nitrogen 2000,49309.0
+2016-08,ammonia,Nitrogen 2000,54907.0
+2016-09,ammonia,Nitrogen 2000,50055.0
+2016-10,ammonia,Nitrogen 2000,38846.0
+2016-11,ammonia,Nitrogen 2000,53326.0
+2016-12,ammonia,Nitrogen 2000,45807.0
+2016-01,ammonia,AUM ammonia,7487.0
+2016-02,ammonia,AUM ammonia,6343.0
+2016-03,ammonia,AUM ammonia,6661.0
+2016-04,ammonia,AUM ammonia,9035.0
+2016-05,ammonia,AUM ammonia,2639.0
+2016-06,ammonia,AUM ammonia,17893.0
+2016-07,ammonia,AUM ammonia,49137.0
+2016-08,ammonia,AUM ammonia,4991.0
+2016-09,ammonia,AUM ammonia,4047.0
+2016-10,ammonia,AUM ammonia,9881.0
+2016-11,ammonia,AUM ammonia,5754.0
+2016-12,ammonia,AUM ammonia,14934.0
+2016-01,methanol,TTMC I,29049.0
+2016-02,methanol,TTMC I,28857.2
+2016-03,methanol,TTMC I,25193.9
+2016-04,methanol,TTMC I,26157.0
+2016-05,methanol,TTMC I,0.0
+2016-06,methanol,TTMC I,0.0
+2016-07,methanol,TTMC I,0.0
+2016-08,methanol,TTMC I,0.0
+2016-09,methanol,TTMC I,0.0
+2016-10,methanol,TTMC I,27026.0
+2016-11,methanol,TTMC I,21398.0
+2016-12,methanol,TTMC I,0.0
+2016-01,methanol,CMC,39868.0
+2016-02,methanol,CMC,26770.0
+2016-03,methanol,CMC,41997.4
+2016-04,methanol,CMC,37114.5
+2016-05,methanol,CMC,39111.0
+2016-06,methanol,CMC,0.0
+2016-07,methanol,CMC,14369.0
+2016-08,methanol,CMC,5047.0
+2016-09,methanol,CMC,38112.0
+2016-10,methanol,CMC,41958.0
+2016-11,methanol,CMC,25812.0
+2016-12,methanol,CMC,0.0
+2016-01,methanol,TTMC II,43176.7
+2016-02,methanol,TTMC II,42309.9
+2016-03,methanol,TTMC II,46581.4
+2016-04,methanol,TTMC II,34686.0
+2016-05,methanol,TTMC II,0.0
+2016-06,methanol,TTMC II,42533.0
+2016-07,methanol,TTMC II,48361.0
+2016-08,methanol,TTMC II,50498.0
+2016-09,methanol,TTMC II,44917.0
+2016-10,methanol,TTMC II,42999.0
+2016-11,methanol,TTMC II,28702.0
+2016-12,methanol,TTMC II,0.0
+2016-01,methanol,Methanol IV,42669.0
+2016-02,methanol,Methanol IV,35911.6
+2016-03,methanol,Methanol IV,47647.3
+2016-04,methanol,Methanol IV,42612.0
+2016-05,methanol,Methanol IV,45147.0
+2016-06,methanol,Methanol IV,36529.0
+2016-07,methanol,Methanol IV,26526.0
+2016-08,methanol,Methanol IV,16150.0
+2016-09,methanol,Methanol IV,0.0
+2016-10,methanol,Methanol IV,42402.0
+2016-11,methanol,Methanol IV,43500.0
+2016-12,methanol,Methanol IV,41644.7
+2016-01,methanol,Titan,66645.0
+2016-02,methanol,Titan,65703.0
+2016-03,methanol,Titan,71576.0
+2016-04,methanol,Titan,60470.0
+2016-05,methanol,Titan,50152.0
+2016-06,methanol,Titan,70571.0
+2016-07,methanol,Titan,37604.0
+2016-08,methanol,Titan,63741.0
+2016-09,methanol,Titan,65972.0
+2016-10,methanol,Titan,59760.0
+2016-11,methanol,Titan,52883.0
+2016-12,methanol,Titan,67340.0
+2016-01,methanol,Atlas,119661.0
+2016-02,methanol,Atlas,51167.0
+2016-03,methanol,Atlas,2955.0
+2016-04,methanol,Atlas,127732.0
+2016-05,methanol,Atlas,102653.0
+2016-06,methanol,Atlas,143409.0
+2016-07,methanol,Atlas,128351.0
+2016-08,methanol,Atlas,140154.0
+2016-09,methanol,Atlas,132909.0
+2016-10,methanol,Atlas,137249.0
+2016-11,methanol,Atlas,148114.0
+2016-12,methanol,Atlas,150864.0
+2016-01,methanol,M5000,150596.0
+2016-02,methanol,M5000,138089.2
+2016-03,methanol,M5000,145610.6
+2016-04,methanol,M5000,121881.0
+2016-05,methanol,M5000,139254.9
+2016-06,methanol,M5000,120845.0
+2016-07,methanol,M5000,119524.0
+2016-08,methanol,M5000,75683.0
+2016-09,methanol,M5000,47721.5
+2016-10,methanol,M5000,0.0
+2016-11,methanol,M5000,17909.0
+2016-12,methanol,M5000,147046.0
+2016-01,lng,LNG Train 1,683940.3
+2016-02,lng,LNG Train 1,572652.0
+2016-03,lng,LNG Train 1,360422.0
+2016-04,lng,LNG Train 1,605982.0
+2016-05,lng,LNG Train 1,621133.0
+2016-06,lng,LNG Train 1,596019.0
+2016-07,lng,LNG Train 1,640175.0
+2016-08,lng,LNG Train 1,493086.0
+2016-09,lng,LNG Train 1,21378.0
+2016-10,lng,LNG Train 1,439991.0
+2016-11,lng,LNG Train 1,360723.0
+2016-12,lng,LNG Train 1,645637.0
+2016-01,lng,LNG Train 2,545801.2
+2016-02,lng,LNG Train 2,458713.0
+2016-03,lng,LNG Train 2,520559.0
+2016-04,lng,LNG Train 2,485342.0
+2016-05,lng,LNG Train 2,487370.0
+2016-06,lng,LNG Train 2,349206.0
+2016-07,lng,LNG Train 2,356089.0
+2016-08,lng,LNG Train 2,305692.0
+2016-09,lng,LNG Train 2,511564.0
+2016-10,lng,LNG Train 2,443487.0
+2016-11,lng,LNG Train 2,495270.0
+2016-12,lng,LNG Train 2,523631.0
+2016-01,lng,LNG Train 3,405677.6
+2016-02,lng,LNG Train 3,364615.0
+2016-03,lng,LNG Train 3,498243.0
+2016-04,lng,LNG Train 3,266492.0
+2016-05,lng,LNG Train 3,364640.0
+2016-06,lng,LNG Train 3,374985.0
+2016-07,lng,LNG Train 3,373541.0
+2016-08,lng,LNG Train 3,85406.0
+2016-09,lng,LNG Train 3,432868.0
+2016-10,lng,LNG Train 3,366955.0
+2016-11,lng,LNG Train 3,334970.0
+2016-12,lng,LNG Train 3,304163.0
+2016-01,lng,LNG Train 4,814401.4
+2016-02,lng,LNG Train 4,648955.0
+2016-03,lng,LNG Train 4,738036.0
+2016-04,lng,LNG Train 4,580375.0
+2016-05,lng,LNG Train 4,785903.0
+2016-06,lng,LNG Train 4,685924.0
+2016-07,lng,LNG Train 4,731675.0
+2016-08,lng,LNG Train 4,574118.0
+2016-09,lng,LNG Train 4,878049.0
+2016-10,lng,LNG Train 4,838708.0
+2016-11,lng,LNG Train 4,640038.0
+2016-12,lng,LNG Train 4,795627.0
+2017-01,ammonia,Yara,13922.0
+2017-02,ammonia,Yara,13295.0
+2017-03,ammonia,Yara,8085.0
+2017-04,ammonia,Yara,22507.0
+2017-05,ammonia,Yara,19107.0
+2017-06,ammonia,Yara,7660.0
+2017-07,ammonia,Yara,12516.0
+2017-08,ammonia,Yara,21730.0
+2017-09,ammonia,Yara,24632.0
+2017-10,ammonia,Yara,24240.0
+2017-11,ammonia,Yara,24068.0
+2017-12,ammonia,Yara,22861.0
+2017-01,ammonia,Tringen I,39265.0
+2017-02,ammonia,Tringen I,37866.0
+2017-03,ammonia,Tringen I,41959.0
+2017-04,ammonia,Tringen I,36044.0
+2017-05,ammonia,Tringen I,38386.0
+2017-06,ammonia,Tringen I,41542.0
+2017-07,ammonia,Tringen I,36161.0
+2017-08,ammonia,Tringen I,39839.0
+2017-09,ammonia,Tringen I,19178.0
+2017-10,ammonia,Tringen I,38261.0
+2017-11,ammonia,Tringen I,39785.0
+2017-12,ammonia,Tringen I,33241.0
+2017-01,ammonia,Tringen II,46682.0
+2017-02,ammonia,Tringen II,35719.0
+2017-03,ammonia,Tringen II,42418.0
+2017-04,ammonia,Tringen II,38111.0
+2017-05,ammonia,Tringen II,41672.0
+2017-06,ammonia,Tringen II,45019.0
+2017-07,ammonia,Tringen II,44342.0
+2017-08,ammonia,Tringen II,40570.0
+2017-09,ammonia,Tringen II,40975.0
+2017-10,ammonia,Tringen II,34402.0
+2017-11,ammonia,Tringen II,43616.0
+2017-12,ammonia,Tringen II,39067.0
+2017-01,ammonia,Nutrien 1-4,160565.3
+2017-02,ammonia,Nutrien 1-4,154507.2
+2017-03,ammonia,Nutrien 1-4,162436.0
+2017-04,ammonia,Nutrien 1-4,163355.8
+2017-05,ammonia,Nutrien 1-4,163410.3
+2017-06,ammonia,Nutrien 1-4,166457.5
+2017-07,ammonia,Nutrien 1-4,153033.0
+2017-08,ammonia,Nutrien 1-4,172835.9
+2017-09,ammonia,Nutrien 1-4,159189.1
+2017-10,ammonia,Nutrien 1-4,149891.4
+2017-11,ammonia,Nutrien 1-4,169126.0
+2017-12,ammonia,Nutrien 1-4,166871.0
+2017-01,ammonia,Point Lisas Nitrogen,55485.0
+2017-02,ammonia,Point Lisas Nitrogen,54148.0
+2017-03,ammonia,Point Lisas Nitrogen,60096.0
+2017-04,ammonia,Point Lisas Nitrogen,56695.0
+2017-05,ammonia,Point Lisas Nitrogen,61031.0
+2017-06,ammonia,Point Lisas Nitrogen,48641.0
+2017-07,ammonia,Point Lisas Nitrogen,60745.0
+2017-08,ammonia,Point Lisas Nitrogen,53639.0
+2017-09,ammonia,Point Lisas Nitrogen,37882.0
+2017-10,ammonia,Point Lisas Nitrogen,61499.0
+2017-11,ammonia,Point Lisas Nitrogen,59055.0
+2017-12,ammonia,Point Lisas Nitrogen,61252.0
+2017-01,ammonia,Caribbean Nitrogen,16413.0
+2017-02,ammonia,Caribbean Nitrogen,24017.0
+2017-03,ammonia,Caribbean Nitrogen,53794.0
+2017-04,ammonia,Caribbean Nitrogen,53513.0
+2017-05,ammonia,Caribbean Nitrogen,53016.0
+2017-06,ammonia,Caribbean Nitrogen,48228.0
+2017-07,ammonia,Caribbean Nitrogen,56824.0
+2017-08,ammonia,Caribbean Nitrogen,56516.0
+2017-09,ammonia,Caribbean Nitrogen,52107.0
+2017-10,ammonia,Caribbean Nitrogen,54726.0
+2017-11,ammonia,Caribbean Nitrogen,46042.0
+2017-12,ammonia,Caribbean Nitrogen,37920.0
+2017-01,ammonia,Nitrogen 2000,50592.0
+2017-02,ammonia,Nitrogen 2000,46427.0
+2017-03,ammonia,Nitrogen 2000,43801.0
+2017-04,ammonia,Nitrogen 2000,49919.0
+2017-05,ammonia,Nitrogen 2000,54505.0
+2017-06,ammonia,Nitrogen 2000,54658.0
+2017-07,ammonia,Nitrogen 2000,57233.0
+2017-08,ammonia,Nitrogen 2000,51554.0
+2017-09,ammonia,Nitrogen 2000,56063.0
+2017-10,ammonia,Nitrogen 2000,58224.0
+2017-11,ammonia,Nitrogen 2000,56123.0
+2017-12,ammonia,Nitrogen 2000,56313.0
+2017-01,ammonia,AUM ammonia,6507.0
+2017-02,ammonia,AUM ammonia,1751.0
+2017-03,ammonia,AUM ammonia,18514.0
+2017-04,ammonia,AUM ammonia,3607.0
+2017-05,ammonia,AUM ammonia,18386.0
+2017-06,ammonia,AUM ammonia,12360.0
+2017-07,ammonia,AUM ammonia,10954.0
+2017-08,ammonia,AUM ammonia,9478.0
+2017-09,ammonia,AUM ammonia,1582.0
+2017-10,ammonia,AUM ammonia,8478.0
+2017-11,ammonia,AUM ammonia,314.0
+2017-12,ammonia,AUM ammonia,0.0
+2017-01,methanol,TTMC I,0.0
+2017-02,methanol,TTMC I,0.0
+2017-03,methanol,TTMC I,0.0
+2017-04,methanol,TTMC I,0.0
+2017-05,methanol,TTMC I,0.0
+2017-06,methanol,TTMC I,0.0
+2017-07,methanol,TTMC I,0.0
+2017-08,methanol,TTMC I,0.0
+2017-09,methanol,TTMC I,0.0
+2017-10,methanol,TTMC I,0.0
+2017-11,methanol,TTMC I,0.0
+2017-12,methanol,TTMC I,0.0
+2017-01,methanol,CMC,0.0
+2017-02,methanol,CMC,0.0
+2017-03,methanol,CMC,0.0
+2017-04,methanol,CMC,0.0
+2017-05,methanol,CMC,2552.0
+2017-06,methanol,CMC,43525.0
+2017-07,methanol,CMC,37307.0
+2017-08,methanol,CMC,41725.0
+2017-09,methanol,CMC,34916.0
+2017-10,methanol,CMC,35283.0
+2017-11,methanol,CMC,43586.0
+2017-12,methanol,CMC,41594.0
+2017-01,methanol,TTMC II,19679.0
+2017-02,methanol,TTMC II,43358.0
+2017-03,methanol,TTMC II,40464.0
+2017-04,methanol,TTMC II,48251.0
+2017-05,methanol,TTMC II,45659.0
+2017-06,methanol,TTMC II,47713.0
+2017-07,methanol,TTMC II,32203.0
+2017-08,methanol,TTMC II,42871.0
+2017-09,methanol,TTMC II,47898.0
+2017-10,methanol,TTMC II,39719.0
+2017-11,methanol,TTMC II,41699.0
+2017-12,methanol,TTMC II,46062.0
+2017-01,methanol,Methanol IV,37844.0
+2017-02,methanol,Methanol IV,8068.0
+2017-03,methanol,Methanol IV,0.0
+2017-04,methanol,Methanol IV,27874.0
+2017-05,methanol,Methanol IV,5839.0
+2017-06,methanol,Methanol IV,0.0
+2017-07,methanol,Methanol IV,0.0
+2017-08,methanol,Methanol IV,0.0
+2017-09,methanol,Methanol IV,0.0
+2017-10,methanol,Methanol IV,0.0
+2017-11,methanol,Methanol IV,0.0
+2017-12,methanol,Methanol IV,12346.0
+2017-01,methanol,Titan,62494.0
+2017-02,methanol,Titan,62881.0
+2017-03,methanol,Titan,32298.0
+2017-04,methanol,Titan,44435.0
+2017-05,methanol,Titan,64075.0
+2017-06,methanol,Titan,54267.0
+2017-07,methanol,Titan,51102.0
+2017-08,methanol,Titan,64546.0
+2017-09,methanol,Titan,63782.0
+2017-10,methanol,Titan,67162.0
+2017-11,methanol,Titan,67697.0
+2017-12,methanol,Titan,66881.0
+2017-01,methanol,Atlas,144339.0
+2017-02,methanol,Atlas,76364.0
+2017-03,methanol,Atlas,156559.0
+2017-04,methanol,Atlas,152116.0
+2017-05,methanol,Atlas,150970.0
+2017-06,methanol,Atlas,149710.0
+2017-07,methanol,Atlas,137429.0
+2017-08,methanol,Atlas,156723.0
+2017-09,methanol,Atlas,146373.0
+2017-10,methanol,Atlas,150373.0
+2017-11,methanol,Atlas,113516.0
+2017-12,methanol,Atlas,154672.0
+2017-01,methanol,M5000,149704.0
+2017-02,methanol,M5000,136142.0
+2017-03,methanol,M5000,145316.0
+2017-04,methanol,M5000,139442.0
+2017-05,methanol,M5000,143202.0
+2017-06,methanol,M5000,79403.0
+2017-07,methanol,M5000,168782.0
+2017-08,methanol,M5000,146159.0
+2017-09,methanol,M5000,149221.0
+2017-10,methanol,M5000,151474.0
+2017-11,methanol,M5000,151209.0
+2017-12,methanol,M5000,156058.0
+2017-01,lng,LNG Train 1,691731.0
+2017-02,lng,LNG Train 1,622781.0
+2017-03,lng,LNG Train 1,283999.0
+2017-04,lng,LNG Train 1,360428.0
+2017-05,lng,LNG Train 1,436693.0
+2017-06,lng,LNG Train 1,550596.0
+2017-07,lng,LNG Train 1,596868.0
+2017-08,lng,LNG Train 1,507660.0
+2017-09,lng,LNG Train 1,584286.0
+2017-10,lng,LNG Train 1,434541.0
+2017-11,lng,LNG Train 1,435356.0
+2017-12,lng,LNG Train 1,567093.0
+2017-01,lng,LNG Train 2,527151.0
+2017-02,lng,LNG Train 2,477522.0
+2017-03,lng,LNG Train 2,534858.0
+2017-04,lng,LNG Train 2,415042.0
+2017-05,lng,LNG Train 2,320765.0
+2017-06,lng,LNG Train 2,414556.0
+2017-07,lng,LNG Train 2,488607.0
+2017-08,lng,LNG Train 2,511676.0
+2017-09,lng,LNG Train 2,563469.0
+2017-10,lng,LNG Train 2,668744.0
+2017-11,lng,LNG Train 2,668584.0
+2017-12,lng,LNG Train 2,633279.0
+2017-01,lng,LNG Train 3,341519.0
+2017-02,lng,LNG Train 3,231517.0
+2017-03,lng,LNG Train 3,333673.0
+2017-04,lng,LNG Train 3,450296.0
+2017-05,lng,LNG Train 3,298921.0
+2017-06,lng,LNG Train 3,423909.0
+2017-07,lng,LNG Train 3,335719.0
+2017-08,lng,LNG Train 3,247932.0
+2017-09,lng,LNG Train 3,490818.0
+2017-10,lng,LNG Train 3,554002.0
+2017-11,lng,LNG Train 3,621962.0
+2017-12,lng,LNG Train 3,476935.0
+2017-01,lng,LNG Train 4,677068.0
+2017-02,lng,LNG Train 4,644703.0
+2017-03,lng,LNG Train 4,797091.0
+2017-04,lng,LNG Train 4,759309.0
+2017-05,lng,LNG Train 4,598337.0
+2017-06,lng,LNG Train 4,516802.0
+2017-07,lng,LNG Train 4,881595.0
+2017-08,lng,LNG Train 4,827378.0
+2017-09,lng,LNG Train 4,656559.0
+2017-10,lng,LNG Train 4,68433.0
+2017-11,lng,LNG Train 4,632711.0
+2017-12,lng,LNG Train 4,909320.0
+2018-01,ammonia,Yara,23708.0
+2018-02,ammonia,Yara,23704.0
+2018-03,ammonia,Yara,25581.0
+2018-04,ammonia,Yara,24727.0
+2018-05,ammonia,Yara,24067.0
+2018-06,ammonia,Yara,20214.0
+2018-07,ammonia,Yara,25058.0
+2018-08,ammonia,Yara,15993.0
+2018-09,ammonia,Yara,16984.0
+2018-10,ammonia,Yara,20714.0
+2018-11,ammonia,Yara,22909.0
+2018-12,ammonia,Yara,23591.0
+2018-01,ammonia,Tringen I,37320.0
+2018-02,ammonia,Tringen I,26376.0
+2018-03,ammonia,Tringen I,36081.0
+2018-04,ammonia,Tringen I,42981.0
+2018-05,ammonia,Tringen I,43578.0
+2018-06,ammonia,Tringen I,43022.0
+2018-07,ammonia,Tringen I,35303.0
+2018-08,ammonia,Tringen I,39774.0
+2018-09,ammonia,Tringen I,19250.0
+2018-10,ammonia,Tringen I,35036.0
+2018-11,ammonia,Tringen I,31082.0
+2018-12,ammonia,Tringen I,28567.0
+2018-01,ammonia,Tringen II,47096.0
+2018-02,ammonia,Tringen II,43125.0
+2018-03,ammonia,Tringen II,43800.0
+2018-04,ammonia,Tringen II,7675.0
+2018-05,ammonia,Tringen II,0.0
+2018-06,ammonia,Tringen II,22808.0
+2018-07,ammonia,Tringen II,38318.0
+2018-08,ammonia,Tringen II,40529.0
+2018-09,ammonia,Tringen II,37028.0
+2018-10,ammonia,Tringen II,37955.0
+2018-11,ammonia,Tringen II,37360.0
+2018-12,ammonia,Tringen II,39459.0
+2018-01,ammonia,Nutrien 1-4,177182.0
+2018-02,ammonia,Nutrien 1-4,167662.0
+2018-03,ammonia,Nutrien 1-4,184779.9
+2018-04,ammonia,Nutrien 1-4,157912.7
+2018-05,ammonia,Nutrien 1-4,168887.9
+2018-06,ammonia,Nutrien 1-4,163301.4
+2018-07,ammonia,Nutrien 1-4,140229.9
+2018-08,ammonia,Nutrien 1-4,116565.0
+2018-09,ammonia,Nutrien 1-4,129956.9
+2018-10,ammonia,Nutrien 1-4,151919.0
+2018-11,ammonia,Nutrien 1-4,152851.6
+2018-12,ammonia,Nutrien 1-4,167205.0
+2018-01,ammonia,Point Lisas Nitrogen,60846.0
+2018-02,ammonia,Point Lisas Nitrogen,54451.0
+2018-03,ammonia,Point Lisas Nitrogen,59138.0
+2018-04,ammonia,Point Lisas Nitrogen,58187.0
+2018-05,ammonia,Point Lisas Nitrogen,34894.0
+2018-06,ammonia,Point Lisas Nitrogen,26356.0
+2018-07,ammonia,Point Lisas Nitrogen,61005.0
+2018-08,ammonia,Point Lisas Nitrogen,60765.0
+2018-09,ammonia,Point Lisas Nitrogen,59113.0
+2018-10,ammonia,Point Lisas Nitrogen,61068.0
+2018-11,ammonia,Point Lisas Nitrogen,58821.0
+2018-12,ammonia,Point Lisas Nitrogen,61621.0
+2018-01,ammonia,Caribbean Nitrogen,34570.0
+2018-02,ammonia,Caribbean Nitrogen,0.0
+2018-03,ammonia,Caribbean Nitrogen,0.0
+2018-04,ammonia,Caribbean Nitrogen,37663.0
+2018-05,ammonia,Caribbean Nitrogen,52259.0
+2018-06,ammonia,Caribbean Nitrogen,53590.0
+2018-07,ammonia,Caribbean Nitrogen,40468.0
+2018-08,ammonia,Caribbean Nitrogen,56681.0
+2018-09,ammonia,Caribbean Nitrogen,49570.0
+2018-10,ammonia,Caribbean Nitrogen,36756.0
+2018-11,ammonia,Caribbean Nitrogen,51690.0
+2018-12,ammonia,Caribbean Nitrogen,44151.0
+2018-01,ammonia,Nitrogen 2000,55370.0
+2018-02,ammonia,Nitrogen 2000,49987.0
+2018-03,ammonia,Nitrogen 2000,55005.0
+2018-04,ammonia,Nitrogen 2000,53215.0
+2018-05,ammonia,Nitrogen 2000,30153.0
+2018-06,ammonia,Nitrogen 2000,45159.0
+2018-07,ammonia,Nitrogen 2000,55216.0
+2018-08,ammonia,Nitrogen 2000,57649.0
+2018-09,ammonia,Nitrogen 2000,53920.0
+2018-10,ammonia,Nitrogen 2000,55506.0
+2018-11,ammonia,Nitrogen 2000,54782.0
+2018-12,ammonia,Nitrogen 2000,52434.0
+2018-01,ammonia,AUM ammonia,6273.0
+2018-02,ammonia,AUM ammonia,7802.0
+2018-03,ammonia,AUM ammonia,51776.0
+2018-04,ammonia,AUM ammonia,4398.0
+2018-05,ammonia,AUM ammonia,3455.0
+2018-06,ammonia,AUM ammonia,6414.0
+2018-07,ammonia,AUM ammonia,8507.0
+2018-08,ammonia,AUM ammonia,13198.0
+2018-09,ammonia,AUM ammonia,19028.0
+2018-10,ammonia,AUM ammonia,26579.0
+2018-11,ammonia,AUM ammonia,11451.0
+2018-12,ammonia,AUM ammonia,728.0
+2018-01,methanol,TTMC I,0.0
+2018-02,methanol,TTMC I,0.0
+2018-03,methanol,TTMC I,0.0
+2018-04,methanol,TTMC I,0.0
+2018-05,methanol,TTMC I,0.0
+2018-06,methanol,TTMC I,0.0
+2018-07,methanol,TTMC I,0.0
+2018-08,methanol,TTMC I,0.0
+2018-09,methanol,TTMC I,0.0
+2018-10,methanol,TTMC I,0.0
+2018-11,methanol,TTMC I,0.0
+2018-12,methanol,TTMC I,0.0
+2018-01,methanol,CMC,3949.0
+2018-02,methanol,CMC,0.0
+2018-03,methanol,CMC,0.0
+2018-04,methanol,CMC,0.0
+2018-05,methanol,CMC,0.0
+2018-06,methanol,CMC,0.0
+2018-07,methanol,CMC,27485.0
+2018-08,methanol,CMC,45045.0
+2018-09,methanol,CMC,15565.0
+2018-10,methanol,CMC,22800.0
+2018-11,methanol,CMC,39887.0
+2018-12,methanol,CMC,37466.0
+2018-01,methanol,TTMC II,44589.0
+2018-02,methanol,TTMC II,41352.0
+2018-03,methanol,TTMC II,50872.0
+2018-04,methanol,TTMC II,41414.0
+2018-05,methanol,TTMC II,46420.0
+2018-06,methanol,TTMC II,49535.0
+2018-07,methanol,TTMC II,46133.0
+2018-08,methanol,TTMC II,43943.0
+2018-09,methanol,TTMC II,42156.0
+2018-10,methanol,TTMC II,35581.0
+2018-11,methanol,TTMC II,3708.0
+2018-12,methanol,TTMC II,39912.0
+2018-01,methanol,Methanol IV,43500.0
+2018-02,methanol,Methanol IV,44473.0
+2018-03,methanol,Methanol IV,50368.0
+2018-04,methanol,Methanol IV,45538.0
+2018-05,methanol,Methanol IV,47462.0
+2018-06,methanol,Methanol IV,46662.0
+2018-07,methanol,Methanol IV,45409.0
+2018-08,methanol,Methanol IV,1942.0
+2018-09,methanol,Methanol IV,44546.0
+2018-10,methanol,Methanol IV,51036.0
+2018-11,methanol,Methanol IV,46531.0
+2018-12,methanol,Methanol IV,49454.0
+2018-01,methanol,Titan,64729.0
+2018-02,methanol,Titan,64275.0
+2018-03,methanol,Titan,68670.0
+2018-04,methanol,Titan,56695.0
+2018-05,methanol,Titan,67230.0
+2018-06,methanol,Titan,57682.0
+2018-07,methanol,Titan,66524.0
+2018-08,methanol,Titan,60017.0
+2018-09,methanol,Titan,31922.0
+2018-10,methanol,Titan,54509.0
+2018-11,methanol,Titan,56361.0
+2018-12,methanol,Titan,55269.0
+2018-01,methanol,Atlas,117908.0
+2018-02,methanol,Atlas,140849.0
+2018-03,methanol,Atlas,155268.0
+2018-04,methanol,Atlas,145193.0
+2018-05,methanol,Atlas,118700.0
+2018-06,methanol,Atlas,148008.0
+2018-07,methanol,Atlas,140655.0
+2018-08,methanol,Atlas,50657.0
+2018-09,methanol,Atlas,115357.0
+2018-10,methanol,Atlas,151822.0
+2018-11,methanol,Atlas,147302.0
+2018-12,methanol,Atlas,149980.0
+2018-01,methanol,M5000,150902.0
+2018-02,methanol,M5000,132543.0
+2018-03,methanol,M5000,159058.0
+2018-04,methanol,M5000,150325.0
+2018-05,methanol,M5000,155844.0
+2018-06,methanol,M5000,136696.0
+2018-07,methanol,M5000,30655.0
+2018-08,methanol,M5000,154946.0
+2018-09,methanol,M5000,155018.0
+2018-10,methanol,M5000,60270.0
+2018-11,methanol,M5000,153768.0
+2018-12,methanol,M5000,161011.0
+2018-01,lng,LNG Train 1,715842.0
+2018-02,lng,LNG Train 1,542405.0
+2018-03,lng,LNG Train 1,375924.0
+2018-04,lng,LNG Train 1,216346.0
+2018-05,lng,LNG Train 1,566139.0
+2018-06,lng,LNG Train 1,610362.0
+2018-07,lng,LNG Train 1,656363.0
+2018-08,lng,LNG Train 1,600010.0
+2018-09,lng,LNG Train 1,486524.0
+2018-10,lng,LNG Train 1,378304.0
+2018-11,lng,LNG Train 1,347996.0
+2018-12,lng,LNG Train 1,512428.0
+2018-01,lng,LNG Train 2,577267.0
+2018-02,lng,LNG Train 2,504805.0
+2018-03,lng,LNG Train 2,561478.0
+2018-04,lng,LNG Train 2,623140.0
+2018-05,lng,LNG Train 2,647536.0
+2018-06,lng,LNG Train 2,644358.0
+2018-07,lng,LNG Train 2,614312.0
+2018-08,lng,LNG Train 2,600913.0
+2018-09,lng,LNG Train 2,35292.0
+2018-10,lng,LNG Train 2,300354.0
+2018-11,lng,LNG Train 2,609393.0
+2018-12,lng,LNG Train 2,677504.0
+2018-01,lng,LNG Train 3,444282.0
+2018-02,lng,LNG Train 3,306755.0
+2018-03,lng,LNG Train 3,653349.0
+2018-04,lng,LNG Train 3,669303.0
+2018-05,lng,LNG Train 3,666510.0
+2018-06,lng,LNG Train 3,628926.0
+2018-07,lng,LNG Train 3,672264.0
+2018-08,lng,LNG Train 3,697885.0
+2018-09,lng,LNG Train 3,620385.0
+2018-10,lng,LNG Train 3,694941.0
+2018-11,lng,LNG Train 3,566103.0
+2018-12,lng,LNG Train 3,605949.0
+2018-01,lng,LNG Train 4,955259.0
+2018-02,lng,LNG Train 4,822856.0
+2018-03,lng,LNG Train 4,970743.0
+2018-04,lng,LNG Train 4,816851.0
+2018-05,lng,LNG Train 4,440067.0
+2018-06,lng,LNG Train 4,639473.0
+2018-07,lng,LNG Train 4,552421.0
+2018-08,lng,LNG Train 4,614920.0
+2018-09,lng,LNG Train 4,619319.0
+2018-10,lng,LNG Train 4,805892.0
+2018-11,lng,LNG Train 4,795733.0
+2018-12,lng,LNG Train 4,784337.0
+2019-01,ammonia,Yara,20735.0
+2019-02,ammonia,Yara,17752.0
+2019-03,ammonia,Yara,26470.0
+2019-04,ammonia,Yara,25202.0
+2019-05,ammonia,Yara,23999.0
+2019-06,ammonia,Yara,22936.0
+2019-07,ammonia,Yara,24098.0
+2019-08,ammonia,Yara,11972.0
+2019-09,ammonia,Yara,23373.0
+2019-10,ammonia,Yara,18228.0
+2019-11,ammonia,Yara,25293.0
+2019-12,ammonia,Yara,1906.0
+2019-01,ammonia,Tringen I,40496.0
+2019-02,ammonia,Tringen I,36116.0
+2019-03,ammonia,Tringen I,36697.0
+2019-04,ammonia,Tringen I,12531.0
+2019-05,ammonia,Tringen I,44423.0
+2019-06,ammonia,Tringen I,33559.0
+2019-07,ammonia,Tringen I,41863.0
+2019-08,ammonia,Tringen I,38522.0
+2019-09,ammonia,Tringen I,40679.0
+2019-10,ammonia,Tringen I,38779.0
+2019-11,ammonia,Tringen I,39567.0
+2019-12,ammonia,Tringen I,43814.0
+2019-01,ammonia,Tringen II,49074.0
+2019-02,ammonia,Tringen II,40914.0
+2019-03,ammonia,Tringen II,47605.0
+2019-04,ammonia,Tringen II,45377.0
+2019-05,ammonia,Tringen II,45904.0
+2019-06,ammonia,Tringen II,38906.0
+2019-07,ammonia,Tringen II,30110.0
+2019-08,ammonia,Tringen II,30632.0
+2019-09,ammonia,Tringen II,37739.0
+2019-10,ammonia,Tringen II,46776.0
+2019-11,ammonia,Tringen II,38901.0
+2019-12,ammonia,Tringen II,46508.0
+2019-01,ammonia,Nutrien 1-4,179400.0
+2019-02,ammonia,Nutrien 1-4,160117.2
+2019-03,ammonia,Nutrien 1-4,167995.0
+2019-04,ammonia,Nutrien 1-4,170383.0
+2019-05,ammonia,Nutrien 1-4,172804.2
+2019-06,ammonia,Nutrien 1-4,172222.0
+2019-07,ammonia,Nutrien 1-4,153145.0
+2019-08,ammonia,Nutrien 1-4,176122.7
+2019-09,ammonia,Nutrien 1-4,141875.5
+2019-10,ammonia,Nutrien 1-4,111887.6
+2019-11,ammonia,Nutrien 1-4,85256.0
+2019-12,ammonia,Nutrien 1-4,68265.0
+2019-01,ammonia,Point Lisas Nitrogen,60888.0
+2019-02,ammonia,Point Lisas Nitrogen,54268.0
+2019-03,ammonia,Point Lisas Nitrogen,61558.0
+2019-04,ammonia,Point Lisas Nitrogen,50544.0
+2019-05,ammonia,Point Lisas Nitrogen,54764.0
+2019-06,ammonia,Point Lisas Nitrogen,57383.0
+2019-07,ammonia,Point Lisas Nitrogen,59647.0
+2019-08,ammonia,Point Lisas Nitrogen,56877.0
+2019-09,ammonia,Point Lisas Nitrogen,57934.0
+2019-10,ammonia,Point Lisas Nitrogen,60429.0
+2019-11,ammonia,Point Lisas Nitrogen,56967.0
+2019-12,ammonia,Point Lisas Nitrogen,15978.0
+2019-01,ammonia,Caribbean Nitrogen,55180.0
+2019-02,ammonia,Caribbean Nitrogen,46837.0
+2019-03,ammonia,Caribbean Nitrogen,52879.0
+2019-04,ammonia,Caribbean Nitrogen,54030.0
+2019-05,ammonia,Caribbean Nitrogen,56133.0
+2019-06,ammonia,Caribbean Nitrogen,45525.0
+2019-07,ammonia,Caribbean Nitrogen,58023.0
+2019-08,ammonia,Caribbean Nitrogen,59817.0
+2019-09,ammonia,Caribbean Nitrogen,56540.0
+2019-10,ammonia,Caribbean Nitrogen,59205.0
+2019-11,ammonia,Caribbean Nitrogen,56215.0
+2019-12,ammonia,Caribbean Nitrogen,52808.0
+2019-01,ammonia,Nitrogen 2000,57737.0
+2019-02,ammonia,Nitrogen 2000,48102.0
+2019-03,ammonia,Nitrogen 2000,57088.0
+2019-04,ammonia,Nitrogen 2000,54116.0
+2019-05,ammonia,Nitrogen 2000,43548.0
+2019-06,ammonia,Nitrogen 2000,53131.0
+2019-07,ammonia,Nitrogen 2000,55591.0
+2019-08,ammonia,Nitrogen 2000,56151.0
+2019-09,ammonia,Nitrogen 2000,55339.0
+2019-10,ammonia,Nitrogen 2000,58983.0
+2019-11,ammonia,Nitrogen 2000,56398.0
+2019-12,ammonia,Nitrogen 2000,58479.0
+2019-01,ammonia,AUM ammonia,58112.0
+2019-02,ammonia,AUM ammonia,52523.0
+2019-03,ammonia,AUM ammonia,57988.0
+2019-04,ammonia,AUM ammonia,46194.0
+2019-05,ammonia,AUM ammonia,42941.0
+2019-06,ammonia,AUM ammonia,0.0
+2019-07,ammonia,AUM ammonia,30471.0
+2019-08,ammonia,AUM ammonia,36657.0
+2019-09,ammonia,AUM ammonia,53825.0
+2019-10,ammonia,AUM ammonia,56971.0
+2019-11,ammonia,AUM ammonia,49798.0
+2019-12,ammonia,AUM ammonia,56837.0
+2019-01,methanol,TTMC I,0.0
+2019-02,methanol,TTMC I,0.0
+2019-03,methanol,TTMC I,0.0
+2019-04,methanol,TTMC I,0.0
+2019-05,methanol,TTMC I,0.0
+2019-06,methanol,TTMC I,0.0
+2019-07,methanol,TTMC I,0.0
+2019-08,methanol,TTMC I,0.0
+2019-09,methanol,TTMC I,0.0
+2019-10,methanol,TTMC I,0.0
+2019-11,methanol,TTMC I,0.0
+2019-12,methanol,TTMC I,0.0
+2019-01,methanol,CMC,43762.4
+2019-02,methanol,CMC,41760.9
+2019-03,methanol,CMC,40991.6
+2019-04,methanol,CMC,45315.0
+2019-05,methanol,CMC,34762.3
+2019-06,methanol,CMC,37230.9
+2019-07,methanol,CMC,31307.9
+2019-08,methanol,CMC,41278.8
+2019-09,methanol,CMC,44287.7
+2019-10,methanol,CMC,45457.4
+2019-11,methanol,CMC,39040.0
+2019-12,methanol,CMC,46838.0
+2019-01,methanol,TTMC II,49245.7
+2019-02,methanol,TTMC II,45594.4
+2019-03,methanol,TTMC II,50788.8
+2019-04,methanol,TTMC II,43769.4
+2019-05,methanol,TTMC II,47201.4
+2019-06,methanol,TTMC II,42775.3
+2019-07,methanol,TTMC II,43850.7
+2019-08,methanol,TTMC II,44149.9
+2019-09,methanol,TTMC II,46903.0
+2019-10,methanol,TTMC II,50497.3
+2019-11,methanol,TTMC II,48097.6
+2019-12,methanol,TTMC II,46774.0
+2019-01,methanol,Methanol IV,53173.1
+2019-02,methanol,Methanol IV,48959.1
+2019-03,methanol,Methanol IV,52082.8
+2019-04,methanol,Methanol IV,36366.4
+2019-05,methanol,Methanol IV,53707.4
+2019-06,methanol,Methanol IV,45406.7
+2019-07,methanol,Methanol IV,45441.9
+2019-08,methanol,Methanol IV,50875.5
+2019-09,methanol,Methanol IV,48397.7
+2019-10,methanol,Methanol IV,53012.0
+2019-11,methanol,Methanol IV,36793.1
+2019-12,methanol,Methanol IV,47929.0
+2019-01,methanol,Titan,70262.0
+2019-02,methanol,Titan,64118.0
+2019-03,methanol,Titan,22882.0
+2019-04,methanol,Titan,6670.0
+2019-05,methanol,Titan,72683.0
+2019-06,methanol,Titan,73815.0
+2019-07,methanol,Titan,72121.0
+2019-08,methanol,Titan,66638.0
+2019-09,methanol,Titan,68165.0
+2019-10,methanol,Titan,71575.0
+2019-11,methanol,Titan,67692.0
+2019-12,methanol,Titan,64596.0
+2019-01,methanol,Atlas,150526.0
+2019-02,methanol,Atlas,132322.0
+2019-03,methanol,Atlas,148278.0
+2019-04,methanol,Atlas,140856.0
+2019-05,methanol,Atlas,83842.0
+2019-06,methanol,Atlas,141819.0
+2019-07,methanol,Atlas,145532.0
+2019-08,methanol,Atlas,143182.0
+2019-09,methanol,Atlas,134778.0
+2019-10,methanol,Atlas,138098.0
+2019-11,methanol,Atlas,130920.0
+2019-12,methanol,Atlas,130884.0
+2019-01,methanol,M5000,57306.1
+2019-02,methanol,M5000,143743.1
+2019-03,methanol,M5000,160048.1
+2019-04,methanol,M5000,159412.5
+2019-05,methanol,M5000,161354.7
+2019-06,methanol,M5000,155153.8
+2019-07,methanol,M5000,159992.7
+2019-08,methanol,M5000,153568.9
+2019-09,methanol,M5000,149793.9
+2019-10,methanol,M5000,90830.1
+2019-11,methanol,M5000,154590.0
+2019-12,methanol,M5000,159942.0
+2019-01,lng,LNG Train 1,522746.0
+2019-02,lng,LNG Train 1,499940.0
+2019-03,lng,LNG Train 1,545035.0
+2019-04,lng,LNG Train 1,493338.0
+2019-05,lng,LNG Train 1,548083.0
+2019-06,lng,LNG Train 1,419888.0
+2019-07,lng,LNG Train 1,446786.0
+2019-08,lng,LNG Train 1,470648.0
+2019-09,lng,LNG Train 1,443135.0
+2019-10,lng,LNG Train 1,333813.0
+2019-11,lng,LNG Train 1,53739.0
+2019-12,lng,LNG Train 1,417116.0
+2019-01,lng,LNG Train 2,684242.0
+2019-02,lng,LNG Train 2,613730.0
+2019-03,lng,LNG Train 2,642745.0
+2019-04,lng,LNG Train 2,585591.0
+2019-05,lng,LNG Train 2,619344.0
+2019-06,lng,LNG Train 2,440981.0
+2019-07,lng,LNG Train 2,593609.0
+2019-08,lng,LNG Train 2,633262.0
+2019-09,lng,LNG Train 2,405255.0
+2019-10,lng,LNG Train 2,664179.0
+2019-11,lng,LNG Train 2,636879.0
+2019-12,lng,LNG Train 2,620190.0
+2019-01,lng,LNG Train 3,387963.0
+2019-02,lng,LNG Train 3,495497.0
+2019-03,lng,LNG Train 3,590207.0
+2019-04,lng,LNG Train 3,349012.0
+2019-05,lng,LNG Train 3,441347.0
+2019-06,lng,LNG Train 3,546836.0
+2019-07,lng,LNG Train 3,660147.0
+2019-08,lng,LNG Train 3,640661.0
+2019-09,lng,LNG Train 3,570422.0
+2019-10,lng,LNG Train 3,658213.0
+2019-11,lng,LNG Train 3,660619.0
+2019-12,lng,LNG Train 3,625432.0
+2019-01,lng,LNG Train 4,899505.0
+2019-02,lng,LNG Train 4,864235.0
+2019-03,lng,LNG Train 4,932329.0
+2019-04,lng,LNG Train 4,615324.0
+2019-05,lng,LNG Train 4,912312.0
+2019-06,lng,LNG Train 4,758700.0
+2019-07,lng,LNG Train 4,871136.0
+2019-08,lng,LNG Train 4,837661.0
+2019-09,lng,LNG Train 4,736923.0
+2019-10,lng,LNG Train 4,896702.0
+2019-11,lng,LNG Train 4,920800.0
+2019-12,lng,LNG Train 4,675982.0
+2020-01,ammonia,Tringen I,30928.0
+2020-02,ammonia,Tringen I,41944.0
+2020-03,ammonia,Tringen I,41084.0
+2020-04,ammonia,Tringen I,42548.0
+2020-05,ammonia,Tringen I,43899.0
+2020-06,ammonia,Tringen I,41865.0
+2020-07,ammonia,Tringen I,38940.0
+2020-08,ammonia,Tringen I,41815.0
+2020-09,ammonia,Tringen I,30119.0
+2020-10,ammonia,Tringen I,21144.0
+2020-11,ammonia,Tringen I,40800.0
+2020-12,ammonia,Tringen I,0.0
+2020-01,ammonia,Tringen II,36831.0
+2020-02,ammonia,Tringen II,45022.0
+2020-03,ammonia,Tringen II,48134.0
+2020-04,ammonia,Tringen II,44943.0
+2020-05,ammonia,Tringen II,46029.0
+2020-06,ammonia,Tringen II,46062.0
+2020-07,ammonia,Tringen II,46974.0
+2020-08,ammonia,Tringen II,41429.0
+2020-09,ammonia,Tringen II,43389.0
+2020-10,ammonia,Tringen II,31099.0
+2020-11,ammonia,Tringen II,43571.0
+2020-12,ammonia,Tringen II,43501.0
+2020-01,ammonia,Nutrien 1-4,115644.0
+2020-02,ammonia,Nutrien 1-4,111072.0
+2020-03,ammonia,Nutrien 1-4,160386.6
+2020-04,ammonia,Nutrien 1-4,164540.0
+2020-05,ammonia,Nutrien 1-4,171434.0
+2020-06,ammonia,Nutrien 1-4,110503.3
+2020-07,ammonia,Nutrien 1-4,88494.0
+2020-08,ammonia,Nutrien 1-4,112851.1
+2020-09,ammonia,Nutrien 1-4,113673.0
+2020-10,ammonia,Nutrien 1-4,125418.3
+2020-11,ammonia,Nutrien 1-4,154670.5
+2020-12,ammonia,Nutrien 1-4,144447.0
+2020-01,ammonia,Point Lisas Nitrogen,57893.0
+2020-02,ammonia,Point Lisas Nitrogen,55759.0
+2020-03,ammonia,Point Lisas Nitrogen,60393.0
+2020-04,ammonia,Point Lisas Nitrogen,54136.0
+2020-05,ammonia,Point Lisas Nitrogen,60403.0
+2020-06,ammonia,Point Lisas Nitrogen,56303.0
+2020-07,ammonia,Point Lisas Nitrogen,58754.0
+2020-08,ammonia,Point Lisas Nitrogen,54263.0
+2020-09,ammonia,Point Lisas Nitrogen,57109.0
+2020-10,ammonia,Point Lisas Nitrogen,59869.0
+2020-11,ammonia,Point Lisas Nitrogen,58279.0
+2020-12,ammonia,Point Lisas Nitrogen,60299.0
+2020-01,ammonia,Caribbean Nitrogen,59112.0
+2020-02,ammonia,Caribbean Nitrogen,55724.0
+2020-03,ammonia,Caribbean Nitrogen,51851.0
+2020-04,ammonia,Caribbean Nitrogen,58597.0
+2020-05,ammonia,Caribbean Nitrogen,59564.0
+2020-06,ammonia,Caribbean Nitrogen,57354.0
+2020-07,ammonia,Caribbean Nitrogen,58235.0
+2020-08,ammonia,Caribbean Nitrogen,58128.0
+2020-09,ammonia,Caribbean Nitrogen,31569.0
+2020-10,ammonia,Caribbean Nitrogen,58720.0
+2020-11,ammonia,Caribbean Nitrogen,43328.0
+2020-12,ammonia,Caribbean Nitrogen,28975.0
+2020-01,ammonia,Nitrogen 2000,60591.0
+2020-02,ammonia,Nitrogen 2000,52048.0
+2020-03,ammonia,Nitrogen 2000,59924.0
+2020-04,ammonia,Nitrogen 2000,53129.0
+2020-05,ammonia,Nitrogen 2000,60659.0
+2020-06,ammonia,Nitrogen 2000,57455.0
+2020-07,ammonia,Nitrogen 2000,54377.0
+2020-08,ammonia,Nitrogen 2000,52831.0
+2020-09,ammonia,Nitrogen 2000,612.0
+2020-10,ammonia,Nitrogen 2000,54885.0
+2020-11,ammonia,Nitrogen 2000,48541.0
+2020-12,ammonia,Nitrogen 2000,49255.0
+2020-01,ammonia,AUM ammonia,58431.0
+2020-02,ammonia,AUM ammonia,29219.0
+2020-03,ammonia,AUM ammonia,51652.0
+2020-04,ammonia,AUM ammonia,57506.0
+2020-05,ammonia,AUM ammonia,58813.0
+2020-06,ammonia,AUM ammonia,53390.0
+2020-07,ammonia,AUM ammonia,55356.0
+2020-08,ammonia,AUM ammonia,58328.0
+2020-09,ammonia,AUM ammonia,56213.0
+2020-10,ammonia,AUM ammonia,57352.0
+2020-11,ammonia,AUM ammonia,52671.0
+2020-12,ammonia,AUM ammonia,53287.0
+2020-01,methanol,CMC,46776.0
+2020-02,methanol,CMC,42649.0
+2020-03,methanol,CMC,44505.0
+2020-04,methanol,CMC,41928.0
+2020-05,methanol,CMC,21751.0
+2020-06,methanol,CMC,0.0
+2020-07,methanol,CMC,0.0
+2020-08,methanol,CMC,0.0
+2020-09,methanol,CMC,0.0
+2020-10,methanol,CMC,32896.0
+2020-11,methanol,CMC,44914.0
+2020-12,methanol,CMC,50243.0
+2020-01,methanol,TTMC II,50843.0
+2020-02,methanol,TTMC II,44687.0
+2020-03,methanol,TTMC II,49807.0
+2020-04,methanol,TTMC II,12193.0
+2020-05,methanol,TTMC II,0.0
+2020-06,methanol,TTMC II,0.0
+2020-07,methanol,TTMC II,0.0
+2020-08,methanol,TTMC II,0.0
+2020-09,methanol,TTMC II,24231.0
+2020-10,methanol,TTMC II,38262.0
+2020-11,methanol,TTMC II,41981.0
+2020-12,methanol,TTMC II,47606.0
+2020-01,methanol,Methanol IV,53241.0
+2020-02,methanol,Methanol IV,47015.0
+2020-03,methanol,Methanol IV,52345.0
+2020-04,methanol,Methanol IV,51622.0
+2020-05,methanol,Methanol IV,34818.0
+2020-06,methanol,Methanol IV,51688.0
+2020-07,methanol,Methanol IV,52516.0
+2020-08,methanol,Methanol IV,51789.0
+2020-09,methanol,Methanol IV,45684.0
+2020-10,methanol,Methanol IV,30617.0
+2020-11,methanol,Methanol IV,51021.0
+2020-12,methanol,Methanol IV,49054.0
+2020-01,methanol,Titan,72195.0
+2020-02,methanol,Titan,72780.0
+2020-03,methanol,Titan,40005.0
+2020-04,methanol,Titan,0.0
+2020-05,methanol,Titan,0.0
+2020-06,methanol,Titan,0.0
+2020-07,methanol,Titan,0.0
+2020-08,methanol,Titan,0.0
+2020-09,methanol,Titan,0.0
+2020-10,methanol,Titan,0.0
+2020-11,methanol,Titan,0.0
+2020-12,methanol,Titan,0.0
+2020-01,methanol,Atlas,126424.0
+2020-02,methanol,Atlas,126436.0
+2020-03,methanol,Atlas,133624.0
+2020-04,methanol,Atlas,126396.0
+2020-05,methanol,Atlas,135307.0
+2020-06,methanol,Atlas,120194.0
+2020-07,methanol,Atlas,123332.0
+2020-08,methanol,Atlas,102748.0
+2020-09,methanol,Atlas,37943.0
+2020-10,methanol,Atlas,0.0
+2020-11,methanol,Atlas,120855.0
+2020-12,methanol,Atlas,134107.0
+2020-01,methanol,M5000,159263.0
+2020-02,methanol,M5000,148405.0
+2020-03,methanol,M5000,156479.0
+2020-04,methanol,M5000,151397.0
+2020-05,methanol,M5000,141064.0
+2020-06,methanol,M5000,147409.0
+2020-07,methanol,M5000,99611.0
+2020-08,methanol,M5000,78569.0
+2020-09,methanol,M5000,134732.0
+2020-10,methanol,M5000,158265.0
+2020-11,methanol,M5000,135466.0
+2020-12,methanol,M5000,69130.0
+2020-01,lng,LNG Train 1,443385.0
+2020-02,lng,LNG Train 1,262106.0
+2020-03,lng,LNG Train 1,356221.0
+2020-04,lng,LNG Train 1,379969.0
+2020-05,lng,LNG Train 1,197375.0
+2020-06,lng,LNG Train 1,299106.0
+2020-07,lng,LNG Train 1,23943.0
+2020-08,lng,LNG Train 1,104360.0
+2020-09,lng,LNG Train 1,15836.0
+2020-10,lng,LNG Train 1,9484.0
+2020-11,lng,LNG Train 1,1767.0
+2020-12,lng,LNG Train 1,0.0
+2020-01,lng,LNG Train 2,577698.0
+2020-02,lng,LNG Train 2,612807.0
+2020-03,lng,LNG Train 2,669201.0
+2020-04,lng,LNG Train 2,592921.0
+2020-05,lng,LNG Train 2,631110.0
+2020-06,lng,LNG Train 2,528339.0
+2020-07,lng,LNG Train 2,586365.0
+2020-08,lng,LNG Train 2,289521.0
+2020-09,lng,LNG Train 2,538854.0
+2020-10,lng,LNG Train 2,353875.0
+2020-11,lng,LNG Train 2,484848.0
+2020-12,lng,LNG Train 2,530598.0
+2020-01,lng,LNG Train 3,671942.0
+2020-02,lng,LNG Train 3,584577.0
+2020-03,lng,LNG Train 3,673915.0
+2020-04,lng,LNG Train 3,624357.0
+2020-05,lng,LNG Train 3,504919.0
+2020-06,lng,LNG Train 3,608370.0
+2020-07,lng,LNG Train 3,642254.0
+2020-08,lng,LNG Train 3,614933.0
+2020-09,lng,LNG Train 3,490939.0
+2020-10,lng,LNG Train 3,175629.0
+2020-11,lng,LNG Train 3,502597.0
+2020-12,lng,LNG Train 3,601053.0
+2020-01,lng,LNG Train 4,801608.0
+2020-02,lng,LNG Train 4,693397.0
+2020-03,lng,LNG Train 4,905588.0
+2020-04,lng,LNG Train 4,857733.0
+2020-05,lng,LNG Train 4,724092.0
+2020-06,lng,LNG Train 4,625192.0
+2020-07,lng,LNG Train 4,904480.0
+2020-08,lng,LNG Train 4,900070.0
+2020-09,lng,LNG Train 4,743322.0
+2020-10,lng,LNG Train 4,692054.0
+2020-11,lng,LNG Train 4,341898.0
+2020-12,lng,LNG Train 4,429097.0
+2021-01,ammonia,Tringen I,32564.0
+2021-02,ammonia,Tringen I,38052.0
+2021-03,ammonia,Tringen I,43673.0
+2021-04,ammonia,Tringen I,23140.0
+2021-05,ammonia,Tringen I,43017.0
+2021-06,ammonia,Tringen I,38618.0
+2021-07,ammonia,Tringen I,31448.0
+2021-08,ammonia,Tringen I,40137.0
+2021-09,ammonia,Tringen I,40696.0
+2021-10,ammonia,Tringen I,41069.0
+2021-11,ammonia,Tringen I,41523.0
+2021-12,ammonia,Tringen I,41342.0
+2021-01,ammonia,Tringen II,42892.0
+2021-02,ammonia,Tringen II,15459.0
+2021-03,ammonia,Tringen II,45937.0
+2021-04,ammonia,Tringen II,42563.0
+2021-05,ammonia,Tringen II,42838.0
+2021-06,ammonia,Tringen II,39424.0
+2021-07,ammonia,Tringen II,17190.0
+2021-08,ammonia,Tringen II,44080.0
+2021-09,ammonia,Tringen II,44686.0
+2021-10,ammonia,Tringen II,30751.0
+2021-11,ammonia,Tringen II,42726.0
+2021-12,ammonia,Tringen II,46895.0
+2021-01,ammonia,Nutrien 1-4,118726.9
+2021-02,ammonia,Nutrien 1-4,82597.4
+2021-03,ammonia,Nutrien 1-4,86518.0
+2021-04,ammonia,Nutrien 1-4,139160.3
+2021-05,ammonia,Nutrien 1-4,167837.3
+2021-06,ammonia,Nutrien 1-4,127544.0
+2021-07,ammonia,Nutrien 1-4,165178.4
+2021-08,ammonia,Nutrien 1-4,157987.1
+2021-09,ammonia,Nutrien 1-4,137945.0
+2021-10,ammonia,Nutrien 1-4,166212.0
+2021-11,ammonia,Nutrien 1-4,156992.8
+2021-12,ammonia,Nutrien 1-4,154553.0
+2021-01,ammonia,Point Lisas Nitrogen,59791.0
+2021-02,ammonia,Point Lisas Nitrogen,54313.0
+2021-03,ammonia,Point Lisas Nitrogen,59635.0
+2021-04,ammonia,Point Lisas Nitrogen,51322.0
+2021-05,ammonia,Point Lisas Nitrogen,51615.0
+2021-06,ammonia,Point Lisas Nitrogen,54421.0
+2021-07,ammonia,Point Lisas Nitrogen,51715.0
+2021-08,ammonia,Point Lisas Nitrogen,59143.0
+2021-09,ammonia,Point Lisas Nitrogen,57643.0
+2021-10,ammonia,Point Lisas Nitrogen,27568.0
+2021-11,ammonia,Point Lisas Nitrogen,9704.0
+2021-12,ammonia,Point Lisas Nitrogen,59495.0
+2021-01,ammonia,Caribbean Nitrogen,52840.0
+2021-02,ammonia,Caribbean Nitrogen,46979.0
+2021-03,ammonia,Caribbean Nitrogen,35178.0
+2021-04,ammonia,Caribbean Nitrogen,53526.0
+2021-05,ammonia,Caribbean Nitrogen,54093.0
+2021-06,ammonia,Caribbean Nitrogen,50346.0
+2021-07,ammonia,Caribbean Nitrogen,23970.0
+2021-08,ammonia,Caribbean Nitrogen,28887.0
+2021-09,ammonia,Caribbean Nitrogen,50048.0
+2021-10,ammonia,Caribbean Nitrogen,46080.0
+2021-11,ammonia,Caribbean Nitrogen,48243.0
+2021-12,ammonia,Caribbean Nitrogen,48319.0
+2021-01,ammonia,Nitrogen 2000,56876.0
+2021-02,ammonia,Nitrogen 2000,46882.0
+2021-03,ammonia,Nitrogen 2000,58696.0
+2021-04,ammonia,Nitrogen 2000,57128.0
+2021-05,ammonia,Nitrogen 2000,42734.0
+2021-06,ammonia,Nitrogen 2000,39909.0
+2021-07,ammonia,Nitrogen 2000,52496.0
+2021-08,ammonia,Nitrogen 2000,49252.0
+2021-09,ammonia,Nitrogen 2000,39615.0
+2021-10,ammonia,Nitrogen 2000,44380.0
+2021-11,ammonia,Nitrogen 2000,50822.0
+2021-12,ammonia,Nitrogen 2000,55448.0
+2021-01,ammonia,AUM ammonia,59218.0
+2021-02,ammonia,AUM ammonia,53370.0
+2021-03,ammonia,AUM ammonia,49814.0
+2021-04,ammonia,AUM ammonia,55847.0
+2021-05,ammonia,AUM ammonia,54673.0
+2021-06,ammonia,AUM ammonia,54031.0
+2021-07,ammonia,AUM ammonia,54722.0
+2021-08,ammonia,AUM ammonia,46111.0
+2021-09,ammonia,AUM ammonia,53621.0
+2021-10,ammonia,AUM ammonia,53306.0
+2021-11,ammonia,AUM ammonia,51953.0
+2021-12,ammonia,AUM ammonia,42015.0
+2021-01,methanol,CMC,48582.0
+2021-02,methanol,CMC,46590.0
+2021-03,methanol,CMC,47494.0
+2021-04,methanol,CMC,39328.0
+2021-05,methanol,CMC,48875.0
+2021-06,methanol,CMC,43532.0
+2021-07,methanol,CMC,46851.0
+2021-08,methanol,CMC,42222.0
+2021-09,methanol,CMC,46656.0
+2021-10,methanol,CMC,44684.0
+2021-11,methanol,CMC,39978.0
+2021-12,methanol,CMC,30872.0
+2021-01,methanol,TTMC II,49441.0
+2021-02,methanol,TTMC II,45028.0
+2021-03,methanol,TTMC II,47745.0
+2021-04,methanol,TTMC II,34652.0
+2021-05,methanol,TTMC II,26326.0
+2021-06,methanol,TTMC II,28565.0
+2021-07,methanol,TTMC II,35703.0
+2021-08,methanol,TTMC II,30448.0
+2021-09,methanol,TTMC II,29357.0
+2021-10,methanol,TTMC II,28092.0
+2021-11,methanol,TTMC II,0.0
+2021-12,methanol,TTMC II,37912.0
+2021-01,methanol,Methanol IV,46475.0
+2021-02,methanol,Methanol IV,46607.0
+2021-03,methanol,Methanol IV,44702.0
+2021-04,methanol,Methanol IV,0.0
+2021-05,methanol,Methanol IV,47368.0
+2021-06,methanol,Methanol IV,40965.0
+2021-07,methanol,Methanol IV,35569.0
+2021-08,methanol,Methanol IV,46677.0
+2021-09,methanol,Methanol IV,47238.0
+2021-10,methanol,Methanol IV,51407.0
+2021-11,methanol,Methanol IV,46471.0
+2021-12,methanol,Methanol IV,50729.0
+2021-01,methanol,Titan,0.0
+2021-02,methanol,Titan,0.0
+2021-03,methanol,Titan,0.0
+2021-04,methanol,Titan,0.0
+2021-05,methanol,Titan,0.0
+2021-06,methanol,Titan,0.0
+2021-07,methanol,Titan,0.0
+2021-08,methanol,Titan,0.0
+2021-09,methanol,Titan,0.0
+2021-10,methanol,Titan,0.0
+2021-11,methanol,Titan,0.0
+2021-12,methanol,Titan,0.0
+2021-01,methanol,Atlas,132368.0
+2021-02,methanol,Atlas,139139.0
+2021-03,methanol,Atlas,160644.0
+2021-04,methanol,Atlas,153190.0
+2021-05,methanol,Atlas,157468.0
+2021-06,methanol,Atlas,153635.0
+2021-07,methanol,Atlas,158850.0
+2021-08,methanol,Atlas,157773.0
+2021-09,methanol,Atlas,154039.0
+2021-10,methanol,Atlas,156887.0
+2021-11,methanol,Atlas,151910.0
+2021-12,methanol,Atlas,157224.0
+2021-01,methanol,M5000,156279.0
+2021-02,methanol,M5000,118829.0
+2021-03,methanol,M5000,147355.0
+2021-04,methanol,M5000,4327.0
+2021-05,methanol,M5000,149942.0
+2021-06,methanol,M5000,137970.0
+2021-07,methanol,M5000,96694.0
+2021-08,methanol,M5000,128319.0
+2021-09,methanol,M5000,123707.0
+2021-10,methanol,M5000,84683.0
+2021-11,methanol,M5000,131237.0
+2021-12,methanol,M5000,137939.0
+2021-01,methanol,CGCL,94379.0
+2021-02,methanol,CGCL,74915.0
+2021-03,methanol,CGCL,10421.0
+2021-04,methanol,CGCL,90854.0
+2021-05,methanol,CGCL,94830.0
+2021-06,methanol,CGCL,90007.0
+2021-07,methanol,CGCL,94396.0
+2021-08,methanol,CGCL,94615.0
+2021-09,methanol,CGCL,89525.0
+2021-10,methanol,CGCL,37887.0
+2021-11,methanol,CGCL,4501.0
+2021-12,methanol,CGCL,60351.0
+2021-01,lng,LNG Train 1,0.0
+2021-02,lng,LNG Train 1,0.0
+2021-03,lng,LNG Train 1,0.0
+2021-04,lng,LNG Train 1,0.0
+2021-05,lng,LNG Train 1,0.0
+2021-06,lng,LNG Train 1,0.0
+2021-07,lng,LNG Train 1,0.0
+2021-08,lng,LNG Train 1,0.0
+2021-09,lng,LNG Train 1,0.0
+2021-10,lng,LNG Train 1,0.0
+2021-11,lng,LNG Train 1,0.0
+2021-12,lng,LNG Train 1,0.0
+2021-01,lng,LNG Train 2,559669.0
+2021-02,lng,LNG Train 2,485122.0
+2021-03,lng,LNG Train 2,626882.0
+2021-04,lng,LNG Train 2,539055.0
+2021-05,lng,LNG Train 2,402559.0
+2021-06,lng,LNG Train 2,384583.0
+2021-07,lng,LNG Train 2,342376.0
+2021-08,lng,LNG Train 2,220626.0
+2021-09,lng,LNG Train 2,1922.0
+2021-10,lng,LNG Train 2,228426.0
+2021-11,lng,LNG Train 2,443600.0
+2021-12,lng,LNG Train 2,428725.0
+2021-01,lng,LNG Train 3,431613.0
+2021-02,lng,LNG Train 3,436163.0
+2021-03,lng,LNG Train 3,0.0
+2021-04,lng,LNG Train 3,31099.0
+2021-05,lng,LNG Train 3,237831.0
+2021-06,lng,LNG Train 3,348129.0
+2021-07,lng,LNG Train 3,314302.0
+2021-08,lng,LNG Train 3,319024.0
+2021-09,lng,LNG Train 3,373953.0
+2021-10,lng,LNG Train 3,423321.0
+2021-11,lng,LNG Train 3,499313.0
+2021-12,lng,LNG Train 3,340473.0
+2021-01,lng,LNG Train 4,765867.0
+2021-02,lng,LNG Train 4,501387.0
+2021-03,lng,LNG Train 4,885930.0
+2021-04,lng,LNG Train 4,804972.0
+2021-05,lng,LNG Train 4,469036.0
+2021-06,lng,LNG Train 4,458708.0
+2021-07,lng,LNG Train 4,454828.0
+2021-08,lng,LNG Train 4,423099.0
+2021-09,lng,LNG Train 4,556981.0
+2021-10,lng,LNG Train 4,785285.0
+2021-11,lng,LNG Train 4,149122.0
+2021-12,lng,LNG Train 4,616129.0
+2022-01,ammonia,Tringen I,42331.0
+2022-02,ammonia,Tringen I,11340.0
+2022-03,ammonia,Tringen I,33855.0
+2022-04,ammonia,Tringen I,0.0
+2022-05,ammonia,Tringen I,59.0
+2022-06,ammonia,Tringen I,31406.0
+2022-07,ammonia,Tringen I,42856.0
+2022-08,ammonia,Tringen I,39358.0
+2022-09,ammonia,Tringen I,30373.0
+2022-10,ammonia,Tringen I,33939.0
+2022-11,ammonia,Tringen I,31000.0
+2022-12,ammonia,Tringen I,35914.0
+2022-01,ammonia,Tringen II,47233.0
+2022-02,ammonia,Tringen II,22613.0
+2022-03,ammonia,Tringen II,38974.0
+2022-04,ammonia,Tringen II,39600.0
+2022-05,ammonia,Tringen II,30720.0
+2022-06,ammonia,Tringen II,42708.0
+2022-07,ammonia,Tringen II,26198.0
+2022-08,ammonia,Tringen II,38052.0
+2022-09,ammonia,Tringen II,28273.0
+2022-10,ammonia,Tringen II,32077.0
+2022-11,ammonia,Tringen II,34422.0
+2022-12,ammonia,Tringen II,37480.0
+2022-01,ammonia,Nutrien 1-4,113626.7
+2022-02,ammonia,Nutrien 1-4,134429.4
+2022-03,ammonia,Nutrien 1-4,99558.1
+2022-04,ammonia,Nutrien 1-4,128422.9
+2022-05,ammonia,Nutrien 1-4,91023.3
+2022-06,ammonia,Nutrien 1-4,97941.0
+2022-07,ammonia,Nutrien 1-4,136036.9
+2022-08,ammonia,Nutrien 1-4,127397.0
+2022-09,ammonia,Nutrien 1-4,135599.0
+2022-10,ammonia,Nutrien 1-4,131613.0
+2022-11,ammonia,Nutrien 1-4,135736.6
+2022-12,ammonia,Nutrien 1-4,126513.3
+2022-01,ammonia,Point Lisas Nitrogen,60454.0
+2022-02,ammonia,Point Lisas Nitrogen,54745.0
+2022-03,ammonia,Point Lisas Nitrogen,46954.0
+2022-04,ammonia,Point Lisas Nitrogen,34439.0
+2022-05,ammonia,Point Lisas Nitrogen,54667.0
+2022-06,ammonia,Point Lisas Nitrogen,55901.0
+2022-07,ammonia,Point Lisas Nitrogen,38917.0
+2022-08,ammonia,Point Lisas Nitrogen,39067.0
+2022-09,ammonia,Point Lisas Nitrogen,51707.0
+2022-10,ammonia,Point Lisas Nitrogen,45615.0
+2022-11,ammonia,Point Lisas Nitrogen,58170.0
+2022-12,ammonia,Point Lisas Nitrogen,60037.0
+2022-01,ammonia,Caribbean Nitrogen,47381.0
+2022-02,ammonia,Caribbean Nitrogen,44528.0
+2022-03,ammonia,Caribbean Nitrogen,47978.0
+2022-04,ammonia,Caribbean Nitrogen,46131.0
+2022-05,ammonia,Caribbean Nitrogen,48280.0
+2022-06,ammonia,Caribbean Nitrogen,46524.0
+2022-07,ammonia,Caribbean Nitrogen,21631.0
+2022-08,ammonia,Caribbean Nitrogen,25162.0
+2022-09,ammonia,Caribbean Nitrogen,39450.0
+2022-10,ammonia,Caribbean Nitrogen,33940.0
+2022-11,ammonia,Caribbean Nitrogen,44683.0
+2022-12,ammonia,Caribbean Nitrogen,48498.0
+2022-01,ammonia,Nitrogen 2000,54174.0
+2022-02,ammonia,Nitrogen 2000,49980.0
+2022-03,ammonia,Nitrogen 2000,57288.0
+2022-04,ammonia,Nitrogen 2000,53292.0
+2022-05,ammonia,Nitrogen 2000,52161.0
+2022-06,ammonia,Nitrogen 2000,51701.0
+2022-07,ammonia,Nitrogen 2000,54359.0
+2022-08,ammonia,Nitrogen 2000,48885.0
+2022-09,ammonia,Nitrogen 2000,48507.0
+2022-10,ammonia,Nitrogen 2000,42670.0
+2022-11,ammonia,Nitrogen 2000,42703.0
+2022-12,ammonia,Nitrogen 2000,47380.0
+2022-01,ammonia,AUM ammonia,57008.0
+2022-02,ammonia,AUM ammonia,51619.0
+2022-03,ammonia,AUM ammonia,52787.0
+2022-04,ammonia,AUM ammonia,55799.0
+2022-05,ammonia,AUM ammonia,43219.0
+2022-06,ammonia,AUM ammonia,37288.0
+2022-07,ammonia,AUM ammonia,57600.0
+2022-08,ammonia,AUM ammonia,53510.0
+2022-09,ammonia,AUM ammonia,49296.0
+2022-10,ammonia,AUM ammonia,50781.0
+2022-11,ammonia,AUM ammonia,42066.0
+2022-12,ammonia,AUM ammonia,51953.0
+2022-01,methanol,CMC,47592.0
+2022-02,methanol,CMC,40225.0
+2022-03,methanol,CMC,45502.0
+2022-04,methanol,CMC,47434.0
+2022-05,methanol,CMC,42341.0
+2022-06,methanol,CMC,44826.0
+2022-07,methanol,CMC,46524.0
+2022-08,methanol,CMC,44514.0
+2022-09,methanol,CMC,38500.0
+2022-10,methanol,CMC,35874.0
+2022-11,methanol,CMC,45900.0
+2022-12,methanol,CMC,47229.1
+2022-01,methanol,TTMC II,48161.0
+2022-02,methanol,TTMC II,39960.0
+2022-03,methanol,TTMC II,42225.0
+2022-04,methanol,TTMC II,43667.0
+2022-05,methanol,TTMC II,38936.0
+2022-06,methanol,TTMC II,35497.0
+2022-07,methanol,TTMC II,45048.0
+2022-08,methanol,TTMC II,43357.0
+2022-09,methanol,TTMC II,40513.0
+2022-10,methanol,TTMC II,26756.0
+2022-11,methanol,TTMC II,25302.0
+2022-12,methanol,TTMC II,44366.6
+2022-01,methanol,Methanol IV,50704.0
+2022-02,methanol,Methanol IV,41411.0
+2022-03,methanol,Methanol IV,48875.0
+2022-04,methanol,Methanol IV,49707.0
+2022-05,methanol,Methanol IV,29051.0
+2022-06,methanol,Methanol IV,41899.0
+2022-07,methanol,Methanol IV,50704.0
+2022-08,methanol,Methanol IV,45621.0
+2022-09,methanol,Methanol IV,41513.0
+2022-10,methanol,Methanol IV,38366.0
+2022-11,methanol,Methanol IV,43282.0
+2022-12,methanol,Methanol IV,45394.5
+2022-01,methanol,Titan,0.0
+2022-02,methanol,Titan,0.0
+2022-03,methanol,Titan,0.0
+2022-04,methanol,Titan,0.0
+2022-05,methanol,Titan,0.0
+2022-06,methanol,Titan,0.0
+2022-07,methanol,Titan,0.0
+2022-08,methanol,Titan,0.0
+2022-09,methanol,Titan,0.0
+2022-10,methanol,Titan,0.0
+2022-11,methanol,Titan,0.0
+2022-12,methanol,Titan,0.0
+2022-01,methanol,Atlas,156087.0
+2022-02,methanol,Atlas,94449.0
+2022-03,methanol,Atlas,158502.0
+2022-04,methanol,Atlas,111654.0
+2022-05,methanol,Atlas,140131.0
+2022-06,methanol,Atlas,142250.0
+2022-07,methanol,Atlas,127357.0
+2022-08,methanol,Atlas,116009.0
+2022-09,methanol,Atlas,150983.0
+2022-10,methanol,Atlas,154642.0
+2022-11,methanol,Atlas,69288.9
+2022-12,methanol,Atlas,134041.4
+2022-01,methanol,M5000,128164.0
+2022-02,methanol,M5000,85200.0
+2022-03,methanol,M5000,76198.0
+2022-04,methanol,M5000,0.0
+2022-05,methanol,M5000,120343.0
+2022-06,methanol,M5000,135356.0
+2022-07,methanol,M5000,153676.0
+2022-08,methanol,M5000,156518.0
+2022-09,methanol,M5000,126564.0
+2022-10,methanol,M5000,154318.0
+2022-11,methanol,M5000,148492.0
+2022-12,methanol,M5000,142045.3
+2022-01,methanol,CGCL,93021.0
+2022-02,methanol,CGCL,69067.0
+2022-03,methanol,CGCL,83484.0
+2022-04,methanol,CGCL,89149.0
+2022-05,methanol,CGCL,41566.0
+2022-06,methanol,CGCL,85663.0
+2022-07,methanol,CGCL,82376.0
+2022-08,methanol,CGCL,86211.0
+2022-09,methanol,CGCL,80005.0
+2022-10,methanol,CGCL,93513.0
+2022-11,methanol,CGCL,90491.0
+2022-12,methanol,CGCL,90303.0
+2022-01,lng,LNG Train 1,0.0
+2022-02,lng,LNG Train 1,0.0
+2022-03,lng,LNG Train 1,0.0
+2022-04,lng,LNG Train 1,0.0
+2022-05,lng,LNG Train 1,0.0
+2022-06,lng,LNG Train 1,0.0
+2022-07,lng,LNG Train 1,0.0
+2022-08,lng,LNG Train 1,0.0
+2022-09,lng,LNG Train 1,0.0
+2022-10,lng,LNG Train 1,0.0
+2022-11,lng,LNG Train 1,0.0
+2022-12,lng,LNG Train 1,0.0
+2022-01,lng,LNG Train 2,436299.0
+2022-02,lng,LNG Train 2,391396.0
+2022-03,lng,LNG Train 2,436945.0
+2022-04,lng,LNG Train 2,323963.0
+2022-05,lng,LNG Train 2,381468.0
+2022-06,lng,LNG Train 2,468942.0
+2022-07,lng,LNG Train 2,199607.0
+2022-08,lng,LNG Train 2,313191.0
+2022-09,lng,LNG Train 2,501166.0
+2022-10,lng,LNG Train 2,562090.0
+2022-11,lng,LNG Train 2,530636.0
+2022-12,lng,LNG Train 2,549855.0
+2022-01,lng,LNG Train 3,301966.0
+2022-02,lng,LNG Train 3,344992.0
+2022-03,lng,LNG Train 3,290067.0
+2022-04,lng,LNG Train 3,509495.0
+2022-05,lng,LNG Train 3,505331.0
+2022-06,lng,LNG Train 3,567809.0
+2022-07,lng,LNG Train 3,669542.0
+2022-08,lng,LNG Train 3,499049.0
+2022-09,lng,LNG Train 3,253128.0
+2022-10,lng,LNG Train 3,397006.0
+2022-11,lng,LNG Train 3,298488.0
+2022-12,lng,LNG Train 3,174747.0
+2022-01,lng,LNG Train 4,947372.0
+2022-02,lng,LNG Train 4,801545.0
+2022-03,lng,LNG Train 4,646639.0
+2022-04,lng,LNG Train 4,433552.0
+2022-05,lng,LNG Train 4,571056.0
+2022-06,lng,LNG Train 4,618154.0
+2022-07,lng,LNG Train 4,782837.0
+2022-08,lng,LNG Train 4,825475.0
+2022-09,lng,LNG Train 4,887395.0
+2022-10,lng,LNG Train 4,329866.0
+2022-11,lng,LNG Train 4,568854.0
+2022-12,lng,LNG Train 4,800622.0
+2023-01,ammonia,Tringen I,37577.0
+2023-02,ammonia,Tringen I,33200.0
+2023-03,ammonia,Tringen I,25148.0
+2023-04,ammonia,Tringen I,22048.0
+2023-05,ammonia,Tringen I,36302.0
+2023-06,ammonia,Tringen I,37222.0
+2023-07,ammonia,Tringen I,25763.0
+2023-08,ammonia,Tringen I,21248.0
+2023-09,ammonia,Tringen I,33961.0
+2023-10,ammonia,Tringen I,30837.0
+2023-11,ammonia,Tringen I,2119.0
+2023-12,ammonia,Tringen I,41017.0
+2023-01,ammonia,Tringen II,31905.0
+2023-02,ammonia,Tringen II,35178.0
+2023-03,ammonia,Tringen II,17503.0
+2023-04,ammonia,Tringen II,130.0
+2023-05,ammonia,Tringen II,25353.0
+2023-06,ammonia,Tringen II,41146.0
+2023-07,ammonia,Tringen II,40070.0
+2023-08,ammonia,Tringen II,42579.0
+2023-09,ammonia,Tringen II,40746.0
+2023-10,ammonia,Tringen II,42083.0
+2023-11,ammonia,Tringen II,42560.0
+2023-12,ammonia,Tringen II,45613.0
+2023-01,ammonia,Nutrien 1-4,106098.9
+2023-02,ammonia,Nutrien 1-4,90599.0
+2023-03,ammonia,Nutrien 1-4,108381.4
+2023-04,ammonia,Nutrien 1-4,97233.0
+2023-05,ammonia,Nutrien 1-4,72448.7
+2023-06,ammonia,Nutrien 1-4,81655.7
+2023-07,ammonia,Nutrien 1-4,126159.0
+2023-08,ammonia,Nutrien 1-4,87595.0
+2023-09,ammonia,Nutrien 1-4,119587.0
+2023-10,ammonia,Nutrien 1-4,70607.1
+2023-11,ammonia,Nutrien 1-4,70901.0
+2023-12,ammonia,Nutrien 1-4,83764.0
+2023-01,ammonia,Point Lisas Nitrogen,59970.0
+2023-02,ammonia,Point Lisas Nitrogen,54750.0
+2023-03,ammonia,Point Lisas Nitrogen,60005.0
+2023-04,ammonia,Point Lisas Nitrogen,57436.0
+2023-05,ammonia,Point Lisas Nitrogen,58767.0
+2023-06,ammonia,Point Lisas Nitrogen,57594.0
+2023-07,ammonia,Point Lisas Nitrogen,50901.0
+2023-08,ammonia,Point Lisas Nitrogen,33210.0
+2023-09,ammonia,Point Lisas Nitrogen,52743.0
+2023-10,ammonia,Point Lisas Nitrogen,54155.0
+2023-11,ammonia,Point Lisas Nitrogen,45797.0
+2023-12,ammonia,Point Lisas Nitrogen,44487.0
+2023-01,ammonia,Caribbean Nitrogen,46855.0
+2023-02,ammonia,Caribbean Nitrogen,42888.0
+2023-03,ammonia,Caribbean Nitrogen,46468.0
+2023-04,ammonia,Caribbean Nitrogen,45839.0
+2023-05,ammonia,Caribbean Nitrogen,48432.0
+2023-06,ammonia,Caribbean Nitrogen,37446.0
+2023-07,ammonia,Caribbean Nitrogen,43391.0
+2023-08,ammonia,Caribbean Nitrogen,49760.0
+2023-09,ammonia,Caribbean Nitrogen,45583.0
+2023-10,ammonia,Caribbean Nitrogen,54672.0
+2023-11,ammonia,Caribbean Nitrogen,52072.0
+2023-12,ammonia,Caribbean Nitrogen,52606.0
+2023-01,ammonia,Nitrogen 2000,47444.0
+2023-02,ammonia,Nitrogen 2000,40562.0
+2023-03,ammonia,Nitrogen 2000,45759.0
+2023-04,ammonia,Nitrogen 2000,43382.0
+2023-05,ammonia,Nitrogen 2000,47755.0
+2023-06,ammonia,Nitrogen 2000,48745.0
+2023-07,ammonia,Nitrogen 2000,50590.0
+2023-08,ammonia,Nitrogen 2000,46409.0
+2023-09,ammonia,Nitrogen 2000,46607.0
+2023-10,ammonia,Nitrogen 2000,53366.0
+2023-11,ammonia,Nitrogen 2000,49259.0
+2023-12,ammonia,Nitrogen 2000,51967.0
+2023-01,ammonia,AUM ammonia,53202.0
+2023-02,ammonia,AUM ammonia,43297.0
+2023-03,ammonia,AUM ammonia,45776.0
+2023-04,ammonia,AUM ammonia,46035.0
+2023-05,ammonia,AUM ammonia,52833.0
+2023-06,ammonia,AUM ammonia,35810.0
+2023-07,ammonia,AUM ammonia,0.0
+2023-08,ammonia,AUM ammonia,0.0
+2023-09,ammonia,AUM ammonia,0.0
+2023-10,ammonia,AUM ammonia,0.0
+2023-11,ammonia,AUM ammonia,0.0
+2023-12,ammonia,AUM ammonia,0.0
+2023-01,methanol,CMC,45447.0
+2023-02,methanol,CMC,40482.0
+2023-03,methanol,CMC,45046.7
+2023-04,methanol,CMC,44779.0
+2023-05,methanol,CMC,42604.0
+2023-06,methanol,CMC,43166.0
+2023-07,methanol,CMC,29380.0
+2023-08,methanol,CMC,22176.7
+2023-09,methanol,CMC,39819.0
+2023-10,methanol,CMC,46660.0
+2023-11,methanol,CMC,45371.0
+2023-12,methanol,CMC,45796.0
+2023-01,methanol,TTMC II,30728.0
+2023-02,methanol,TTMC II,37848.0
+2023-03,methanol,TTMC II,28166.4
+2023-04,methanol,TTMC II,37929.0
+2023-05,methanol,TTMC II,45139.0
+2023-06,methanol,TTMC II,49088.0
+2023-07,methanol,TTMC II,36636.0
+2023-08,methanol,TTMC II,25948.4
+2023-09,methanol,TTMC II,44353.0
+2023-10,methanol,TTMC II,49365.0
+2023-11,methanol,TTMC II,48149.0
+2023-12,methanol,TTMC II,48898.0
+2023-01,methanol,Methanol IV,43314.0
+2023-02,methanol,Methanol IV,39439.0
+2023-03,methanol,Methanol IV,41437.4
+2023-04,methanol,Methanol IV,6911.0
+2023-05,methanol,Methanol IV,0.0
+2023-06,methanol,Methanol IV,0.0
+2023-07,methanol,Methanol IV,38123.0
+2023-08,methanol,Methanol IV,46343.3
+2023-09,methanol,Methanol IV,42378.0
+2023-10,methanol,Methanol IV,45537.0
+2023-11,methanol,Methanol IV,41051.0
+2023-12,methanol,Methanol IV,42007.0
+2023-01,methanol,Titan,0.0
+2023-02,methanol,Titan,0.0
+2023-03,methanol,Titan,0.0
+2023-04,methanol,Titan,0.0
+2023-05,methanol,Titan,0.0
+2023-06,methanol,Titan,0.0
+2023-07,methanol,Titan,0.0
+2023-08,methanol,Titan,0.0
+2023-09,methanol,Titan,0.0
+2023-10,methanol,Titan,0.0
+2023-11,methanol,Titan,0.0
+2023-12,methanol,Titan,0.0
+2023-01,methanol,Atlas,156679.6
+2023-02,methanol,Atlas,138856.0
+2023-03,methanol,Atlas,110854.3
+2023-04,methanol,Atlas,86850.0
+2023-05,methanol,Atlas,154411.0
+2023-06,methanol,Atlas,151088.2
+2023-07,methanol,Atlas,154120.0
+2023-08,methanol,Atlas,153106.4
+2023-09,methanol,Atlas,147561.0
+2023-10,methanol,Atlas,151444.1
+2023-11,methanol,Atlas,146544.5
+2023-12,methanol,Atlas,150692.0
+2023-01,methanol,M5000,151213.0
+2023-02,methanol,M5000,134766.0
+2023-03,methanol,M5000,109968.3
+2023-04,methanol,M5000,141996.0
+2023-05,methanol,M5000,146657.0
+2023-06,methanol,M5000,143111.0
+2023-07,methanol,M5000,142840.0
+2023-08,methanol,M5000,142333.0
+2023-09,methanol,M5000,116408.0
+2023-10,methanol,M5000,148445.0
+2023-11,methanol,M5000,142290.0
+2023-12,methanol,M5000,148305.0
+2023-01,methanol,CGCL,92790.0
+2023-02,methanol,CGCL,84670.0
+2023-03,methanol,CGCL,92522.0
+2023-04,methanol,CGCL,88874.0
+2023-05,methanol,CGCL,88538.0
+2023-06,methanol,CGCL,89270.0
+2023-07,methanol,CGCL,88378.0
+2023-08,methanol,CGCL,74971.0
+2023-09,methanol,CGCL,86880.0
+2023-10,methanol,CGCL,77911.0
+2023-11,methanol,CGCL,90814.0
+2023-12,methanol,CGCL,92822.0
+2023-01,lng,LNG Train 1,0.0
+2023-02,lng,LNG Train 1,0.0
+2023-03,lng,LNG Train 1,0.0
+2023-04,lng,LNG Train 1,0.0
+2023-05,lng,LNG Train 1,0.0
+2023-06,lng,LNG Train 1,0.0
+2023-07,lng,LNG Train 1,0.0
+2023-08,lng,LNG Train 1,0.0
+2023-09,lng,LNG Train 1,0.0
+2023-10,lng,LNG Train 1,0.0
+2023-11,lng,LNG Train 1,0.0
+2023-12,lng,LNG Train 1,0.0
+2023-01,lng,LNG Train 2,537469.0
+2023-02,lng,LNG Train 2,517186.0
+2023-03,lng,LNG Train 2,594113.0
+2023-04,lng,LNG Train 2,580524.0
+2023-05,lng,LNG Train 2,594712.0
+2023-06,lng,LNG Train 2,574905.0
+2023-07,lng,LNG Train 2,71035.0
+2023-08,lng,LNG Train 2,152840.0
+2023-09,lng,LNG Train 2,621870.0
+2023-10,lng,LNG Train 2,488800.0
+2023-11,lng,LNG Train 2,582850.0
+2023-12,lng,LNG Train 2,525604.0
+2023-01,lng,LNG Train 3,172904.0
+2023-02,lng,LNG Train 3,102387.0
+2023-03,lng,LNG Train 3,128152.0
+2023-04,lng,LNG Train 3,322129.0
+2023-05,lng,LNG Train 3,366113.0
+2023-06,lng,LNG Train 3,357341.0
+2023-07,lng,LNG Train 3,616358.0
+2023-08,lng,LNG Train 3,475635.0
+2023-09,lng,LNG Train 3,328322.0
+2023-10,lng,LNG Train 3,224074.0
+2023-11,lng,LNG Train 3,130345.0
+2023-12,lng,LNG Train 3,112964.0
+2023-01,lng,LNG Train 4,877127.0
+2023-02,lng,LNG Train 4,830545.0
+2023-03,lng,LNG Train 4,898180.0
+2023-04,lng,LNG Train 4,554915.0
+2023-05,lng,LNG Train 4,573364.0
+2023-06,lng,LNG Train 4,425724.0
+2023-07,lng,LNG Train 4,682248.0
+2023-08,lng,LNG Train 4,708734.0
+2023-09,lng,LNG Train 4,600227.0
+2023-10,lng,LNG Train 4,626900.0
+2023-11,lng,LNG Train 4,742989.0
+2023-12,lng,LNG Train 4,820666.0
+2024-01,ammonia,Tringen I,12274.0
+2024-02,ammonia,Tringen I,34601.0
+2024-03,ammonia,Tringen I,13704.0
+2024-04,ammonia,Tringen I,25494.0
+2024-05,ammonia,Tringen I,31197.0
+2024-06,ammonia,Tringen I,3037.0
+2024-07,ammonia,Tringen I,35749.0
+2024-08,ammonia,Tringen I,38579.0
+2024-09,ammonia,Tringen I,34710.0
+2024-10,ammonia,Tringen I,38322.0
+2024-11,ammonia,Tringen I,38702.0
+2024-12,ammonia,Tringen I,22035.0
+2024-01,ammonia,Tringen II,43773.0
+2024-02,ammonia,Tringen II,41908.0
+2024-03,ammonia,Tringen II,40445.0
+2024-04,ammonia,Tringen II,28846.0
+2024-05,ammonia,Tringen II,43531.0
+2024-06,ammonia,Tringen II,33957.0
+2024-07,ammonia,Tringen II,23199.0
+2024-08,ammonia,Tringen II,40565.0
+2024-09,ammonia,Tringen II,34832.0
+2024-10,ammonia,Tringen II,40718.0
+2024-11,ammonia,Tringen II,38310.0
+2024-12,ammonia,Tringen II,42196.0
+2024-01,ammonia,Nutrien 1-4,93691.0
+2024-02,ammonia,Nutrien 1-4,112989.9
+2024-03,ammonia,Nutrien 1-4,120454.2
+2024-04,ammonia,Nutrien 1-4,106597.8
+2024-05,ammonia,Nutrien 1-4,114973.9
+2024-06,ammonia,Nutrien 1-4,79884.0
+2024-07,ammonia,Nutrien 1-4,107265.0
+2024-08,ammonia,Nutrien 1-4,118025.0
+2024-09,ammonia,Nutrien 1-4,120714.0
+2024-10,ammonia,Nutrien 1-4,101032.3
+2024-11,ammonia,Nutrien 1-4,99647.0
+2024-12,ammonia,Nutrien 1-4,98370.6
+2024-01,ammonia,Point Lisas Nitrogen,35307.0
+2024-02,ammonia,Point Lisas Nitrogen,43859.0
+2024-03,ammonia,Point Lisas Nitrogen,47279.0
+2024-04,ammonia,Point Lisas Nitrogen,43984.0
+2024-05,ammonia,Point Lisas Nitrogen,47760.0
+2024-06,ammonia,Point Lisas Nitrogen,0.0
+2024-07,ammonia,Point Lisas Nitrogen,37702.0
+2024-08,ammonia,Point Lisas Nitrogen,48168.0
+2024-09,ammonia,Point Lisas Nitrogen,33057.0
+2024-10,ammonia,Point Lisas Nitrogen,33075.0
+2024-11,ammonia,Point Lisas Nitrogen,41636.0
+2024-12,ammonia,Point Lisas Nitrogen,50326.0
+2024-01,ammonia,Caribbean Nitrogen,47779.0
+2024-02,ammonia,Caribbean Nitrogen,42634.0
+2024-03,ammonia,Caribbean Nitrogen,47255.0
+2024-04,ammonia,Caribbean Nitrogen,26750.0
+2024-05,ammonia,Caribbean Nitrogen,6361.0
+2024-06,ammonia,Caribbean Nitrogen,45194.0
+2024-07,ammonia,Caribbean Nitrogen,47450.0
+2024-08,ammonia,Caribbean Nitrogen,39378.0
+2024-09,ammonia,Caribbean Nitrogen,49191.0
+2024-10,ammonia,Caribbean Nitrogen,39001.0
+2024-11,ammonia,Caribbean Nitrogen,48420.0
+2024-12,ammonia,Caribbean Nitrogen,53769.0
+2024-01,ammonia,Nitrogen 2000,48973.0
+2024-02,ammonia,Nitrogen 2000,40530.0
+2024-03,ammonia,Nitrogen 2000,50732.0
+2024-04,ammonia,Nitrogen 2000,47529.0
+2024-05,ammonia,Nitrogen 2000,47851.0
+2024-06,ammonia,Nitrogen 2000,1400.0
+2024-07,ammonia,Nitrogen 2000,36844.0
+2024-08,ammonia,Nitrogen 2000,52729.0
+2024-09,ammonia,Nitrogen 2000,50359.0
+2024-10,ammonia,Nitrogen 2000,48537.0
+2024-11,ammonia,Nitrogen 2000,31273.0
+2024-12,ammonia,Nitrogen 2000,0.0
+2024-01,ammonia,AUM ammonia,21784.0
+2024-02,ammonia,AUM ammonia,51095.0
+2024-03,ammonia,AUM ammonia,55973.0
+2024-04,ammonia,AUM ammonia,56388.0
+2024-05,ammonia,AUM ammonia,52741.0
+2024-06,ammonia,AUM ammonia,53062.0
+2024-07,ammonia,AUM ammonia,50401.0
+2024-08,ammonia,AUM ammonia,56878.0
+2024-09,ammonia,AUM ammonia,54327.0
+2024-10,ammonia,AUM ammonia,46273.0
+2024-11,ammonia,AUM ammonia,47861.0
+2024-12,ammonia,AUM ammonia,58079.0
+2024-01,methanol,CMC,46244.0
+2024-02,methanol,CMC,40237.0
+2024-03,methanol,CMC,33237.0
+2024-04,methanol,CMC,44412.0
+2024-05,methanol,CMC,46035.0
+2024-06,methanol,CMC,35012.0
+2024-07,methanol,CMC,44261.0
+2024-08,methanol,CMC,45668.0
+2024-09,methanol,CMC,44952.0
+2024-10,methanol,CMC,29394.0
+2024-11,methanol,CMC,39553.0
+2024-12,methanol,CMC,48167.0
+2024-01,methanol,TTMC II,28097.0
+2024-02,methanol,TTMC II,36247.0
+2024-03,methanol,TTMC II,43603.0
+2024-04,methanol,TTMC II,29978.0
+2024-05,methanol,TTMC II,42593.0
+2024-06,methanol,TTMC II,11020.0
+2024-07,methanol,TTMC II,42580.0
+2024-08,methanol,TTMC II,36951.0
+2024-09,methanol,TTMC II,41663.0
+2024-10,methanol,TTMC II,41734.0
+2024-11,methanol,TTMC II,40654.0
+2024-12,methanol,TTMC II,49264.0
+2024-01,methanol,Methanol IV,35376.0
+2024-02,methanol,Methanol IV,33101.0
+2024-03,methanol,Methanol IV,38856.0
+2024-04,methanol,Methanol IV,37374.0
+2024-05,methanol,Methanol IV,33798.0
+2024-06,methanol,Methanol IV,2573.0
+2024-07,methanol,Methanol IV,6816.0
+2024-08,methanol,Methanol IV,35005.0
+2024-09,methanol,Methanol IV,31695.0
+2024-10,methanol,Methanol IV,38548.0
+2024-11,methanol,Methanol IV,31407.0
+2024-12,methanol,Methanol IV,40748.0
+2024-01,methanol,Titan,0.0
+2024-02,methanol,Titan,0.0
+2024-03,methanol,Titan,0.0
+2024-04,methanol,Titan,0.0
+2024-05,methanol,Titan,0.0
+2024-06,methanol,Titan,0.0
+2024-07,methanol,Titan,0.0
+2024-08,methanol,Titan,0.0
+2024-09,methanol,Titan,26660.0
+2024-10,methanol,Titan,68654.5
+2024-11,methanol,Titan,66764.0
+2024-12,methanol,Titan,69760.5
+2024-01,methanol,Atlas,150121.0
+2024-02,methanol,Atlas,133099.5
+2024-03,methanol,Atlas,125018.5
+2024-04,methanol,Atlas,125946.4
+2024-05,methanol,Atlas,95560.3
+2024-06,methanol,Atlas,144426.0
+2024-07,methanol,Atlas,149919.0
+2024-08,methanol,Atlas,146417.0
+2024-09,methanol,Atlas,77186.0
+2024-10,methanol,Atlas,0.0
+2024-11,methanol,Atlas,0.0
+2024-12,methanol,Atlas,0.0
+2024-01,methanol,M5000,74445.0
+2024-02,methanol,M5000,140578.0
+2024-03,methanol,M5000,152349.0
+2024-04,methanol,M5000,151605.0
+2024-05,methanol,M5000,135026.0
+2024-06,methanol,M5000,142916.0
+2024-07,methanol,M5000,154511.0
+2024-08,methanol,M5000,154616.0
+2024-09,methanol,M5000,150867.0
+2024-10,methanol,M5000,157165.0
+2024-11,methanol,M5000,151563.0
+2024-12,methanol,M5000,159003.0
+2024-01,methanol,CGCL,91450.0
+2024-02,methanol,CGCL,84651.0
+2024-03,methanol,CGCL,83096.0
+2024-04,methanol,CGCL,89635.0
+2024-05,methanol,CGCL,81623.0
+2024-06,methanol,CGCL,18005.0
+2024-07,methanol,CGCL,78203.0
+2024-08,methanol,CGCL,88334.0
+2024-09,methanol,CGCL,90634.0
+2024-10,methanol,CGCL,93402.0
+2024-11,methanol,CGCL,89844.0
+2024-12,methanol,CGCL,89222.0
+2024-01,lng,LNG Train 1,0.0
+2024-02,lng,LNG Train 1,0.0
+2024-03,lng,LNG Train 1,0.0
+2024-04,lng,LNG Train 1,0.0
+2024-05,lng,LNG Train 1,0.0
+2024-06,lng,LNG Train 1,0.0
+2024-07,lng,LNG Train 1,0.0
+2024-08,lng,LNG Train 1,0.0
+2024-09,lng,LNG Train 1,0.0
+2024-10,lng,LNG Train 1,0.0
+2024-11,lng,LNG Train 1,0.0
+2024-12,lng,LNG Train 1,0.0
+2024-01,lng,LNG Train 2,553123.0
+2024-02,lng,LNG Train 2,515231.0
+2024-03,lng,LNG Train 2,565293.0
+2024-04,lng,LNG Train 2,423858.0
+2024-05,lng,LNG Train 2,628506.0
+2024-06,lng,LNG Train 2,612785.0
+2024-07,lng,LNG Train 2,603624.0
+2024-08,lng,LNG Train 2,615868.0
+2024-09,lng,LNG Train 2,487515.0
+2024-10,lng,LNG Train 2,997502.5
+2024-11,lng,LNG Train 2,992333.5
+2024-12,lng,LNG Train 2,996757.5
+2024-01,lng,LNG Train 3,95496.0
+2024-02,lng,LNG Train 3,130980.0
+2024-03,lng,LNG Train 3,252583.0
+2024-04,lng,LNG Train 3,108962.0
+2024-05,lng,LNG Train 3,100548.0
+2024-06,lng,LNG Train 3,366196.0
+2024-07,lng,LNG Train 3,447785.0
+2024-08,lng,LNG Train 3,110763.0
+2024-09,lng,LNG Train 3,51935.0
+2024-10,lng,LNG Train 3,0
+2024-11,lng,LNG Train 3,0
+2024-12,lng,LNG Train 3,0
+2024-01,lng,LNG Train 4,811790.0
+2024-02,lng,LNG Train 4,824438.0
+2024-03,lng,LNG Train 4,692129.0
+2024-04,lng,LNG Train 4,687122.0
+2024-05,lng,LNG Train 4,665116.0
+2024-06,lng,LNG Train 4,29587.0
+2024-07,lng,LNG Train 4,84647.0
+2024-08,lng,LNG Train 4,776921.0
+2024-09,lng,LNG Train 4,719534.0
+2024-10,lng,LNG Train 4,600365.3
+2024-11,lng,LNG Train 4,520128.6
+2024-12,lng,LNG Train 4,565004.6
+2025-01,ammonia,Tringen I,40179.0
+2025-02,ammonia,Tringen I,27744.0
+2025-03,ammonia,Tringen I,42968.0
+2025-04,ammonia,Tringen I,37409.0
+2025-05,ammonia,Tringen I,41569.0
+2025-06,ammonia,Tringen I,38037.0
+2025-07,ammonia,Tringen I,25693.0
+2025-08,ammonia,Tringen I,31956.0
+2025-09,ammonia,Tringen I,32781.0
+2025-10,ammonia,Tringen I,39987.0
+2025-11,ammonia,Tringen I,40827.0
+2025-12,ammonia,Tringen I,40393.0
+2025-01,ammonia,Tringen II,42442.0
+2025-02,ammonia,Tringen II,29521.0
+2025-03,ammonia,Tringen II,5945.0
+2025-04,ammonia,Tringen II,0.0
+2025-05,ammonia,Tringen II,25124.0
+2025-06,ammonia,Tringen II,38431.0
+2025-07,ammonia,Tringen II,39424.0
+2025-08,ammonia,Tringen II,38102.0
+2025-09,ammonia,Tringen II,42193.0
+2025-10,ammonia,Tringen II,46174.0
+2025-11,ammonia,Tringen II,46748.0
+2025-12,ammonia,Tringen II,47623.0
+2025-01,ammonia,Nutrien 1-4,116423.5
+2025-02,ammonia,Nutrien 1-4,110805.0
+2025-03,ammonia,Nutrien 1-4,127849.0
+2025-04,ammonia,Nutrien 1-4,120978.0
+2025-05,ammonia,Nutrien 1-4,124740.0
+2025-06,ammonia,Nutrien 1-4,97236.0
+2025-07,ammonia,Nutrien 1-4,134528.0
+2025-08,ammonia,Nutrien 1-4,123516.0
+2025-09,ammonia,Nutrien 1-4,133402.0
+2025-10,ammonia,Nutrien 1-4,88758.0
+2025-11,ammonia,Nutrien 1-4,0.0
+2025-12,ammonia,Nutrien 1-4,0.0
+2025-01,ammonia,Point Lisas Nitrogen,47567.0
+2025-02,ammonia,Point Lisas Nitrogen,40221.0
+2025-03,ammonia,Point Lisas Nitrogen,48172.0
+2025-04,ammonia,Point Lisas Nitrogen,46279.0
+2025-05,ammonia,Point Lisas Nitrogen,38333.0
+2025-06,ammonia,Point Lisas Nitrogen,45617.0
+2025-07,ammonia,Point Lisas Nitrogen,45601.0
+2025-08,ammonia,Point Lisas Nitrogen,47069.0
+2025-09,ammonia,Point Lisas Nitrogen,45157.0
+2025-10,ammonia,Point Lisas Nitrogen,49601.0
+2025-11,ammonia,Point Lisas Nitrogen,47126.0
+2025-12,ammonia,Point Lisas Nitrogen,18784.0
+2025-01,ammonia,Caribbean Nitrogen,49541.0
+2025-02,ammonia,Caribbean Nitrogen,43140.0
+2025-03,ammonia,Caribbean Nitrogen,29796.0
+2025-04,ammonia,Caribbean Nitrogen,48913.0
+2025-05,ammonia,Caribbean Nitrogen,38846.0
+2025-06,ammonia,Caribbean Nitrogen,47476.0
+2025-07,ammonia,Caribbean Nitrogen,44636.0
+2025-08,ammonia,Caribbean Nitrogen,45434.0
+2025-09,ammonia,Caribbean Nitrogen,43190.0
+2025-10,ammonia,Caribbean Nitrogen,45986.0
+2025-11,ammonia,Caribbean Nitrogen,44993.0
+2025-12,ammonia,Caribbean Nitrogen,3833.0
+2025-01,ammonia,Nitrogen 2000,42509.0
+2025-02,ammonia,Nitrogen 2000,43237.0
+2025-03,ammonia,Nitrogen 2000,50558.0
+2025-04,ammonia,Nitrogen 2000,51906.0
+2025-05,ammonia,Nitrogen 2000,50190.0
+2025-06,ammonia,Nitrogen 2000,51579.0
+2025-07,ammonia,Nitrogen 2000,44807.0
+2025-08,ammonia,Nitrogen 2000,48308.0
+2025-09,ammonia,Nitrogen 2000,46433.0
+2025-10,ammonia,Nitrogen 2000,53986.0
+2025-11,ammonia,Nitrogen 2000,56920.0
+2025-12,ammonia,Nitrogen 2000,58135.0
+2025-01,ammonia,AUM ammonia,54983.0
+2025-02,ammonia,AUM ammonia,49579.0
+2025-03,ammonia,AUM ammonia,53295.0
+2025-04,ammonia,AUM ammonia,53150.0
+2025-05,ammonia,AUM ammonia,57442.0
+2025-06,ammonia,AUM ammonia,54815.0
+2025-07,ammonia,AUM ammonia,50443.0
+2025-08,ammonia,AUM ammonia,45653.0
+2025-09,ammonia,AUM ammonia,51658.0
+2025-10,ammonia,AUM ammonia,52200.0
+2025-11,ammonia,AUM ammonia,55985.0
+2025-12,ammonia,AUM ammonia,56871.0
+2025-01,methanol,CMC,43025.0
+2025-02,methanol,CMC,8007.0
+2025-03,methanol,CMC,22856.0
+2025-04,methanol,CMC,27376.0
+2025-05,methanol,CMC,37823.0
+2025-06,methanol,CMC,31325.0
+2025-07,methanol,CMC,11535.0
+2025-08,methanol,CMC,0.0
+2025-09,methanol,CMC,0.0
+2025-10,methanol,CMC,6998.7
+2025-11,methanol,CMC,23829.0
+2025-12,methanol,CMC,12759.8
+2025-01,methanol,TTMC II,41679.0
+2025-02,methanol,TTMC II,42601.0
+2025-03,methanol,TTMC II,36766.0
+2025-04,methanol,TTMC II,46225.0
+2025-05,methanol,TTMC II,32692.0
+2025-06,methanol,TTMC II,45087.0
+2025-07,methanol,TTMC II,5449.0
+2025-08,methanol,TTMC II,0.0
+2025-09,methanol,TTMC II,12682.0
+2025-10,methanol,TTMC II,17389.7
+2025-11,methanol,TTMC II,44708.0
+2025-12,methanol,TTMC II,45194.4
+2025-01,methanol,Methanol IV,35941.0
+2025-02,methanol,Methanol IV,36442.0
+2025-03,methanol,Methanol IV,41989.0
+2025-04,methanol,Methanol IV,0.0
+2025-05,methanol,Methanol IV,22795.0
+2025-06,methanol,Methanol IV,49353.0
+2025-07,methanol,Methanol IV,44828.0
+2025-08,methanol,Methanol IV,51654.0
+2025-09,methanol,Methanol IV,35042.0
+2025-10,methanol,Methanol IV,31519.3
+2025-11,methanol,Methanol IV,50972.0
+2025-12,methanol,Methanol IV,30734.5
+2025-01,methanol,Titan,54600.7
+2025-02,methanol,Titan,39018.0
+2025-03,methanol,Titan,42575.0
+2025-04,methanol,Titan,70685.0
+2025-05,methanol,Titan,73417.0
+2025-06,methanol,Titan,71807.0
+2025-07,methanol,Titan,62442.0
+2025-08,methanol,Titan,71629.0
+2025-09,methanol,Titan,69408.0
+2025-10,methanol,Titan,43471.0
+2025-11,methanol,Titan,74571.0
+2025-12,methanol,Titan,56855.0
+2025-01,methanol,Atlas,0.0
+2025-02,methanol,Atlas,0.0
+2025-03,methanol,Atlas,0.0
+2025-04,methanol,Atlas,0.0
+2025-05,methanol,Atlas,0.0
+2025-06,methanol,Atlas,0.0
+2025-07,methanol,Atlas,0.0
+2025-08,methanol,Atlas,0.0
+2025-09,methanol,Atlas,0.0
+2025-10,methanol,Atlas,0.0
+2025-11,methanol,Atlas,0.0
+2025-12,methanol,Atlas,0.0
+2025-01,methanol,M5000,154166.0
+2025-02,methanol,M5000,138458.0
+2025-03,methanol,M5000,156241.0
+2025-04,methanol,M5000,121078.0
+2025-05,methanol,M5000,151639.0
+2025-06,methanol,M5000,61284.0
+2025-07,methanol,M5000,151551.0
+2025-08,methanol,M5000,152025.0
+2025-09,methanol,M5000,145850.0
+2025-10,methanol,M5000,141141.3
+2025-11,methanol,M5000,149081.0
+2025-12,methanol,M5000,155233.1
+2025-01,methanol,CGCL,93729.0
+2025-02,methanol,CGCL,79403.0
+2025-03,methanol,CGCL,92929.0
+2025-04,methanol,CGCL,78985.0
+2025-05,methanol,CGCL,93659.0
+2025-06,methanol,CGCL,90972.0
+2025-07,methanol,CGCL,93942.0
+2025-08,methanol,CGCL,93983.0
+2025-09,methanol,CGCL,91067.0
+2025-10,methanol,CGCL,93974.0
+2025-11,methanol,CGCL,90692.0
+2025-12,methanol,CGCL,91500.0
+2025-01,lng,LNG Train 1,0
+2025-02,lng,LNG Train 1,0
+2025-03,lng,LNG Train 1,0
+2025-04,lng,LNG Train 1,0
+2025-05,lng,LNG Train 1,0
+2025-06,lng,LNG Train 1,0
+2025-07,lng,LNG Train 1,0
+2025-08,lng,LNG Train 1,0
+2025-09,lng,LNG Train 1,0
+2025-10,lng,LNG Train 1,0
+2025-11,lng,LNG Train 1,0
+2025-12,lng,LNG Train 1,0
+2025-01,lng,LNG Train 2,953562.8
+2025-02,lng,LNG Train 2,805142.9
+2025-03,lng,LNG Train 2,657184.0
+2025-04,lng,LNG Train 2,560175.9
+2025-05,lng,LNG Train 2,924603.0
+2025-06,lng,LNG Train 2,889443.8
+2025-07,lng,LNG Train 2,1079214.0
+2025-08,lng,LNG Train 2,956527.0
+2025-09,lng,LNG Train 2,688909.3
+2025-10,lng,LNG Train 2,620509.0
+2025-11,lng,LNG Train 2,829454.5
+2025-12,lng,LNG Train 2,1100578.5
+2025-01,lng,LNG Train 3,0
+2025-02,lng,LNG Train 3,0
+2025-03,lng,LNG Train 3,0
+2025-04,lng,LNG Train 3,0
+2025-05,lng,LNG Train 3,0
+2025-06,lng,LNG Train 3,0
+2025-07,lng,LNG Train 3,0
+2025-08,lng,LNG Train 3,0
+2025-09,lng,LNG Train 3,0
+2025-10,lng,LNG Train 3,0
+2025-11,lng,LNG Train 3,0
+2025-12,lng,LNG Train 3,0
+2025-01,lng,LNG Train 4,575554.2
+2025-02,lng,LNG Train 4,515905.8
+2025-03,lng,LNG Train 4,625784.0
+2025-04,lng,LNG Train 4,768230.4
+2025-05,lng,LNG Train 4,707217.0
+2025-06,lng,LNG Train 4,645468.2
+2025-07,lng,LNG Train 4,574375.0
+2025-08,lng,LNG Train 4,719545.5
+2025-09,lng,LNG Train 4,685464.2
+2025-10,lng,LNG Train 4,832760.9
+2025-11,lng,LNG Train 4,611226.5
+2025-12,lng,LNG Train 4,586887.6
+2026-01,ammonia,Tringen I,42966.0
+2026-02,ammonia,Tringen I,40055.0
+2026-03,ammonia,Tringen I,39638.0
+2026-04,ammonia,Tringen I,42577.0
+2026-05,ammonia,Tringen I,40752.0
+2026-06,ammonia,Tringen I,39465.0
+2026-01,ammonia,Tringen II,48140.0
+2026-02,ammonia,Tringen II,41187.0
+2026-03,ammonia,Tringen II,44894.0
+2026-04,ammonia,Tringen II,38492.0
+2026-05,ammonia,Tringen II,46955.0
+2026-06,ammonia,Tringen II,44822.0
+2026-01,ammonia,Nutrien 1-4,0.0
+2026-02,ammonia,Nutrien 1-4,0.0
+2026-03,ammonia,Nutrien 1-4,0.0
+2026-04,ammonia,Nutrien 1-4,0.0
+2026-05,ammonia,Nutrien 1-4,0.0
+2026-06,ammonia,Nutrien 1-4,0.0
+2026-01,ammonia,Point Lisas Nitrogen,53656.0
+2026-02,ammonia,Point Lisas Nitrogen,50752.0
+2026-03,ammonia,Point Lisas Nitrogen,56151.0
+2026-04,ammonia,Point Lisas Nitrogen,37988.0
+2026-05,ammonia,Point Lisas Nitrogen,30255.0
+2026-06,ammonia,Point Lisas Nitrogen,49323.0
+2026-01,ammonia,Caribbean Nitrogen,14744.0
+2026-02,ammonia,Caribbean Nitrogen,35062.0
+2026-03,ammonia,Caribbean Nitrogen,43702.0
+2026-04,ammonia,Caribbean Nitrogen,44337.0
+2026-05,ammonia,Caribbean Nitrogen,45541.0
+2026-06,ammonia,Caribbean Nitrogen,42656.0
+2026-01,ammonia,Nitrogen 2000,48887.0
+2026-02,ammonia,Nitrogen 2000,47491.0
+2026-03,ammonia,Nitrogen 2000,53241.0
+2026-04,ammonia,Nitrogen 2000,48592.0
+2026-05,ammonia,Nitrogen 2000,55796.0
+2026-06,ammonia,Nitrogen 2000,47312.0
+2026-01,ammonia,AUM ammonia,57009.0
+2026-02,ammonia,AUM ammonia,51420.0
+2026-03,ammonia,AUM ammonia,44657.0
+2026-04,ammonia,AUM ammonia,55152.0
+2026-05,ammonia,AUM ammonia,56712.0
+2026-06,ammonia,AUM ammonia,54413.0
+2026-01,methanol,CMC,13986.0
+2026-02,methanol,CMC,36681.0
+2026-03,methanol,CMC,35172.0
+2026-04,methanol,CMC,0.0
+2026-05,methanol,CMC,0.0
+2026-06,methanol,CMC,27711.0
+2026-01,methanol,TTMC II,1161.0
+2026-02,methanol,TTMC II,40370.0
+2026-03,methanol,TTMC II,33454.0
+2026-04,methanol,TTMC II,0.0
+2026-05,methanol,TTMC II,7756.0
+2026-06,methanol,TTMC II,45847.0
+2026-01,methanol,Methanol IV,50231.0
+2026-02,methanol,Methanol IV,44077.0
+2026-03,methanol,Methanol IV,51553.0
+2026-04,methanol,Methanol IV,49300.0
+2026-05,methanol,Methanol IV,48600.0
+2026-06,methanol,Methanol IV,48122.0
+2026-01,methanol,Titan,68262.4
+2026-02,methanol,Titan,69588.0
+2026-03,methanol,Titan,76691.0
+2026-04,methanol,Titan,21698.8
+2026-05,methanol,Titan,60474.0
+2026-06,methanol,Titan,39141.6
+2026-01,methanol,Atlas,0.0
+2026-02,methanol,Atlas,0.0
+2026-03,methanol,Atlas,0.0
+2026-04,methanol,Atlas,0.0
+2026-05,methanol,Atlas,0.0
+2026-06,methanol,Atlas,0.0
+2026-01,methanol,M5000,88887.0
+2026-02,methanol,M5000,109404.0
+2026-03,methanol,M5000,143189.0
+2026-04,methanol,M5000,138435.0
+2026-05,methanol,M5000,140548.0
+2026-06,methanol,M5000,130328.0
+2026-01,methanol,CGCL,93589.0
+2026-02,methanol,CGCL,84246.0
+2026-03,methanol,CGCL,92516.0
+2026-04,methanol,CGCL,89489.0
+2026-05,methanol,CGCL,92399.0
+2026-06,methanol,CGCL,81413.0
+2026-01,lng,LNG Train 1,0
+2026-02,lng,LNG Train 1,0
+2026-03,lng,LNG Train 1,0
+2026-04,lng,LNG Train 1,0
+2026-05,lng,LNG Train 1,0
+2026-06,lng,LNG Train 1,0
+2026-01,lng,LNG Train 2,1000920.1
+2026-02,lng,LNG Train 2,682174.3
+2026-03,lng,LNG Train 2,715055.0
+2026-04,lng,LNG Train 2,1010030.5
+2026-05,lng,LNG Train 2,1279243.6
+2026-06,lng,LNG Train 2,1208140.8
+2026-01,lng,LNG Train 3,0
+2026-02,lng,LNG Train 3,0
+2026-03,lng,LNG Train 3,0
+2026-04,lng,LNG Train 3,0
+2026-05,lng,LNG Train 3,0
+2026-06,lng,LNG Train 3,0
+2026-01,lng,LNG Train 4,683745.4
+2026-02,lng,LNG Train 4,717301.4
+2026-03,lng,LNG Train 4,661333.6
+2026-04,lng,LNG Train 4,617770.7
+2026-05,lng,LNG Train 4,292247.8
+2026-06,lng,LNG Train 4,0.0
