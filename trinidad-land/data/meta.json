@@ -1,0 +1,6453 @@
+{
+"year": 2026,
+"built": "2026-12-22",
+"areas": [
+{
+"name": "Chaguaramas",
+"lon": -61.625,
+"lat": 10.683,
+"r": 2,
+"open": 277
+},
+{
+"name": "Carenage",
+"lon": -61.597,
+"lat": 10.688,
+"r": 2,
+"open": 523
+},
+{
+"name": "Westmoorings",
+"lon": -61.566,
+"lat": 10.679,
+"r": 2,
+"open": 86
+},
+{
+"name": "Glencoe",
+"lon": -61.577,
+"lat": 10.692,
+"r": 2,
+"open": 0
+},
+{
+"name": "Diego Martin",
+"lon": -61.567,
+"lat": 10.725,
+"r": 2,
+"open": 200
+},
+{
+"name": "Petit Valley",
+"lon": -61.546,
+"lat": 10.708,
+"r": 2,
+"open": 49
+},
+{
+"name": "Maraval",
+"lon": -61.524,
+"lat": 10.696,
+"r": 2,
+"open": 14
+},
+{
+"name": "Moka",
+"lon": -61.513,
+"lat": 10.713,
+"r": 2,
+"open": 73
+},
+{
+"name": "Paramin",
+"lon": -61.52,
+"lat": 10.74,
+"r": 2,
+"open": 0
+},
+{
+"name": "Cascade and St Ann's",
+"lon": -61.5,
+"lat": 10.682,
+"r": 9,
+"open": 42
+},
+{
+"name": "St James",
+"lon": -61.533,
+"lat": 10.668,
+"r": 6,
+"open": 54
+},
+{
+"name": "Woodbrook",
+"lon": -61.525,
+"lat": 10.66,
+"r": 6,
+"open": 7
+},
+{
+"name": "St Clair and Newtown",
+"lon": -61.52,
+"lat": 10.669,
+"r": 6,
+"open": 0
+},
+{
+"name": "Port of Spain Central",
+"lon": -61.511,
+"lat": 10.651,
+"r": 6,
+"open": 16
+},
+{
+"name": "Belmont",
+"lon": -61.502,
+"lat": 10.662,
+"r": 6,
+"open": 37
+},
+{
+"name": "Laventille",
+"lon": -61.494,
+"lat": 10.647,
+"r": 9,
+"open": 35
+},
+{
+"name": "Morvant",
+"lon": -61.48,
+"lat": 10.657,
+"r": 9,
+"open": 115
+},
+{
+"name": "Barataria",
+"lon": -61.466,
+"lat": 10.648,
+"r": 9,
+"open": 156
+},
+{
+"name": "San Juan",
+"lon": -61.449,
+"lat": 10.652,
+"r": 9,
+"open": 107
+},
+{
+"name": "Lower Santa Cruz",
+"lon": -61.459,
+"lat": 10.688,
+"r": 9,
+"open": 59
+},
+{
+"name": "Santa Cruz Valley",
+"lon": -61.462,
+"lat": 10.722,
+"r": 9,
+"open": 318
+},
+{
+"name": "Aranguez and El Socorro",
+"lon": -61.446,
+"lat": 10.634,
+"r": 9,
+"open": 81
+},
+{
+"name": "Maracas Bay",
+"lon": -61.437,
+"lat": 10.757,
+"r": 9,
+"open": 184
+},
+{
+"name": "Las Cuevas",
+"lon": -61.393,
+"lat": 10.776,
+"r": 9,
+"open": 516
+},
+{
+"name": "Blanchisseuse",
+"lon": -61.307,
+"lat": 10.789,
+"r": 12,
+"open": 759
+},
+{
+"name": "Champ Fleurs and Mount Hope",
+"lon": -61.428,
+"lat": 10.654,
+"r": 9,
+"open": 82
+},
+{
+"name": "Valsayn",
+"lon": -61.417,
+"lat": 10.638,
+"r": 12,
+"open": 131
+},
+{
+"name": "St Joseph",
+"lon": -61.415,
+"lat": 10.66,
+"r": 12,
+"open": 83
+},
+{
+"name": "Maracas Valley",
+"lon": -61.407,
+"lat": 10.7,
+"r": 12,
+"open": 242
+},
+{
+"name": "Curepe and St Augustine",
+"lon": -61.401,
+"lat": 10.642,
+"r": 12,
+"open": 145
+},
+{
+"name": "Tunapuna",
+"lon": -61.388,
+"lat": 10.652,
+"r": 12,
+"open": 166
+},
+{
+"name": "Tacarigua",
+"lon": -61.369,
+"lat": 10.645,
+"r": 12,
+"open": 551
+},
+{
+"name": "Trincity",
+"lon": -61.35,
+"lat": 10.631,
+"r": 12,
+"open": 252
+},
+{
+"name": "Arouca",
+"lon": -61.334,
+"lat": 10.633,
+"r": 12,
+"open": 445
+},
+{
+"name": "Lopinot",
+"lon": -61.322,
+"lat": 10.688,
+"r": 12,
+"open": 59
+},
+{
+"name": "D'Abadie",
+"lon": -61.31,
+"lat": 10.634,
+"r": 12,
+"open": 1177
+},
+{
+"name": "Piarco",
+"lon": -61.337,
+"lat": 10.597,
+"r": 12,
+"open": 1945
+},
+{
+"name": "Arima",
+"lon": -61.283,
+"lat": 10.637,
+"r": 12,
+"open": 1959
+},
+{
+"name": "Santa Rosa and Malabar",
+"lon": -61.278,
+"lat": 10.612,
+"r": 12,
+"open": 2606
+},
+{
+"name": "Wallerfield",
+"lon": -61.215,
+"lat": 10.622,
+"r": 12,
+"open": 4232
+},
+{
+"name": "Valencia",
+"lon": -61.198,
+"lat": 10.652,
+"r": 10,
+"open": 2472
+},
+{
+"name": "Cumuto",
+"lon": -61.208,
+"lat": 10.578,
+"r": 10,
+"open": 4793
+},
+{
+"name": "San Raphael",
+"lon": -61.268,
+"lat": 10.568,
+"r": 1,
+"open": 3036
+},
+{
+"name": "Talparo",
+"lon": -61.271,
+"lat": 10.507,
+"r": 1,
+"open": 6807
+},
+{
+"name": "Guaico",
+"lon": -61.15,
+"lat": 10.59,
+"r": 10,
+"open": 3477
+},
+{
+"name": "Sangre Grande",
+"lon": -61.129,
+"lat": 10.587,
+"r": 10,
+"open": 2456
+},
+{
+"name": "Sangre Chiquito",
+"lon": -61.105,
+"lat": 10.565,
+"r": 10,
+"open": 9551
+},
+{
+"name": "Manzanilla",
+"lon": -61.045,
+"lat": 10.527,
+"r": 10,
+"open": 7782
+},
+{
+"name": "Matura",
+"lon": -61.065,
+"lat": 10.673,
+"r": 10,
+"open": 3619
+},
+{
+"name": "Balandra and Salybia",
+"lon": -60.99,
+"lat": 10.716,
+"r": 10,
+"open": 1477
+},
+{
+"name": "Toco",
+"lon": -60.95,
+"lat": 10.832,
+"r": 10,
+"open": 3570
+},
+{
+"name": "Grande Riviere",
+"lon": -61.047,
+"lat": 10.83,
+"r": 10,
+"open": 444
+},
+{
+"name": "Tamana",
+"lon": -61.2,
+"lat": 10.48,
+"r": 10,
+"open": 7998
+},
+{
+"name": "Caroni Village",
+"lon": -61.385,
+"lat": 10.604,
+"r": 12,
+"open": 1270
+},
+{
+"name": "Kelly Village",
+"lon": -61.352,
+"lat": 10.573,
+"r": 1,
+"open": 1653
+},
+{
+"name": "St Helena",
+"lon": -61.347,
+"lat": 10.59,
+"r": 12,
+"open": 395
+},
+{
+"name": "Las Lomas",
+"lon": -61.31,
+"lat": 10.545,
+"r": 1,
+"open": 5054
+},
+{
+"name": "Cunupia",
+"lon": -61.372,
+"lat": 10.551,
+"r": 1,
+"open": 2065
+},
+{
+"name": "Charlieville",
+"lon": -61.413,
+"lat": 10.546,
+"r": 0,
+"open": 2421
+},
+{
+"name": "Chaguanas",
+"lon": -61.411,
+"lat": 10.516,
+"r": 0,
+"open": 288
+},
+{
+"name": "Endeavour",
+"lon": -61.391,
+"lat": 10.524,
+"r": 0,
+"open": 507
+},
+{
+"name": "Longdenville",
+"lon": -61.382,
+"lat": 10.506,
+"r": 1,
+"open": 1765
+},
+{
+"name": "Felicity",
+"lon": -61.43,
+"lat": 10.527,
+"r": 0,
+"open": 2365
+},
+{
+"name": "Edinburgh and Chase Village",
+"lon": -61.407,
+"lat": 10.487,
+"r": 1,
+"open": 1479
+},
+{
+"name": "Carapichaima",
+"lon": -61.433,
+"lat": 10.472,
+"r": 1,
+"open": 2301
+},
+{
+"name": "Waterloo",
+"lon": -61.467,
+"lat": 10.475,
+"r": 1,
+"open": 2909
+},
+{
+"name": "Freeport",
+"lon": -61.411,
+"lat": 10.452,
+"r": 1,
+"open": 3986
+},
+{
+"name": "Couva",
+"lon": -61.451,
+"lat": 10.421,
+"r": 1,
+"open": 4143
+},
+{
+"name": "Point Lisas",
+"lon": -61.475,
+"lat": 10.402,
+"r": 1,
+"open": 2320
+},
+{
+"name": "Claxton Bay",
+"lon": -61.459,
+"lat": 10.35,
+"r": 1,
+"open": 3683
+},
+{
+"name": "Preysal and Gran Couva",
+"lon": -61.39,
+"lat": 10.408,
+"r": 1,
+"open": 7337
+},
+{
+"name": "Todds Road and Caparo",
+"lon": -61.34,
+"lat": 10.47,
+"r": 1,
+"open": 7907
+},
+{
+"name": "Flanagin Town",
+"lon": -61.33,
+"lat": 10.417,
+"r": 1,
+"open": 6395
+},
+{
+"name": "Brasso and Tabaquite",
+"lon": -61.297,
+"lat": 10.385,
+"r": 1,
+"open": 4999
+},
+{
+"name": "Tortuga and Whiteland",
+"lon": -61.38,
+"lat": 10.35,
+"r": 1,
+"open": 5849
+},
+{
+"name": "Gasparillo",
+"lon": -61.425,
+"lat": 10.317,
+"r": 1,
+"open": 2696
+},
+{
+"name": "Pointe-a-Pierre",
+"lon": -61.455,
+"lat": 10.322,
+"r": 1,
+"open": 897
+},
+{
+"name": "Marabella",
+"lon": -61.446,
+"lat": 10.305,
+"r": 8,
+"open": 150
+},
+{
+"name": "San Fernando",
+"lon": -61.462,
+"lat": 10.281,
+"r": 8,
+"open": 305
+},
+{
+"name": "Gulf View and La Romaine",
+"lon": -61.473,
+"lat": 10.247,
+"r": 4,
+"open": 1888
+},
+{
+"name": "Palmiste",
+"lon": -61.456,
+"lat": 10.242,
+"r": 4,
+"open": 2434
+},
+{
+"name": "Tarouba and Cocoyea",
+"lon": -61.432,
+"lat": 10.287,
+"r": 7,
+"open": 2228
+},
+{
+"name": "Ste Madeleine",
+"lon": -61.414,
+"lat": 10.262,
+"r": 7,
+"open": 4957
+},
+{
+"name": "Williamsville",
+"lon": -61.371,
+"lat": 10.32,
+"r": 7,
+"open": 4394
+},
+{
+"name": "Piparo",
+"lon": -61.33,
+"lat": 10.33,
+"r": 7,
+"open": 8390
+},
+{
+"name": "Princes Town",
+"lon": -61.381,
+"lat": 10.271,
+"r": 7,
+"open": 7935
+},
+{
+"name": "Barrackpore",
+"lon": -61.387,
+"lat": 10.205,
+"r": 7,
+"open": 13499
+},
+{
+"name": "Debe",
+"lon": -61.452,
+"lat": 10.208,
+"r": 4,
+"open": 3898
+},
+{
+"name": "Penal",
+"lon": -61.466,
+"lat": 10.168,
+"r": 4,
+"open": 4701
+},
+{
+"name": "South Oropouche",
+"lon": -61.515,
+"lat": 10.215,
+"r": 11,
+"open": 2124
+},
+{
+"name": "Fyzabad",
+"lon": -61.54,
+"lat": 10.178,
+"r": 11,
+"open": 4910
+},
+{
+"name": "Siparia",
+"lon": -61.507,
+"lat": 10.14,
+"r": 11,
+"open": 6454
+},
+{
+"name": "Rousillac and Aripero",
+"lon": -61.57,
+"lat": 10.215,
+"r": 11,
+"open": 4649
+},
+{
+"name": "La Brea",
+"lon": -61.617,
+"lat": 10.24,
+"r": 11,
+"open": 3883
+},
+{
+"name": "Point Fortin",
+"lon": -61.683,
+"lat": 10.18,
+"r": 5,
+"open": 5397
+},
+{
+"name": "Cap-de-Ville and Chatham",
+"lon": -61.73,
+"lat": 10.14,
+"r": 11,
+"open": 8494
+},
+{
+"name": "Cedros",
+"lon": -61.83,
+"lat": 10.098,
+"r": 11,
+"open": 5115
+},
+{
+"name": "Icacos",
+"lon": -61.89,
+"lat": 10.06,
+"r": 11,
+"open": 3745
+},
+{
+"name": "Erin and Buenos Ayres",
+"lon": -61.64,
+"lat": 10.085,
+"r": 11,
+"open": 6112
+},
+{
+"name": "Palo Seco and Santa Flora",
+"lon": -61.575,
+"lat": 10.115,
+"r": 11,
+"open": 4637
+},
+{
+"name": "Quinam and Penal Rock",
+"lon": -61.43,
+"lat": 10.115,
+"r": 4,
+"open": 9434
+},
+{
+"name": "Moruga",
+"lon": -61.28,
+"lat": 10.09,
+"r": 7,
+"open": 3972
+},
+{
+"name": "Basse Terre",
+"lon": -61.3,
+"lat": 10.15,
+"r": 7,
+"open": 7823
+},
+{
+"name": "New Grant and Tableland",
+"lon": -61.29,
+"lat": 10.265,
+"r": 7,
+"open": 15915
+},
+{
+"name": "Rio Claro",
+"lon": -61.175,
+"lat": 10.305,
+"r": 3,
+"open": 17176
+},
+{
+"name": "Biche",
+"lon": -61.13,
+"lat": 10.425,
+"r": 3,
+"open": 9310
+},
+{
+"name": "Plum Mitan",
+"lon": -61.08,
+"lat": 10.46,
+"r": 10,
+"open": 4938
+},
+{
+"name": "Mayaro",
+"lon": -61.01,
+"lat": 10.295,
+"r": 3,
+"open": 13648
+},
+{
+"name": "Guayaguayare",
+"lon": -61.03,
+"lat": 10.143,
+"r": 3,
+"open": 4421
+},
+{
+"name": "Navet and Ecclesville",
+"lon": -61.11,
+"lat": 10.26,
+"r": 3,
+"open": 2622
+}
+],
+"regions": [
+"Chaguanas",
+"Couva-Tabaquite-Talparo",
+"Diego Martin",
+"Mayaro/Rio Claro",
+"Penal-Debe",
+"Point Fortin",
+"Port of Spain",
+"Princes Town",
+"San Fernando",
+"San Juan-Laventille",
+"Sangre Grande",
+"Siparia",
+"Tunapuna/Piarco"
+],
+"catalysts": [
+{
+"id": "road_pf_debe_mondesir",
+"name": "Debe to Mon Desir highway (unbuilt leg)",
+"short": "Debe to Mon Desir highway",
+"cat": "road",
+"status": "Stalled",
+"p": 0.25,
+"yr": 9,
+"pts": [
+[
+-61.4594,
+10.208
+],
+[
+-61.4626,
+10.1936
+],
+[
+-61.4756,
+10.1819
+],
+[
+-61.4936,
+10.1754
+],
+[
+-61.5119,
+10.1734
+],
+[
+-61.5303,
+10.178
+],
+[
+-61.545,
+10.1896
+],
+[
+-61.5603,
+10.1957
+]
+],
+"why": "The 2027 budget speech promised to fix it, but the capital programme shows no construction money.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf"
+],
+"road": 0,
+"beta": 0.3
+},
+{
+"id": "road_sfm_seg1",
+"name": "San Fernando to Princes Town highway",
+"short": "San Fernando to Princes Town highway",
+"cat": "road",
+"status": "Announced",
+"p": 0.35,
+"yr": 6,
+"pts": [
+[
+-61.4378,
+10.29
+],
+[
+-61.4236,
+10.2855
+],
+[
+-61.3945,
+10.2868
+],
+[
+-61.374,
+10.2705
+]
+],
+"why": "About 11 km. Interest invited 16 December 2026, closing 4 February 2027. Unfunded; needs private finance.",
+"src": [
+"https://trinidadexpress.com/news/local/highway-back-on/article_b97e9690-d4ce-422f-8cbf-3c76f868c6b4.html",
+"https://trinidadexpress.com/newsextra/would-you-pay-to-use-new-highway/article_096813e6-f53f-4ad8-9c2c-2d1285c77400.html"
+],
+"road": 1,
+"beta": 0.3
+},
+{
+"id": "road_sfm_seg2",
+"name": "Princes Town to Mayaro highway",
+"short": "Princes Town to Mayaro highway",
+"cat": "road",
+"status": "Announced",
+"p": 0.12,
+"yr": 11,
+"pts": [
+[
+-61.374,
+10.2705
+],
+[
+-61.3094,
+10.285
+],
+[
+-61.2377,
+10.3
+],
+[
+-61.2107,
+10.313
+],
+[
+-61.1739,
+10.313
+],
+[
+-61.1739,
+10.313
+],
+[
+-61.1183,
+10.295
+],
+[
+-61.06,
+10.285
+],
+[
+-61.0121,
+10.2984
+]
+],
+"why": "About 53 km in the same request for interest. Unfunded, and a stage behind the first leg.",
+"src": [
+"https://trinidadexpress.com/news/local/highway-back-on/article_b97e9690-d4ce-422f-8cbf-3c76f868c6b4.html",
+"https://trinidadexpress.com/newsextra/gov-t-dusts-off-2009-san-fernando-mayaro-highway-plan/article_13a89566-a53e-46aa-8df1-30b20f72a45b.html"
+],
+"road": 2,
+"beta": 0.3
+},
+{
+"id": "road_crh_manzanilla",
+"name": "Sangre Grande to Manzanilla highway",
+"short": "Sangre Grande to Manzanilla highway",
+"cat": "road",
+"status": "Stalled",
+"p": 0.12,
+"yr": 11,
+"pts": [
+[
+-61.1631,
+10.592
+],
+[
+-61.1002,
+10.5967
+],
+[
+-61.0635,
+10.5274
+]
+],
+"why": "Absent from the 2027 capital programme.",
+"src": [
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+"https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf"
+],
+"road": 3,
+"beta": 0.3
+},
+{
+"id": "road_crh_p1",
+"name": "Cumuto to Sangre Grande highway (open)",
+"short": "Cumuto to Sangre Grande highway",
+"cat": "road",
+"status": "Operational",
+"p": 0.9,
+"yr": -1.7,
+"pts": [
+[
+-61.2059,
+10.5919
+],
+[
+-61.2004,
+10.5907
+],
+[
+-61.1912,
+10.5896
+],
+[
+-61.1674,
+10.5918
+],
+[
+-61.1605,
+10.5921
+],
+[
+-61.1446,
+10.5863
+]
+],
+"why": "Opened April 2025. The effect shown is what I assume is not yet in prices.",
+"src": [
+"https://www.ttt.live/?p=105337",
+"https://guardian.co.tt/news/cracks-near-elmina-clarkeallen-highway-engineer-says-work-not-finished-6.2.2316623.7830654d89"
+],
+"eff": 0.06,
+"r": 5
+},
+{
+"id": "road_pf_vance_dunlop",
+"name": "Mon Desir to Point Fortin highway (open)",
+"short": "Point Fortin highway",
+"cat": "road",
+"status": "Operational",
+"p": 0.9,
+"yr": -3.2,
+"pts": [
+[
+-61.5604,
+10.1954
+],
+[
+-61.5691,
+10.1967
+],
+[
+-61.5789,
+10.1972
+],
+[
+-61.5921,
+10.1979
+],
+[
+-61.6024,
+10.1986
+],
+[
+-61.6199,
+10.1982
+],
+[
+-61.6364,
+10.195
+],
+[
+-61.6476,
+10.1875
+],
+[
+-61.6531,
+10.181
+],
+[
+-61.6583,
+10.1727
+],
+[
+-61.6601,
+10.1684
+]
+],
+"why": "Opened September and October 2023. Mostly priced.",
+"src": [
+"https://guardian.co.tt/opinion/delays-and-drama-on-highway-to-point-fortin-6.2.1826071.191d8c0185",
+"https://www.guardian.co.tt/news/new-highway-opens-door-of-opportunity-6.2.1833049.3d1c37d01d"
+],
+"eff": 0.03,
+"r": 3.5
+},
+{
+"id": "road_chaguanas_ring",
+"name": "Chaguanas Ring Road",
+"short": "Chaguanas ring road",
+"cat": "road",
+"status": "Funded",
+"p": 0.3,
+"yr": 8,
+"pts": [
+[
+-61.4072,
+10.5322
+]
+],
+"why": "TT$20 million for surveys and design only.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf"
+],
+"eff": 0.07,
+"r": 4
+},
+{
+"id": "edu_uwi_debe",
+"name": "UWI South Campus, Debe",
+"short": "UWI Debe campus",
+"cat": "urban",
+"status": "Funded",
+"p": 0.5,
+"yr": 3,
+"pts": [
+[
+-61.4467,
+10.2212
+]
+],
+"why": "TT$60 million in the 2027 programme. Built but not open.",
+"src": [
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+"https://trinidadexpress.com/newsextra/uwi-debe-campus-opening-still-has-no-timeline/article_4ceda9c8-2973-4ec1-a7bf-c1b5be39cf0d.html"
+],
+"eff": 0.06,
+"r": 3
+},
+{
+"id": "ind_debe_sez",
+"name": "Debe special economic zone and AI data centres",
+"short": "Debe special economic zone",
+"cat": "industry",
+"status": "Announced",
+"p": 0.15,
+"yr": 7,
+"pts": [
+[
+-61.4515,
+10.2107
+]
+],
+"why": "Non-binding data-centre agreements signed July 2026. No designation order found.",
+"src": [
+"https://guardian.co.tt/news/govt-says-ai-data-centres-planned-for-debe-water-supply-protected-6.2.2624745.e352a855ee",
+"https://tradeind.gov.tt/wp-content/uploads/2026/07/30-7-26-TTSEZA-Stakeholder-Session.pdf"
+],
+"eff": 0.1,
+"r": 4
+},
+{
+"id": "ind_ptl_expansion",
+"name": "Point Lisas northward expansion (500 acres)",
+"short": "Point Lisas expansion",
+"cat": "industry",
+"status": "Announced",
+"p": 0.25,
+"yr": 8,
+"pts": [
+[
+-61.475,
+10.413
+]
+],
+"why": "500 acres announced. Depends on gas supply.",
+"src": [
+"https://trinidadexpress.com/business/local/govt-plans-to-expand-pt-lisas-by-500-acres/article_48abbf7f-13a3-45ef-8a27-779456c33fa0.html"
+],
+"eff": 0.08,
+"r": 4
+},
+{
+"id": "ind_steel",
+"name": "Point Lisas steel plant restart (ex-ArcelorMittal)",
+"short": "Point Lisas steel restart",
+"cat": "industry",
+"status": "Announced",
+"p": 0.3,
+"yr": 3,
+"pts": [
+[
+-61.4821,
+10.3967
+]
+],
+"why": "US$250 million first phase promised in the budget speech. No construction start verified.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf"
+],
+"eff": 0.04,
+"r": 4
+},
+{
+"id": "en_nutrien",
+"name": "Point Lisas plant closures become permanent",
+"short": "Point Lisas plant closures",
+"cat": "energy",
+"status": "Closed",
+"p": 0.6,
+"yr": 0,
+"pts": [
+[
+-61.484,
+10.4
+]
+],
+"why": "Nutrien closed indefinitely in October 2026; Methanex is idle.",
+"src": [
+"https://trinidadexpress.com/news/local/nutrien-to-shut-pt-lisas-operations/article_145da0da-2065-444f-a591-65b929ad0066.html",
+"https://trinidadexpress.com/business/local/talks-under-way-to-restart-point-lisas-plants/article_5c026345-eeb9-4756-9fec-48094e7781dc.html"
+],
+"eff": -0.08,
+"r": 6
+},
+{
+"id": "en_refinery",
+"name": "Pointe-a-Pierre (Guaracara) refinery restart",
+"short": "Refinery restart",
+"cat": "energy",
+"status": "Announced",
+"p": 0.2,
+"yr": 5,
+"pts": [
+[
+-61.44,
+10.32
+]
+],
+"why": "Closed since November 2018. Operator prequalification opened 14 December 2026.",
+"src": [
+"https://oilnow.gy/regional/guaracara-refinery-restart-advances-as-trinidad-and-tobago-invites-firms-to-prequalify-for-operations",
+"https://www.hydrocarbonprocessing.com/news/2026/11/trinidad-and-tobagos-government-ponders-reopening-pointe-a-pierre-refinery/"
+],
+"eff": 0.08,
+"r": 5
+},
+{
+"id": "ind_phoenix_park",
+"name": "Phoenix Park Industrial Estate (open)",
+"short": "Phoenix Park estate",
+"cat": "industry",
+"status": "Operational",
+"p": 0.9,
+"yr": -2.9,
+"pts": [
+[
+-61.4661,
+10.3847
+]
+],
+"why": "Opened January 2024.",
+"src": [
+"https://thedailyherald.sx/regional/pm-opens-eteck-s-phoenix-park-industrial-estate",
+"https://tradeind.gov.tt/quo_storage/2024/01/Jan-10-Opening-of-the-Phoenix-Park-Industrial-Estate-Min-of-Trade-Speech.pdf"
+],
+"eff": 0.03,
+"r": 4
+},
+{
+"id": "ind_labidco",
+"name": "LABIDCO, La Brea: divestment and revitalisation",
+"short": "La Brea industrial estate",
+"cat": "industry",
+"status": "Announced",
+"p": 0.2,
+"yr": 5,
+"pts": [
+[
+-61.6348,
+10.237
+]
+],
+"why": "Government is considering a sale.",
+"src": [
+"https://trinidadexpress.com/newsextra/la-brea-residents-fear-job-losses-if-labidco-sold/article_1fdfacce-bc4a-41df-811c-b5b29b31440c.html",
+"https://tradeind.gov.tt/wp-content/uploads/2026/07/Key-Achievements.pdf"
+],
+"eff": 0.06,
+"r": 4
+},
+{
+"id": "ind_tamana_park",
+"name": "Tamana InTech Park and UTT main campus, Wallerfield",
+"short": "Tamana InTech Park and UTT",
+"cat": "industry",
+"status": "Under construction",
+"p": 0.5,
+"yr": 3,
+"pts": [
+[
+-61.2347,
+10.606
+]
+],
+"why": "TT$50 million for the university campus in the 2027 programme.",
+"src": [
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf"
+],
+"eff": 0.05,
+"r": 4
+},
+{
+"id": "port_galeota",
+"name": "Galeota port upgrade and Manatee logistics",
+"short": "Galeota port and Manatee base",
+"cat": "energy",
+"status": "Announced",
+"p": 0.5,
+"yr": 2,
+"pts": [
+[
+-60.9887,
+10.1395
+]
+],
+"why": "Port upgrade named in the 2025 blueprint, no funded contract verified. Manatee first gas is due in late 2027.",
+"src": [
+"https://guardian.co.tt/news/pm-unveils-revitalisation-plan-convert-carrera-prison-to-resort-50000-jobs-to-come-6.2.2442946.f5907b763c",
+"https://trinidadexpress.com/business/local/moonilal-manatee-plus-on-track/article_06ea66d0-b905-4fb4-9d26-9eb4fd064ed5.html"
+],
+"eff": 0.05,
+"r": 7
+},
+{
+"id": "port_toco",
+"name": "Toco port and ferry terminal",
+"short": "Toco port",
+"cat": "road",
+"status": "Stalled",
+"p": 0.05,
+"yr": 13,
+"pts": [
+[
+-60.9377,
+10.8368
+]
+],
+"why": "Absent from the 2027 capital programme.",
+"src": [
+"https://www.guardian.co.tt/news/toco-port-project-awaiting-approvals-for-construction-6.2.2225294.4c2fe63804",
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf"
+],
+"eff": 0.15,
+"r": 6
+},
+{
+"id": "urb_invaders",
+"name": "Invaders Bay mixed-use development",
+"short": "Invaders Bay",
+"cat": "urban",
+"status": "Contracted",
+"p": 0.5,
+"yr": 5,
+"pts": [
+[
+-61.5359,
+10.658
+]
+],
+"why": "TT$1.75 billion, named developer, sod turned November 2026. Construction due from mid-2027.",
+"src": [
+"https://trinidadexpress.com/business/local/ttma-wants-local-manufacturers-to-benefit/article_bc5ba372-4baf-4a4c-b39d-2562c0cc392b.html",
+"https://trinidadexpress.com/opinion/columnists/moving-forward-together/article_02c7ec9f-2c30-450b-8aab-27afff06e082.html"
+],
+"eff": 0.07,
+"r": 2.5
+},
+{
+"id": "port_pos",
+"name": "Port of Port of Spain: CARICOM wharf and Port City concept",
+"short": "Port of Spain port city",
+"cat": "urban",
+"status": "Funded",
+"p": 0.25,
+"yr": 8,
+"pts": [
+[
+-61.5114,
+10.6472
+]
+],
+"why": "TT$16.2 million for wharf works; the port city itself is a concept.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+"https://www.ttt.live/?p=126978"
+],
+"eff": 0.05,
+"r": 2.5
+},
+{
+"id": "urb_beetham",
+"name": "Beetham landfill phase-out",
+"short": "Beetham landfill phase-out",
+"cat": "urban",
+"status": "Announced",
+"p": 0.25,
+"yr": 8,
+"pts": [
+[
+-61.4831,
+10.6391
+]
+],
+"why": "The regulator says talks aim to stop dumping within two years. Needs a replacement site.",
+"src": [
+"https://trinidadexpress.com/newsextra/ema-plans-to-relocate-beetham-landfill-in-two-years/article_6cf31c65-81cb-461a-acab-dc5643da22a2.html",
+"https://trinidadexpress.com/opinion/editorials/beetham-landfill-must-change/article_72a767b8-f565-4076-a794-55e214fa5676.html"
+],
+"eff": 0.1,
+"r": 3
+},
+{
+"id": "urb_sando_waterfront",
+"name": "San Fernando Waterfront redevelopment",
+"short": "San Fernando waterfront",
+"cat": "urban",
+"status": "Under construction",
+"p": 0.4,
+"yr": 4,
+"pts": [
+[
+-61.4697,
+10.2813
+]
+],
+"why": "Work resumed in August 2026 after stalling in 2025.",
+"src": [
+"https://trinidadexpress.com/newsextra/work-restarts-on-billion-dollar-san-fernando-waterfront/article_e4274044-6ca1-469c-a333-066ebfbd6dc9.html",
+"https://udecott.com/wp-content/uploads/RFP-FOR-CONSULTANCY-SERVICES-FOR-THE-TRINIDAD-AND-TOBAGO-REVITALISATION-PROGRAMME-ENVIRONMENTAL-AND-GEOTECHNICAL.pdf"
+],
+"eff": 0.06,
+"r": 2
+},
+{
+"id": "urb_tarouba_hotel",
+"name": "Hilton Garden Inn, South Park, Tarouba",
+"short": "Tarouba hotel",
+"cat": "urban",
+"status": "Contracted",
+"p": 0.6,
+"yr": 3,
+"pts": [
+[
+-61.4444,
+10.29
+]
+],
+"why": "Sod turned April 2026, TT$220 million, due 2028.",
+"src": [
+"https://trinidadexpress.com/news/local/an-economic-asset-for-t-t/article_1d1ec89f-c87d-44f2-89d4-e885dc0164b3.html"
+],
+"eff": 0.03,
+"r": 3
+},
+{
+"id": "urb_trincity",
+"name": "Trincity and Piarco retail and logistics growth",
+"short": "Trincity and Piarco retail",
+"cat": "urban",
+"status": "Under construction",
+"p": 0.9,
+"yr": 1,
+"pts": [
+[
+-61.3548,
+10.626
+]
+],
+"why": "Private money, already being built.",
+"src": [
+"https://guardian.co.tt/business/trincity-mall-unveils-restructuring-plan-6.2.2640054.535d14a344",
+"https://guardian.co.tt/business/churchill-roosevelt-highway-attracting-more-commerce-6.2.2645165.44948b4fbb"
+],
+"eff": 0.05,
+"r": 3
+},
+{
+"id": "urb_aranguez",
+"name": "Aranguez highway retail cluster",
+"short": "Aranguez retail strip",
+"cat": "urban",
+"status": "Operational",
+"p": 0.9,
+"yr": -0.5,
+"pts": [
+[
+-61.4458,
+10.6306
+]
+],
+"why": "New private plazas are open on former farmland.",
+"src": [
+"https://trinidadexpress.com/business/local/aranguez-emerging-as-retail-hotspot/article_9f865fe8-05c3-4a71-bcef-dbf37ade06d9.html",
+"https://guardian.co.tt/business/churchill-roosevelt-highway-attracting-more-commerce-6.2.2645165.44948b4fbb"
+],
+"eff": 0.04,
+"r": 2
+},
+{
+"id": "hlt_sgrande",
+"name": "Sangre Grande Hospital (open)",
+"short": "Sangre Grande hospital",
+"cat": "urban",
+"status": "Operational",
+"p": 0.9,
+"yr": -2.7,
+"pts": [
+[
+-61.1319,
+10.5965
+]
+],
+"why": "Opened April 2024.",
+"src": [
+"https://www.ttt.live/?p=104899",
+"https://opm.gov.tt/?p=22002"
+],
+"eff": 0.02,
+"r": 4
+},
+{
+"id": "hou_petit_morne",
+"name": "Petit Morne: 1,176 new lots",
+"short": "Petit Morne lot supply",
+"cat": "supply",
+"status": "Under construction",
+"p": 0.8,
+"yr": 2,
+"pts": [
+[
+-61.4273,
+10.2678
+]
+],
+"why": "State lots under construction. New supply holds nearby prices down.",
+"src": [
+"https://trinidadexpress.com/newsextra/613-former-caroni-workers-to-access-cleared-petit-morne-lands/article_664276db-daf9-42ab-858a-3f9367fca4b7.html",
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf"
+],
+"eff": -0.05,
+"r": 3
+},
+{
+"id": "hou_edinburgh",
+"name": "State housing, Edinburgh and Chaguanas",
+"short": "Chaguanas housing supply",
+"cat": "supply",
+"status": "Announced",
+"p": 0.5,
+"yr": 3,
+"pts": [
+[
+-61.3986,
+10.5106
+]
+],
+"why": "About 600 units planned. The State delivered 393 homes nationally in fiscal 2026.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf",
+"https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf"
+],
+"eff": -0.03,
+"r": 3
+},
+{
+"id": "hou_savonetta",
+"name": "State housing, Couva",
+"short": "Couva housing supply",
+"cat": "supply",
+"status": "Announced",
+"p": 0.5,
+"yr": 3,
+"pts": [
+[
+-61.4719,
+10.388
+]
+],
+"why": "About 920 units planned.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf"
+],
+"eff": -0.03,
+"r": 3
+},
+{
+"id": "hou_arima",
+"name": "State housing, Arima",
+"short": "Arima housing supply",
+"cat": "supply",
+"status": "Announced",
+"p": 0.5,
+"yr": 3,
+"pts": [
+[
+-61.2736,
+10.6128
+]
+],
+"why": "About 1,070 units planned.",
+"src": [
+"https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf"
+],
+"eff": -0.03,
+"r": 3
+}
+],
+"defaults": {
+"infl": 0.021,
+"real": 0.0,
+"fx": 0.02,
+"sN": 0.65,
+"tauN": 8.0,
+"sDrift": 0.005,
+"sI": 0.04,
+"kLoc": 1.2,
+"bond": 0.068,
+"wDev": 1.0,
+"wSca": 1.0,
+"wGap": 0.5,
+"wRisk": 1.0,
+"wCat": 1.0,
+"hlGap": 9.0,
+"tauDev": 8.0,
+"scn": "base"
+},
+"unlock": {
+"years": 3,
+"yield": 0.6,
+"sell": 0.08,
+"infra": 40,
+"soft": 0.15,
+"irr": 0.15,
+"apMult": 1.0,
+"cost": 0.06
+},
+"scenarios": {
+"bear": {
+"name": "Gas drought",
+"d": "Plants stay shut, the TT$ slides 5% a year, state projects stall and land loses 3% a year after inflation.",
+"a": {
+"infl": 0.03,
+"real": -0.03,
+"fx": 0.05
+},
+"pm": {
+"road": 0.4,
+"industry": 0.5,
+"energy": 1,
+"urban": 0.6,
+"supply": 0.6
+}
+},
+"base": {
+"name": "Base",
+"d": "Land keeps pace with inflation nationally, as it did on average from 1971 to 2017.",
+"a": {}
+},
+"bull": {
+"name": "Gas returns",
+"d": "Manatee gas arrives, funded projects finish and land gains 3% a year after inflation, half the pace of 1995 to 2010.",
+"a": {
+"infl": 0.025,
+"real": 0.03,
+"fx": 0.01
+},
+"pm": {
+"road": 1.6,
+"industry": 1.7,
+"energy": 0.8,
+"urban": 1.4,
+"supply": 1
+}
+}
+},
+"relief": [
+-61.96,
+9.9999307717698,
+-60.87997583933785,
+10.88
+],
+"roads": [
+{
+"p": [
+[
+-61.6841,
+10.1757
+],
+[
+-61.682,
+10.1777
+],
+[
+-61.6815,
+10.1739
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6693,
+10.1663
+],
+[
+-61.6715,
+10.1656
+],
+[
+-61.6763,
+10.1669
+],
+[
+-61.6814,
+10.1736
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6683,
+10.1666
+],
+[
+-61.6615,
+10.1682
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6601,
+10.1684
+],
+[
+-61.6591,
+10.1714
+],
+[
+-61.6561,
+10.1769
+],
+[
+-61.6525,
+10.1821
+],
+[
+-61.6467,
+10.1887
+],
+[
+-61.6439,
+10.1915
+],
+[
+-61.6398,
+10.1941
+],
+[
+-61.6375,
+10.195
+],
+[
+-61.6352,
+10.1953
+],
+[
+-61.6285,
+10.1953
+],
+[
+-61.6254,
+10.1965
+],
+[
+-61.6157,
+10.1995
+],
+[
+-61.6127,
+10.2002
+],
+[
+-61.61,
+10.2003
+],
+[
+-61.6074,
+10.2
+],
+[
+-61.6024,
+10.1986
+],
+[
+-61.5637,
+10.1964
+],
+[
+-61.5603,
+10.1957
+],
+[
+-61.5588,
+10.1948
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5604,
+10.1954
+],
+[
+-61.6022,
+10.1984
+],
+[
+-61.6102,
+10.2002
+],
+[
+-61.6285,
+10.1952
+],
+[
+-61.6352,
+10.1951
+],
+[
+-61.6368,
+10.195
+],
+[
+-61.6381,
+10.1946
+],
+[
+-61.6435,
+10.1915
+],
+[
+-61.6524,
+10.1819
+],
+[
+-61.6599,
+10.1684
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6363,
+10.195
+],
+[
+-61.635,
+10.1943
+],
+[
+-61.6397,
+10.1924
+],
+[
+-61.6476,
+10.1818
+],
+[
+-61.6487,
+10.1787
+],
+[
+-61.6479,
+10.1752
+],
+[
+-61.6512,
+10.1719
+],
+[
+-61.6518,
+10.1692
+],
+[
+-61.6571,
+10.1671
+],
+[
+-61.6595,
+10.168
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6278,
+10.2076
+],
+[
+-61.6328,
+10.203
+],
+[
+-61.6323,
+10.1976
+],
+[
+-61.6363,
+10.1953
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6268,
+10.2285
+],
+[
+-61.6288,
+10.2244
+],
+[
+-61.6295,
+10.2176
+],
+[
+-61.6313,
+10.2149
+],
+[
+-61.6278,
+10.2076
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6148,
+10.2404
+],
+[
+-61.6223,
+10.2364
+],
+[
+-61.6224,
+10.2336
+],
+[
+-61.6266,
+10.2294
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6234,
+10.1991
+],
+[
+-61.625,
+10.2062
+],
+[
+-61.6264,
+10.2077
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.6263,
+10.2079
+],
+[
+-61.6249,
+10.2063
+],
+[
+-61.6234,
+10.1996
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5401,
+10.2265
+],
+[
+-61.5437,
+10.226
+],
+[
+-61.5475,
+10.2291
+],
+[
+-61.5516,
+10.2263
+],
+[
+-61.5542,
+10.222
+],
+[
+-61.561,
+10.2188
+],
+[
+-61.5734,
+10.2204
+],
+[
+-61.5767,
+10.2177
+],
+[
+-61.5787,
+10.2199
+],
+[
+-61.5822,
+10.2201
+],
+[
+-61.5844,
+10.2232
+],
+[
+-61.5912,
+10.2245
+],
+[
+-61.5945,
+10.2275
+],
+[
+-61.5973,
+10.2268
+],
+[
+-61.5987,
+10.2295
+],
+[
+-61.6023,
+10.2288
+],
+[
+-61.605,
+10.2337
+],
+[
+-61.6109,
+10.2353
+],
+[
+-61.6139,
+10.2393
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5623,
+10.7182
+],
+[
+-61.562,
+10.7182
+],
+[
+-61.5587,
+10.7181
+],
+[
+-61.5559,
+10.7178
+],
+[
+-61.5534,
+10.7178
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5534,
+10.7178
+],
+[
+-61.559,
+10.7319
+],
+[
+-61.5626,
+10.7313
+],
+[
+-61.5623,
+10.7182
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.554,
+10.7177
+],
+[
+-61.5577,
+10.7178
+],
+[
+-61.5618,
+10.7182
+],
+[
+-61.5623,
+10.7181
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5623,
+10.7181
+],
+[
+-61.56,
+10.7103
+],
+[
+-61.5559,
+10.7051
+],
+[
+-61.5563,
+10.6953
+],
+[
+-61.5529,
+10.6849
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.54,
+10.2264
+],
+[
+-61.5476,
+10.2141
+],
+[
+-61.5571,
+10.2006
+],
+[
+-61.5588,
+10.1948
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.558,
+10.1987
+],
+[
+-61.5572,
+10.2007
+],
+[
+-61.5401,
+10.2265
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.545,
+10.1896
+],
+[
+-61.5522,
+10.1906
+],
+[
+-61.5554,
+10.192
+],
+[
+-61.558,
+10.1939
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5548,
+10.7073
+],
+[
+-61.5554,
+10.709
+],
+[
+-61.5554,
+10.71
+],
+[
+-61.5543,
+10.7169
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5522,
+10.6793
+],
+[
+-61.5529,
+10.681
+],
+[
+-61.5531,
+10.6819
+],
+[
+-61.5524,
+10.6848
+],
+[
+-61.5524,
+10.6856
+],
+[
+-61.5544,
+10.694
+],
+[
+-61.5544,
+10.6988
+],
+[
+-61.553,
+10.7019
+],
+[
+-61.5548,
+10.7073
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.554,
+10.7177
+],
+[
+-61.5553,
+10.7098
+],
+[
+-61.5546,
+10.7072
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5546,
+10.7072
+],
+[
+-61.553,
+10.7018
+],
+[
+-61.5543,
+10.6939
+],
+[
+-61.5527,
+10.6877
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5527,
+10.6877
+],
+[
+-61.5508,
+10.6917
+],
+[
+-61.5519,
+10.6958
+],
+[
+-61.5503,
+10.7015
+],
+[
+-61.5511,
+10.7045
+],
+[
+-61.5492,
+10.7075
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5527,
+10.6877
+],
+[
+-61.5523,
+10.6851
+],
+[
+-61.5529,
+10.6819
+],
+[
+-61.5525,
+10.6801
+],
+[
+-61.5486,
+10.678
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5448,
+10.676
+],
+[
+-61.5504,
+10.6784
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5112,
+10.7074
+],
+[
+-61.5218,
+10.7165
+],
+[
+-61.5255,
+10.7146
+],
+[
+-61.5319,
+10.7169
+],
+[
+-61.5395,
+10.7147
+],
+[
+-61.5387,
+10.7125
+],
+[
+-61.5454,
+10.7098
+],
+[
+-61.5478,
+10.7102
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5215,
+10.658
+],
+[
+-61.5266,
+10.6601
+],
+[
+-61.5305,
+10.6595
+],
+[
+-61.5328,
+10.6598
+],
+[
+-61.5344,
+10.6606
+],
+[
+-61.5354,
+10.6616
+],
+[
+-61.5359,
+10.6627
+],
+[
+-61.5368,
+10.6681
+],
+[
+-61.5448,
+10.676
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5421,
+10.6748
+],
+[
+-61.53,
+10.6709
+],
+[
+-61.5267,
+10.6684
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.542,
+10.6746
+],
+[
+-61.5366,
+10.6679
+],
+[
+-61.5359,
+10.6628
+],
+[
+-61.5344,
+10.6607
+],
+[
+-61.5263,
+10.6602
+],
+[
+-61.5214,
+10.6581
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5268,
+10.6683
+],
+[
+-61.5301,
+10.6709
+],
+[
+-61.542,
+10.6746
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5401,
+10.2265
+],
+[
+-61.5391,
+10.2274
+],
+[
+-61.5383,
+10.2278
+],
+[
+-61.5284,
+10.2314
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5283,
+10.2312
+],
+[
+-61.54,
+10.2264
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5194,
+10.6624
+],
+[
+-61.5262,
+10.6679
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5281,
+10.2315
+],
+[
+-61.5212,
+10.2362
+],
+[
+-61.5138,
+10.2401
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5138,
+10.2401
+],
+[
+-61.528,
+10.2313
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5112,
+10.7074
+],
+[
+-61.513,
+10.6998
+],
+[
+-61.5154,
+10.6989
+],
+[
+-61.5233,
+10.6815
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5233,
+10.6815
+],
+[
+-61.5231,
+10.6798
+],
+[
+-61.5228,
+10.6797
+],
+[
+-61.522,
+10.6798
+],
+[
+-61.5217,
+10.6796
+],
+[
+-61.521,
+10.6758
+],
+[
+-61.519,
+10.6747
+],
+[
+-61.518,
+10.6737
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5185,
+10.6733
+],
+[
+-61.5211,
+10.6758
+],
+[
+-61.5218,
+10.6797
+],
+[
+-61.5228,
+10.6796
+],
+[
+-61.5232,
+10.6797
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5142,
+10.6494
+],
+[
+-61.5215,
+10.658
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5192,
+10.6564
+],
+[
+-61.5168,
+10.6604
+],
+[
+-61.5194,
+10.6624
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5192,
+10.6564
+],
+[
+-61.5144,
+10.6498
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5103,
+10.6643
+],
+[
+-61.5164,
+10.6644
+],
+[
+-61.5164,
+10.6677
+],
+[
+-61.5189,
+10.6682
+],
+[
+-61.5185,
+10.6733
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.518,
+10.6737
+],
+[
+-61.514,
+10.6734
+],
+[
+-61.511,
+10.6713
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5144,
+10.6498
+],
+[
+-61.5055,
+10.6502
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5055,
+10.6498
+],
+[
+-61.514,
+10.6494
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5127,
+10.6483
+],
+[
+-61.5111,
+10.6481
+],
+[
+-61.5036,
+10.6484
+],
+[
+-61.4994,
+10.647
+],
+[
+-61.4975,
+10.6467
+],
+[
+-61.4966,
+10.6466
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4298,
+10.6325
+],
+[
+-61.4387,
+10.6309
+],
+[
+-61.4501,
+10.6316
+],
+[
+-61.4517,
+10.6321
+],
+[
+-61.4641,
+10.6386
+],
+[
+-61.4726,
+10.6442
+],
+[
+-61.5,
+10.6447
+],
+[
+-61.5121,
+10.6478
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4926,
+10.6468
+],
+[
+-61.4955,
+10.6465
+],
+[
+-61.4975,
+10.6466
+],
+[
+-61.4999,
+10.6471
+],
+[
+-61.5038,
+10.6484
+],
+[
+-61.5119,
+10.648
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5119,
+10.648
+],
+[
+-61.4995,
+10.6449
+],
+[
+-61.4726,
+10.6444
+],
+[
+-61.45,
+10.6317
+],
+[
+-61.4387,
+10.6311
+],
+[
+-61.4299,
+10.6327
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4519,
+10.6502
+],
+[
+-61.4512,
+10.6558
+],
+[
+-61.4492,
+10.6593
+],
+[
+-61.451,
+10.668
+],
+[
+-61.449,
+10.6705
+],
+[
+-61.4509,
+10.6763
+],
+[
+-61.4561,
+10.6801
+],
+[
+-61.4586,
+10.6837
+],
+[
+-61.4572,
+10.6989
+],
+[
+-61.468,
+10.7161
+],
+[
+-61.4711,
+10.717
+],
+[
+-61.4748,
+10.7158
+],
+[
+-61.4929,
+10.7158
+],
+[
+-61.4949,
+10.7154
+],
+[
+-61.4941,
+10.7139
+],
+[
+-61.4958,
+10.7165
+],
+[
+-61.4984,
+10.7135
+],
+[
+-61.5062,
+10.7131
+],
+[
+-61.5112,
+10.7074
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5082,
+10.6567
+],
+[
+-61.5089,
+10.6626
+],
+[
+-61.5103,
+10.6643
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5092,
+10.665
+],
+[
+-61.5082,
+10.6567
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4544,
+10.2165
+],
+[
+-61.4528,
+10.2117
+],
+[
+-61.4499,
+10.2095
+],
+[
+-61.4469,
+10.2027
+],
+[
+-61.4503,
+10.186
+],
+[
+-61.4506,
+10.1828
+],
+[
+-61.4492,
+10.1808
+],
+[
+-61.4497,
+10.1748
+],
+[
+-61.4529,
+10.1737
+],
+[
+-61.4588,
+10.1675
+],
+[
+-61.4628,
+10.169
+],
+[
+-61.47,
+10.1641
+],
+[
+-61.474,
+10.1602
+],
+[
+-61.4741,
+10.1541
+],
+[
+-61.4785,
+10.149
+],
+[
+-61.4801,
+10.1504
+],
+[
+-61.484,
+10.149
+],
+[
+-61.488,
+10.1499
+],
+[
+-61.491,
+10.1473
+],
+[
+-61.4964,
+10.1473
+],
+[
+-61.5041,
+10.1442
+],
+[
+-61.5105,
+10.1437
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4979,
+10.2466
+],
+[
+-61.5042,
+10.2454
+],
+[
+-61.5098,
+10.2422
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5098,
+10.2422
+],
+[
+-61.5034,
+10.2459
+],
+[
+-61.4979,
+10.2468
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.5045,
+10.6501
+],
+[
+-61.4966,
+10.6466
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4978,
+10.2468
+],
+[
+-61.4894,
+10.2483
+],
+[
+-61.4796,
+10.2551
+],
+[
+-61.4785,
+10.2557
+],
+[
+-61.4753,
+10.2565
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4753,
+10.2563
+],
+[
+-61.4795,
+10.255
+],
+[
+-61.4893,
+10.2482
+],
+[
+-61.4978,
+10.2467
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.462,
+10.2561
+],
+[
+-61.4624,
+10.2548
+],
+[
+-61.464,
+10.2556
+],
+[
+-61.4664,
+10.2544
+],
+[
+-61.4754,
+10.2542
+],
+[
+-61.4821,
+10.2508
+],
+[
+-61.4828,
+10.2482
+],
+[
+-61.488,
+10.2432
+],
+[
+-61.4955,
+10.2429
+],
+[
+-61.4977,
+10.2453
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4709,
+10.6497
+],
+[
+-61.4885,
+10.6467
+],
+[
+-61.4926,
+10.6468
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.475,
+10.2566
+],
+[
+-61.46,
+10.261
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.46,
+10.2609
+],
+[
+-61.4749,
+10.2564
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4709,
+10.4141
+],
+[
+-61.4735,
+10.3925
+],
+[
+-61.4725,
+10.3844
+],
+[
+-61.4699,
+10.3732
+],
+[
+-61.4684,
+10.372
+],
+[
+-61.4654,
+10.3638
+],
+[
+-61.4647,
+10.3564
+],
+[
+-61.4625,
+10.3495
+],
+[
+-61.4566,
+10.341
+],
+[
+-61.4591,
+10.3291
+],
+[
+-61.4553,
+10.3234
+],
+[
+-61.4534,
+10.3168
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4542,
+10.4219
+],
+[
+-61.4712,
+10.4226
+],
+[
+-61.4708,
+10.4148
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4192,
+10.4165
+],
+[
+-61.4271,
+10.4198
+],
+[
+-61.4317,
+10.4158
+],
+[
+-61.4446,
+10.4143
+],
+[
+-61.4569,
+10.4162
+],
+[
+-61.4635,
+10.4143
+],
+[
+-61.4658,
+10.4145
+],
+[
+-61.4685,
+10.4145
+],
+[
+-61.4698,
+10.4146
+],
+[
+-61.4704,
+10.4146
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4519,
+10.6502
+],
+[
+-61.4692,
+10.6498
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4697,
+10.2722
+],
+[
+-61.4716,
+10.2786
+],
+[
+-61.4696,
+10.2811
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4696,
+10.2719
+],
+[
+-61.4687,
+10.2686
+],
+[
+-61.468,
+10.2677
+],
+[
+-61.4672,
+10.2672
+],
+[
+-61.4641,
+10.2664
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.464,
+10.2666
+],
+[
+-61.4674,
+10.2675
+],
+[
+-61.4682,
+10.2681
+],
+[
+-61.4687,
+10.2692
+],
+[
+-61.4684,
+10.2723
+],
+[
+-61.4676,
+10.2743
+],
+[
+-61.4672,
+10.2788
+],
+[
+-61.4668,
+10.2803
+],
+[
+-61.4676,
+10.2833
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4676,
+10.2833
+],
+[
+-61.4667,
+10.2803
+],
+[
+-61.4674,
+10.2745
+],
+[
+-61.4686,
+10.2693
+],
+[
+-61.4675,
+10.2676
+],
+[
+-61.4639,
+10.2667
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4576,
+10.2639
+],
+[
+-61.4639,
+10.2666
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4638,
+10.2667
+],
+[
+-61.4575,
+10.264
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.462,
+10.2561
+],
+[
+-61.4609,
+10.2496
+],
+[
+-61.4571,
+10.2484
+],
+[
+-61.4561,
+10.2453
+],
+[
+-61.4535,
+10.2433
+],
+[
+-61.4548,
+10.2411
+],
+[
+-61.4528,
+10.2342
+],
+[
+-61.4532,
+10.2314
+],
+[
+-61.4551,
+10.2297
+],
+[
+-61.4537,
+10.2257
+],
+[
+-61.4549,
+10.219
+],
+[
+-61.4571,
+10.2178
+],
+[
+-61.4562,
+10.2175
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4596,
+10.208
+],
+[
+-61.458,
+10.2122
+],
+[
+-61.4553,
+10.2173
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4551,
+10.2172
+],
+[
+-61.4594,
+10.208
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4581,
+10.2611
+],
+[
+-61.4555,
+10.2596
+],
+[
+-61.4546,
+10.2609
+],
+[
+-61.4485,
+10.2622
+],
+[
+-61.4451,
+10.2578
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4575,
+10.264
+],
+[
+-61.4568,
+10.2655
+],
+[
+-61.4565,
+10.2683
+],
+[
+-61.4558,
+10.2702
+],
+[
+-61.4488,
+10.2772
+],
+[
+-61.4478,
+10.2799
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4475,
+10.2799
+],
+[
+-61.4488,
+10.2772
+],
+[
+-61.4557,
+10.2701
+],
+[
+-61.4566,
+10.2656
+],
+[
+-61.4574,
+10.2639
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4568,
+10.2636
+],
+[
+-61.4507,
+10.2631
+],
+[
+-61.4481,
+10.2637
+],
+[
+-61.4446,
+10.2617
+],
+[
+-61.4451,
+10.2578
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4552,
+10.2173
+],
+[
+-61.4489,
+10.2276
+],
+[
+-61.4441,
+10.2456
+],
+[
+-61.4404,
+10.2529
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4542,
+10.4219
+],
+[
+-61.4531,
+10.437
+],
+[
+-61.4505,
+10.4432
+],
+[
+-61.4162,
+10.4675
+],
+[
+-61.4082,
+10.482
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4542,
+10.4219
+],
+[
+-61.4463,
+10.4213
+],
+[
+-61.4441,
+10.4193
+],
+[
+-61.4236,
+10.4214
+],
+[
+-61.4203,
+10.421
+],
+[
+-61.4173,
+10.4183
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4402,
+10.2529
+],
+[
+-61.4439,
+10.2456
+],
+[
+-61.4486,
+10.2276
+],
+[
+-61.4551,
+10.2172
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4519,
+10.6502
+],
+[
+-61.4481,
+10.6501
+],
+[
+-61.4404,
+10.6513
+],
+[
+-61.4272,
+10.6502
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4494,
+10.3025
+],
+[
+-61.4522,
+10.3082
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4489,
+10.3013
+],
+[
+-61.446,
+10.2916
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4478,
+10.2804
+],
+[
+-61.4477,
+10.2809
+],
+[
+-61.4479,
+10.2827
+],
+[
+-61.4479,
+10.2838
+],
+[
+-61.4459,
+10.2909
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4457,
+10.2908
+],
+[
+-61.4478,
+10.2837
+],
+[
+-61.4475,
+10.2804
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4471,
+10.2802
+],
+[
+-61.4433,
+10.2807
+],
+[
+-61.4398,
+10.2766
+],
+[
+-61.4365,
+10.2783
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4404,
+10.253
+],
+[
+-61.4365,
+10.2783
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4364,
+10.2783
+],
+[
+-61.4402,
+10.253
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4379,
+10.29
+],
+[
+-61.4341,
+10.2972
+],
+[
+-61.4328,
+10.3115
+],
+[
+-61.4304,
+10.3188
+],
+[
+-61.4322,
+10.344
+],
+[
+-61.4323,
+10.3494
+],
+[
+-61.4319,
+10.3547
+],
+[
+-61.4314,
+10.3563
+],
+[
+-61.4299,
+10.3589
+],
+[
+-61.4206,
+10.3698
+],
+[
+-61.4203,
+10.3758
+],
+[
+-61.4163,
+10.3934
+],
+[
+-61.417,
+10.4147
+],
+[
+-61.4131,
+10.4289
+],
+[
+-61.4103,
+10.4631
+],
+[
+-61.405,
+10.4734
+],
+[
+-61.4053,
+10.4826
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4365,
+10.2783
+],
+[
+-61.4387,
+10.2831
+],
+[
+-61.4391,
+10.2847
+],
+[
+-61.4389,
+10.2875
+],
+[
+-61.4379,
+10.29
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4052,
+10.4826
+],
+[
+-61.4048,
+10.4737
+],
+[
+-61.4102,
+10.4625
+],
+[
+-61.4129,
+10.4288
+],
+[
+-61.4169,
+10.4149
+],
+[
+-61.4161,
+10.3932
+],
+[
+-61.4205,
+10.3695
+],
+[
+-61.4299,
+10.3587
+],
+[
+-61.4317,
+10.3547
+],
+[
+-61.4302,
+10.3187
+],
+[
+-61.4327,
+10.3115
+],
+[
+-61.4339,
+10.297
+],
+[
+-61.4377,
+10.29
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4377,
+10.29
+],
+[
+-61.4389,
+10.2845
+],
+[
+-61.4364,
+10.2783
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4377,
+10.29
+],
+[
+-61.4293,
+10.2844
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4293,
+10.2844
+],
+[
+-61.4364,
+10.2783
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4299,
+10.6327
+],
+[
+-61.4314,
+10.6376
+],
+[
+-61.4312,
+10.6413
+],
+[
+-61.4306,
+10.6426
+],
+[
+-61.429,
+10.6439
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4077,
+10.5147
+],
+[
+-61.4243,
+10.6117
+],
+[
+-61.4279,
+10.6219
+],
+[
+-61.4298,
+10.6325
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4298,
+10.6327
+],
+[
+-61.4223,
+10.6341
+],
+[
+-61.4114,
+10.6347
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4288,
+10.6438
+],
+[
+-61.4311,
+10.6409
+],
+[
+-61.4298,
+10.6327
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4114,
+10.6346
+],
+[
+-61.4297,
+10.6326
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4297,
+10.6326
+],
+[
+-61.4277,
+10.6219
+],
+[
+-61.424,
+10.6113
+],
+[
+-61.4076,
+10.5146
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4287,
+10.6442
+],
+[
+-61.4263,
+10.6461
+],
+[
+-61.4257,
+10.6503
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4256,
+10.6503
+],
+[
+-61.4262,
+10.646
+],
+[
+-61.4285,
+10.644
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4293,
+10.2844
+],
+[
+-61.4288,
+10.2845
+],
+[
+-61.4267,
+10.2836
+],
+[
+-61.4237,
+10.286
+],
+[
+-61.4198,
+10.2861
+],
+[
+-61.42,
+10.2902
+],
+[
+-61.4125,
+10.2898
+],
+[
+-61.4065,
+10.2925
+],
+[
+-61.404,
+10.2911
+],
+[
+-61.398,
+10.2917
+],
+[
+-61.3913,
+10.2904
+],
+[
+-61.3903,
+10.2889
+],
+[
+-61.3874,
+10.2886
+],
+[
+-61.3871,
+10.2841
+],
+[
+-61.3828,
+10.282
+],
+[
+-61.3787,
+10.2707
+],
+[
+-61.3768,
+10.2702
+],
+[
+-61.3752,
+10.2719
+],
+[
+-61.3695,
+10.2687
+],
+[
+-61.3623,
+10.2715
+],
+[
+-61.3564,
+10.269
+],
+[
+-61.3503,
+10.2724
+],
+[
+-61.3344,
+10.2736
+],
+[
+-61.3304,
+10.2774
+],
+[
+-61.3275,
+10.2779
+],
+[
+-61.3264,
+10.2806
+],
+[
+-61.3219,
+10.2821
+],
+[
+-61.3212,
+10.2835
+],
+[
+-61.3178,
+10.2831
+],
+[
+-61.3143,
+10.2844
+],
+[
+-61.3109,
+10.2834
+],
+[
+-61.3097,
+10.2808
+],
+[
+-61.3062,
+10.2806
+],
+[
+-61.3033,
+10.2769
+],
+[
+-61.298,
+10.2763
+],
+[
+-61.2946,
+10.274
+],
+[
+-61.2903,
+10.2743
+],
+[
+-61.2882,
+10.2723
+],
+[
+-61.284,
+10.2715
+],
+[
+-61.2752,
+10.2735
+],
+[
+-61.2718,
+10.2763
+],
+[
+-61.2711,
+10.2789
+],
+[
+-61.2643,
+10.2788
+],
+[
+-61.2602,
+10.2748
+],
+[
+-61.2574,
+10.276
+],
+[
+-61.2528,
+10.2748
+],
+[
+-61.2462,
+10.2763
+],
+[
+-61.2433,
+10.28
+],
+[
+-61.2413,
+10.2797
+],
+[
+-61.2364,
+10.2822
+],
+[
+-61.236,
+10.2854
+],
+[
+-61.2382,
+10.2891
+],
+[
+-61.2365,
+10.2914
+],
+[
+-61.2382,
+10.2931
+],
+[
+-61.2382,
+10.2963
+],
+[
+-61.2373,
+10.2981
+],
+[
+-61.2341,
+10.2969
+],
+[
+-61.2335,
+10.2999
+],
+[
+-61.2313,
+10.3011
+],
+[
+-61.225,
+10.299
+],
+[
+-61.2182,
+10.2992
+],
+[
+-61.2154,
+10.3002
+],
+[
+-61.2139,
+10.3038
+],
+[
+-61.2114,
+10.3019
+],
+[
+-61.2066,
+10.3058
+],
+[
+-61.2035,
+10.3039
+],
+[
+-61.1982,
+10.3031
+],
+[
+-61.1933,
+10.3052
+],
+[
+-61.1835,
+10.3063
+],
+[
+-61.1823,
+10.3082
+],
+[
+-61.18,
+10.3086
+],
+[
+-61.1783,
+10.3068
+],
+[
+-61.1739,
+10.3057
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4241,
+10.6505
+],
+[
+-61.4186,
+10.6524
+],
+[
+-61.4131,
+10.652
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4152,
+10.5171
+],
+[
+-61.4144,
+10.5147
+],
+[
+-61.4092,
+10.5124
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4131,
+10.5171
+],
+[
+-61.4092,
+10.5176
+],
+[
+-61.4093,
+10.5148
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4114,
+10.6347
+],
+[
+-61.3828,
+10.6386
+],
+[
+-61.3802,
+10.6384
+],
+[
+-61.3648,
+10.6338
+],
+[
+-61.3631,
+10.6331
+],
+[
+-61.3618,
+10.6319
+],
+[
+-61.3515,
+10.6186
+],
+[
+-61.3437,
+10.6158
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4096,
+10.65
+],
+[
+-61.4114,
+10.6347
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3437,
+10.6157
+],
+[
+-61.3513,
+10.6182
+],
+[
+-61.3631,
+10.6329
+],
+[
+-61.3798,
+10.6382
+],
+[
+-61.4114,
+10.6346
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4105,
+10.6331
+],
+[
+-61.4068,
+10.6295
+],
+[
+-61.4071,
+10.6224
+],
+[
+-61.4054,
+10.617
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4094,
+10.65
+],
+[
+-61.3951,
+10.6448
+],
+[
+-61.3794,
+10.6462
+],
+[
+-61.3683,
+10.6455
+],
+[
+-61.3508,
+10.6401
+],
+[
+-61.341,
+10.6336
+],
+[
+-61.339,
+10.6336
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4081,
+10.4825
+],
+[
+-61.4074,
+10.5069
+],
+[
+-61.4076,
+10.5103
+],
+[
+-61.4092,
+10.5124
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4053,
+10.4826
+],
+[
+-61.4077,
+10.5146
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4076,
+10.5146
+],
+[
+-61.4052,
+10.4826
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.406,
+10.5145
+],
+[
+-61.396,
+10.5139
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.405,
+10.6163
+],
+[
+-61.4039,
+10.6163
+],
+[
+-61.4029,
+10.6159
+],
+[
+-61.397,
+10.6098
+],
+[
+-61.3921,
+10.6077
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3922,
+10.6075
+],
+[
+-61.397,
+10.6097
+],
+[
+-61.4029,
+10.6158
+],
+[
+-61.4049,
+10.6161
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3809,
+10.6034
+],
+[
+-61.38,
+10.5898
+],
+[
+-61.381,
+10.5794
+],
+[
+-61.3733,
+10.5699
+],
+[
+-61.3731,
+10.5518
+],
+[
+-61.3748,
+10.5458
+],
+[
+-61.3792,
+10.5408
+],
+[
+-61.3826,
+10.5285
+],
+[
+-61.3928,
+10.5227
+],
+[
+-61.3959,
+10.5191
+],
+[
+-61.396,
+10.5139
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.396,
+10.5139
+],
+[
+-61.3791,
+10.5135
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3809,
+10.604
+],
+[
+-61.392,
+10.6074
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3918,
+10.6076
+],
+[
+-61.3807,
+10.6043
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3452,
+10.6035
+],
+[
+-61.3466,
+10.5979
+],
+[
+-61.3535,
+10.5979
+],
+[
+-61.3553,
+10.5968
+],
+[
+-61.3548,
+10.5847
+],
+[
+-61.366,
+10.5907
+],
+[
+-61.3687,
+10.5967
+],
+[
+-61.38,
+10.6039
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.1739,
+10.306
+],
+[
+-61.1735,
+10.3085
+],
+[
+-61.1753,
+10.3122
+],
+[
+-61.179,
+10.3139
+],
+[
+-61.1828,
+10.318
+],
+[
+-61.1841,
+10.3176
+],
+[
+-61.1845,
+10.3154
+],
+[
+-61.1885,
+10.3168
+],
+[
+-61.1923,
+10.3217
+],
+[
+-61.1972,
+10.3227
+],
+[
+-61.1971,
+10.326
+],
+[
+-61.1985,
+10.3276
+],
+[
+-61.2031,
+10.3273
+],
+[
+-61.2052,
+10.3227
+],
+[
+-61.2181,
+10.3272
+],
+[
+-61.2193,
+10.3295
+],
+[
+-61.2235,
+10.3281
+],
+[
+-61.2265,
+10.3307
+],
+[
+-61.2336,
+10.3299
+],
+[
+-61.24,
+10.3353
+],
+[
+-61.2432,
+10.3354
+],
+[
+-61.249,
+10.3382
+],
+[
+-61.2519,
+10.3368
+],
+[
+-61.2556,
+10.3414
+],
+[
+-61.2605,
+10.3417
+],
+[
+-61.2629,
+10.3443
+],
+[
+-61.2626,
+10.3478
+],
+[
+-61.2689,
+10.345
+],
+[
+-61.2752,
+10.349
+],
+[
+-61.2753,
+10.3527
+],
+[
+-61.2768,
+10.3551
+],
+[
+-61.2769,
+10.365
+],
+[
+-61.2828,
+10.3681
+],
+[
+-61.2819,
+10.3705
+],
+[
+-61.2838,
+10.3727
+],
+[
+-61.2835,
+10.374
+],
+[
+-61.2891,
+10.3785
+],
+[
+-61.2891,
+10.3843
+],
+[
+-61.2872,
+10.3863
+],
+[
+-61.2887,
+10.3876
+],
+[
+-61.2907,
+10.3883
+],
+[
+-61.2964,
+10.3854
+],
+[
+-61.2966,
+10.3875
+],
+[
+-61.3032,
+10.3912
+],
+[
+-61.3037,
+10.3853
+],
+[
+-61.3149,
+10.3817
+],
+[
+-61.3205,
+10.3822
+],
+[
+-61.3233,
+10.3808
+],
+[
+-61.323,
+10.3866
+],
+[
+-61.325,
+10.3908
+],
+[
+-61.3226,
+10.3968
+],
+[
+-61.3203,
+10.3978
+],
+[
+-61.3209,
+10.402
+],
+[
+-61.3183,
+10.4082
+],
+[
+-61.3252,
+10.4155
+],
+[
+-61.3237,
+10.4174
+],
+[
+-61.3243,
+10.4208
+],
+[
+-61.3231,
+10.4232
+],
+[
+-61.3231,
+10.4254
+],
+[
+-61.3245,
+10.4261
+],
+[
+-61.3226,
+10.4284
+],
+[
+-61.316,
+10.4296
+],
+[
+-61.316,
+10.432
+],
+[
+-61.3204,
+10.4321
+],
+[
+-61.322,
+10.4343
+],
+[
+-61.3203,
+10.4382
+],
+[
+-61.3178,
+10.4384
+],
+[
+-61.3167,
+10.4403
+],
+[
+-61.3161,
+10.4437
+],
+[
+-61.3179,
+10.4493
+],
+[
+-61.3236,
+10.4526
+],
+[
+-61.3274,
+10.462
+],
+[
+-61.3299,
+10.4648
+],
+[
+-61.332,
+10.4742
+],
+[
+-61.3349,
+10.4754
+],
+[
+-61.3386,
+10.4802
+],
+[
+-61.3457,
+10.4809
+],
+[
+-61.351,
+10.4844
+],
+[
+-61.3549,
+10.491
+],
+[
+-61.36,
+10.491
+],
+[
+-61.3664,
+10.4946
+],
+[
+-61.3728,
+10.5034
+],
+[
+-61.3728,
+10.5069
+],
+[
+-61.3785,
+10.5099
+],
+[
+-61.3789,
+10.5134
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.345,
+10.6044
+],
+[
+-61.3437,
+10.6157
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3436,
+10.6156
+],
+[
+-61.3447,
+10.6045
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.227,
+10.6294
+],
+[
+-61.2414,
+10.6292
+],
+[
+-61.2429,
+10.628
+],
+[
+-61.2463,
+10.6223
+],
+[
+-61.2472,
+10.6214
+],
+[
+-61.2488,
+10.6206
+],
+[
+-61.2544,
+10.6197
+],
+[
+-61.2681,
+10.6086
+],
+[
+-61.2697,
+10.6078
+],
+[
+-61.2708,
+10.6076
+],
+[
+-61.2809,
+10.6067
+],
+[
+-61.283,
+10.6069
+],
+[
+-61.3013,
+10.6131
+],
+[
+-61.3172,
+10.6153
+],
+[
+-61.337,
+10.6141
+],
+[
+-61.3387,
+10.6143
+],
+[
+-61.3436,
+10.6156
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.339,
+10.6334
+],
+[
+-61.3396,
+10.6231
+],
+[
+-61.3436,
+10.6163
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.3436,
+10.6158
+],
+[
+-61.3374,
+10.6142
+],
+[
+-61.3174,
+10.6155
+],
+[
+-61.301,
+10.6132
+],
+[
+-61.2827,
+10.607
+],
+[
+-61.2708,
+10.6077
+],
+[
+-61.2545,
+10.6198
+],
+[
+-61.2475,
+10.6213
+],
+[
+-61.2429,
+10.6282
+],
+[
+-61.2415,
+10.6293
+],
+[
+-61.227,
+10.6295
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.339,
+10.6336
+],
+[
+-61.3281,
+10.6342
+],
+[
+-61.3195,
+10.6295
+],
+[
+-61.3065,
+10.6286
+],
+[
+-61.301,
+10.6296
+],
+[
+-61.2974,
+10.6324
+],
+[
+-61.2853,
+10.6374
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2811,
+10.6392
+],
+[
+-61.2819,
+10.6354
+],
+[
+-61.2845,
+10.6356
+],
+[
+-61.2853,
+10.6374
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2817,
+10.6416
+],
+[
+-61.272,
+10.641
+],
+[
+-61.2701,
+10.6423
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2684,
+10.6426
+],
+[
+-61.2441,
+10.6388
+],
+[
+-61.2331,
+10.6401
+],
+[
+-61.2098,
+10.6474
+],
+[
+-61.2025,
+10.6523
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.227,
+10.6295
+],
+[
+-61.2196,
+10.6297
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2196,
+10.6296
+],
+[
+-61.2266,
+10.6294
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2266,
+10.6294
+],
+[
+-61.2265,
+10.6292
+],
+[
+-61.2254,
+10.6101
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2258,
+10.6104
+],
+[
+-61.2263,
+10.611
+],
+[
+-61.2265,
+10.6258
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2258,
+10.6104
+],
+[
+-61.2265,
+10.6258
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.1498,
+10.5937
+],
+[
+-61.1529,
+10.5916
+],
+[
+-61.1661,
+10.5919
+],
+[
+-61.1923,
+10.5892
+],
+[
+-61.1956,
+10.5895
+],
+[
+-61.2078,
+10.5921
+],
+[
+-61.2245,
+10.592
+],
+[
+-61.226,
+10.593
+],
+[
+-61.2258,
+10.6104
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2254,
+10.6101
+],
+[
+-61.2256,
+10.593
+],
+[
+-61.2243,
+10.5923
+],
+[
+-61.2077,
+10.5923
+],
+[
+-61.1923,
+10.5894
+],
+[
+-61.1663,
+10.5921
+],
+[
+-61.153,
+10.5921
+],
+[
+-61.1503,
+10.594
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2068,
+10.5922
+],
+[
+-61.2091,
+10.5932
+],
+[
+-61.2101,
+10.5985
+],
+[
+-61.2123,
+10.6006
+],
+[
+-61.2111,
+10.6099
+],
+[
+-61.2254,
+10.6101
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2194,
+10.6299
+],
+[
+-61.2195,
+10.6419
+],
+[
+-61.2102,
+10.642
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2086,
+10.6423
+],
+[
+-61.1968,
+10.6466
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.2019,
+10.6522
+],
+[
+-61.1966,
+10.6473
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.196,
+10.6463
+],
+[
+-61.1706,
+10.6059
+],
+[
+-61.1503,
+10.594
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.1281,
+10.5858
+],
+[
+-61.124,
+10.5821
+],
+[
+-61.1213,
+10.5759
+],
+[
+-61.1176,
+10.5754
+],
+[
+-61.1135,
+10.571
+],
+[
+-61.1069,
+10.5684
+],
+[
+-61.1042,
+10.564
+],
+[
+-61.0982,
+10.5621
+],
+[
+-61.0921,
+10.5528
+],
+[
+-61.072,
+10.5388
+],
+[
+-61.0729,
+10.5352
+],
+[
+-61.0667,
+10.5266
+],
+[
+-61.0611,
+10.5259
+],
+[
+-61.0572,
+10.524
+],
+[
+-61.0573,
+10.5228
+],
+[
+-61.0511,
+10.5208
+],
+[
+-61.0496,
+10.5162
+],
+[
+-61.0482,
+10.5161
+],
+[
+-61.0461,
+10.5113
+],
+[
+-61.0435,
+10.5093
+],
+[
+-61.0447,
+10.502
+],
+[
+-61.0411,
+10.4662
+],
+[
+-61.0373,
+10.4481
+],
+[
+-61.0253,
+10.4085
+],
+[
+-61.027,
+10.4072
+],
+[
+-61.0265,
+10.4042
+],
+[
+-61.0237,
+10.3953
+],
+[
+-61.0194,
+10.3906
+],
+[
+-61.014,
+10.3754
+],
+[
+-61.0016,
+10.3481
+],
+[
+-60.9944,
+10.3395
+],
+[
+-60.9944,
+10.337
+],
+[
+-61.0011,
+10.3349
+],
+[
+-61.0022,
+10.3329
+],
+[
+-60.9986,
+10.3256
+],
+[
+-60.9957,
+10.3238
+],
+[
+-61.0017,
+10.3104
+],
+[
+-61.0056,
+10.2949
+],
+[
+-61.0094,
+10.2964
+],
+[
+-61.0105,
+10.2982
+],
+[
+-61.0126,
+10.2965
+],
+[
+-61.0181,
+10.2988
+],
+[
+-61.0248,
+10.3091
+],
+[
+-61.041,
+10.3111
+],
+[
+-61.0527,
+10.3087
+],
+[
+-61.0599,
+10.3087
+],
+[
+-61.0636,
+10.311
+],
+[
+-61.0733,
+10.3098
+],
+[
+-61.078,
+10.3125
+],
+[
+-61.0838,
+10.3082
+],
+[
+-61.0869,
+10.3074
+],
+[
+-61.0916,
+10.3078
+],
+[
+-61.0961,
+10.3112
+],
+[
+-61.1019,
+10.3113
+],
+[
+-61.1095,
+10.3044
+],
+[
+-61.1122,
+10.3038
+],
+[
+-61.1324,
+10.3168
+],
+[
+-61.1367,
+10.3143
+],
+[
+-61.1394,
+10.3147
+],
+[
+-61.1401,
+10.313
+],
+[
+-61.1446,
+10.31
+],
+[
+-61.1515,
+10.3073
+],
+[
+-61.1559,
+10.3101
+],
+[
+-61.1571,
+10.3074
+],
+[
+-61.1609,
+10.3044
+],
+[
+-61.1634,
+10.3046
+],
+[
+-61.165,
+10.3063
+],
+[
+-61.1738,
+10.3058
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.1503,
+10.594
+],
+[
+-61.1368,
+10.6088
+],
+[
+-61.1315,
+10.6126
+],
+[
+-61.1202,
+10.6125
+],
+[
+-61.1064,
+10.6067
+],
+[
+-61.1002,
+10.5967
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.1007,
+10.5964
+],
+[
+-61.1069,
+10.6064
+],
+[
+-61.1203,
+10.6119
+],
+[
+-61.1313,
+10.6119
+],
+[
+-61.1362,
+10.6083
+],
+[
+-61.1498,
+10.5937
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.1498,
+10.5937
+],
+[
+-61.141,
+10.5863
+],
+[
+-61.1312,
+10.5859
+]
+],
+"c": 0
+},
+{
+"p": [
+[
+-61.4594,
+10.208
+],
+[
+-61.4626,
+10.1936
+],
+[
+-61.4756,
+10.1819
+],
+[
+-61.4936,
+10.1754
+],
+[
+-61.5119,
+10.1734
+],
+[
+-61.5303,
+10.178
+],
+[
+-61.545,
+10.1896
+],
+[
+-61.5603,
+10.1957
+]
+],
+"c": 1
+},
+{
+"p": [
+[
+-61.4378,
+10.29
+],
+[
+-61.4236,
+10.2855
+],
+[
+-61.3945,
+10.2868
+],
+[
+-61.374,
+10.2705
+]
+],
+"c": 1
+},
+{
+"p": [
+[
+-61.374,
+10.2705
+],
+[
+-61.3094,
+10.285
+],
+[
+-61.2377,
+10.3
+],
+[
+-61.2107,
+10.313
+],
+[
+-61.1739,
+10.313
+]
+],
+"c": 1
+},
+{
+"p": [
+[
+-61.1739,
+10.313
+],
+[
+-61.1183,
+10.295
+],
+[
+-61.06,
+10.285
+],
+[
+-61.0121,
+10.2984
+]
+],
+"c": 1
+},
+{
+"p": [
+[
+-61.1631,
+10.592
+],
+[
+-61.1002,
+10.5967
+],
+[
+-61.0635,
+10.5274
+]
+],
+"c": 1
+}
+],
+"labels": [
+{
+"n": "Port of Spain",
+"lon": -61.516,
+"lat": 10.655,
+"s": 17
+},
+{
+"n": "Chaguanas",
+"lon": -61.411,
+"lat": 10.516,
+"s": 15
+},
+{
+"n": "San Fernando",
+"lon": -61.462,
+"lat": 10.281,
+"s": 16
+},
+{
+"n": "Arima",
+"lon": -61.283,
+"lat": 10.637,
+"s": 14
+},
+{
+"n": "Couva",
+"lon": -61.451,
+"lat": 10.421,
+"s": 13
+},
+{
+"n": "Princes Town",
+"lon": -61.381,
+"lat": 10.271,
+"s": 13
+},
+{
+"n": "Point Fortin",
+"lon": -61.683,
+"lat": 10.175,
+"s": 13
+},
+{
+"n": "Sangre Grande",
+"lon": -61.129,
+"lat": 10.587,
+"s": 13
+},
+{
+"n": "Siparia",
+"lon": -61.507,
+"lat": 10.14,
+"s": 13
+},
+{
+"n": "Mayaro",
+"lon": -61.011,
+"lat": 10.299,
+"s": 13
+},
+{
+"n": "Rio Claro",
+"lon": -61.175,
+"lat": 10.305,
+"s": 13
+},
+{
+"n": "Toco",
+"lon": -60.95,
+"lat": 10.83,
+"s": 13
+}
+],
+"start": 0,
+"beta": [
+0.2,
+0.41,
+0.3
+],
+"sizes": {
+"dev": 0.0025,
+"sca": 0.003,
+"risk": 0.001
+}
+}

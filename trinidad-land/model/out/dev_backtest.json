@@ -1,0 +1,146 @@
+{
+ "count|out_of_time": {
+  "spearman": 0.732,
+  "r2": 0.404,
+  "top10_share": 0.422,
+  "n": 14328
+ },
+ "count|space_and_time": {
+  "spearman": 0.735,
+  "r2": 0.506,
+  "top10_share": 0.418,
+  "n": 14328
+ },
+ "count|baseline_momentum": {
+  "spearman": 0.562,
+  "r2": 0.074,
+  "top10_share": 0.397,
+  "n": 14328
+ },
+ "count|baseline_density": {
+  "spearman": 0.745,
+  "r2": 0.203,
+  "top10_share": 0.462,
+  "n": 14328
+ },
+ "count|importance": {
+  "c_nb": 0.409,
+  "c_2k": 0.131,
+  "t_arima": 0.113,
+  "d_coast": 0.073,
+  "n2_shop": 0.052,
+  "t_chag": 0.031,
+  "c": 0.024,
+  "dc_nb": 0.017,
+  "dc_2k": 0.015,
+  "t_sgrande": 0.015
+ },
+ "count|deciles": [
+  0.0804,
+  0.0427,
+  0.0787,
+  0.1617,
+  0.366,
+  0.6966,
+  1.2543,
+  2.3319,
+  3.9548,
+  6.8973
+ ],
+ "pct|out_of_time": {
+  "spearman": 0.388,
+  "r2": 0.122,
+  "top10_share": 0.187,
+  "n": 10380
+ },
+ "pct|space_and_time": {
+  "spearman": 0.364,
+  "r2": 0.1,
+  "top10_share": 0.17,
+  "n": 10380
+ },
+ "pct|baseline_momentum": {
+  "spearman": 0.234,
+  "r2": -0.413,
+  "top10_share": 0.176,
+  "n": 10380
+ },
+ "pct|baseline_density": {
+  "spearman": 0.411,
+  "r2": -80560.726,
+  "top10_share": 0.114,
+  "n": 10380
+ },
+ "pct|importance": {
+  "c_nb": 0.106,
+  "t_chag": 0.104,
+  "c_2k": 0.104,
+  "d_coast": 0.047,
+  "ntl": 0.041,
+  "dc_2k": 0.041,
+  "d_fin": 0.038,
+  "slope": 0.034,
+  "t_ptlisas": 0.034,
+  "dc_nb": 0.033
+ },
+ "pct|deciles": [
+  0.0041,
+  0.0061,
+  0.0079,
+  0.0094,
+  0.011,
+  0.0127,
+  0.0142,
+  0.0145,
+  0.0168,
+  0.0245
+ ],
+ "settled|out_of_time": {
+  "spearman": 0.22,
+  "r2": 0.019,
+  "top10_share": 0.167,
+  "n": 6754
+ },
+ "settled|space_and_time": {
+  "spearman": 0.23,
+  "r2": 0.02,
+  "top10_share": 0.155,
+  "n": 6754
+ },
+ "settled|baseline_momentum": {
+  "spearman": 0.16,
+  "r2": -0.536,
+  "top10_share": 0.156,
+  "n": 6754
+ },
+ "settled|baseline_density": {
+  "spearman": 0.206,
+  "r2": -104982.055,
+  "top10_share": 0.085,
+  "n": 6754
+ },
+ "settled|importance": {
+  "t_chag": 0.124,
+  "c_nb": 0.057,
+  "c_2k": 0.052,
+  "d_coast": 0.049,
+  "d_fin": 0.043,
+  "dc_2k": 0.041,
+  "slope": 0.041,
+  "d_hea": 0.041,
+  "dc_nb": 0.039,
+  "ntl": 0.038
+ },
+ "settled|deciles": [
+  0.0125,
+  0.0118,
+  0.0121,
+  0.0134,
+  0.0146,
+  0.0147,
+  0.0149,
+  0.0156,
+  0.0187,
+  0.0271
+ ]
+}

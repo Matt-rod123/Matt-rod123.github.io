@@ -1,0 +1,3231 @@
+[
+ {
+  "id": "road_sfm_seg1",
+  "name": "San Fernando-Mayaro Highway, segment 1 (Tarouba-Princes Town)",
+  "category": "road",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4378,
+    10.29
+   ],
+   [
+    -61.4236,
+    10.2855
+   ],
+   [
+    -61.3945,
+    10.2868
+   ],
+   [
+    -61.374,
+    10.2705
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "About 11 km. NIDCO invited expressions of interest on 16 Dec 2026 for a PPP or build-operate-lease-transfer deal; EOIs close 4 Feb 2027. Some land at Palmyra and Malgretoute was acquired in 2009. No contract and no FY2027 capital allocation found.",
+  "sources": [
+   {
+    "title": "HIGHWAY BACK ON (Express)",
+    "url": "https://trinidadexpress.com/news/local/highway-back-on/article_b97e9690-d4ce-422f-8cbf-3c76f868c6b4.html",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Would you pay to use new highway? (Express)",
+    "url": "https://trinidadexpress.com/newsextra/would-you-pay-to-use-new-highway/article_096813e6-f53f-4ad8-9c2c-2d1285c77400.html",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Gov't dusts off 2009 San Fernando-Mayaro highway plan (Express)",
+    "url": "https://trinidadexpress.com/newsextra/gov-t-dusts-off-2009-san-fernando-mayaro-highway-plan/article_13a89566-a53e-46aa-8df1-30b20f72a45b.html",
+    "date": "2025-11-08"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Route is an interpolation, not the published alignment. The minister said in Nov 2025 this phase was already out to tender; the Dec 2026 notice is only an EOI. Whole 64 km was put at about TT$5bn in press commentary; no segment cost published. Tolls of at least $15 one way have been floated."
+ },
+ {
+  "id": "road_sfm_seg2",
+  "name": "San Fernando-Mayaro Highway, segment 2 (Princes Town-Rio Claro)",
+  "category": "road",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.374,
+    10.2705
+   ],
+   [
+    -61.3094,
+    10.285
+   ],
+   [
+    -61.2377,
+    10.3
+   ],
+   [
+    -61.2107,
+    10.313
+   ],
+   [
+    -61.1739,
+    10.313
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "About 24 km on a proposed corridor from Poole to east of Ecclesville, north of the Naparima-Mayaro Road. Same December 2026 EOI. Unfunded and at least one procurement stage behind segment 1.",
+  "sources": [
+   {
+    "title": "HIGHWAY BACK ON (Express)",
+    "url": "https://trinidadexpress.com/news/local/highway-back-on/article_b97e9690-d4ce-422f-8cbf-3c76f868c6b4.html",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Gov't dusts off 2009 San Fernando-Mayaro highway plan (Express)",
+    "url": "https://trinidadexpress.com/newsextra/gov-t-dusts-off-2009-san-fernando-mayaro-highway-plan/article_13a89566-a53e-46aa-8df1-30b20f72a45b.html",
+    "date": "2025-11-08"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Alignment hand-placed north of the existing road from the text description only."
+ },
+ {
+  "id": "road_sfm_seg3",
+  "name": "San Fernando-Mayaro Highway, segment 3 (Rio Claro-Mayaro)",
+  "category": "road",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.1739,
+    10.313
+   ],
+   [
+    -61.1183,
+    10.295
+   ],
+   [
+    -61.06,
+    10.285
+   ],
+   [
+    -61.0121,
+    10.2984
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "About 29 km on a corridor south of the existing Naparima-Mayaro Road. Same December 2026 EOI. Longest and thinnest-traffic segment, so the most exposed to PPP bidders declining.",
+  "sources": [
+   {
+    "title": "HIGHWAY BACK ON (Express)",
+    "url": "https://trinidadexpress.com/news/local/highway-back-on/article_b97e9690-d4ce-422f-8cbf-3c76f868c6b4.html",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Gov't dusts off 2009 San Fernando-Mayaro highway plan (Express)",
+    "url": "https://trinidadexpress.com/newsextra/gov-t-dusts-off-2009-san-fernando-mayaro-highway-plan/article_13a89566-a53e-46aa-8df1-30b20f72a45b.html",
+    "date": "2025-11-08"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Alignment hand-placed. The traffic-risk remark is the researcher's judgement."
+ },
+ {
+  "id": "road_pf_golconda_debe",
+  "name": "Point Fortin Highway: Golconda-Debe section",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2015-03",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4404,
+    10.2531
+   ],
+   [
+    -61.4428,
+    10.2477
+   ],
+   [
+    -61.4461,
+    10.2379
+   ],
+   [
+    -61.4506,
+    10.2247
+   ],
+   [
+    -61.4594,
+    10.208
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "First section of the extension, linking San Fernando to Debe. Contract completion was reset to 30 Sep 2014. A March 2015 report says two sections of the highway were already operational.",
+  "sources": [
+   {
+    "title": "NIDCO: Construction saga of the SSHHEP",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2024/03/ConstructionSAGAofSSHHEP-NIDCO.pdf",
+    "date": "2024-03"
+   },
+   {
+    "title": "T&T's highway project reaches halfway mark (Oxford Business Group)",
+    "url": "https://oxfordbusinessgroup.com/articles-interviews/trinidad-and-tobagos-highway-project-reaches-halfway-mark",
+    "date": "2015-03-22"
+   },
+   {
+    "title": "Sir Solomon Hochoy Highway (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sir_Solomon_Hochoy_Highway",
+    "date": null
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Exact opening date not found, so completion_date_actual is null. Wikipedia says work was done in 2013; evidence brackets opening between 2013 and Mar 2015. NIDCO says 9.4 km was open to traffic when OAS was terminated in July 2016."
+ },
+ {
+  "id": "road_pf_southtrunk_2018",
+  "name": "Point Fortin Highway: South Trunk Road widening (Dumfries-Mosquito Creek and Godineau-St Mary's)",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2018-06",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4751,
+    10.2565
+   ],
+   [
+    -61.4826,
+    10.2527
+   ],
+   [
+    -61.4924,
+    10.2478
+   ],
+   [
+    -61.5047,
+    10.2446
+   ],
+   [
+    -61.5287,
+    10.2312
+   ],
+   [
+    -61.5392,
+    10.2266
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": 216.8,
+  "expected_completion": null,
+  "completion_date_actual": "2018-06-08",
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "Packages 2A and 2B widened South Trunk Road at La Romain and South Oropouche. The Works Ministry says these works were practically completed and opened to traffic on 8 June 2018.",
+  "sources": [
+   {
+    "title": "MOWT: Solomon Hochoy Highway Extension project page",
+    "url": "https://www.mowt.gov.tt/Divisions/Highways-Division/Projects/Solomon-Hochoy-Highway-Extension-to-PointFortin",
+    "date": null
+   },
+   {
+    "title": "NIDCO: Construction saga of the SSHHEP",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2024/03/ConstructionSAGAofSSHHEP-NIDCO.pdf",
+    "date": "2024-03"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Cost is the sum of contract values 95.01m (2A) and 121.82m (2B). Geometry follows OSM South Trunk Road; package limits approximate. The ministry page does not name the packages beside the date; matched by description."
+ },
+ {
+  "id": "road_pf_creek",
+  "name": "Point Fortin Highway: Mosquito Creek elevated section",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2026-08",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.5047,
+    10.2446
+   ],
+   [
+    -61.5096,
+    10.2425
+   ],
+   [
+    -61.5141,
+    10.24
+   ],
+   [
+    -61.5218,
+    10.2354
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": 281.0,
+  "expected_completion": null,
+  "completion_date_actual": "2019-10-23",
+  "radius_km": 4,
+  "direction": "mixed",
+  "summary": "Partly opened 23 Oct 2019 to end tidal flooding on the road to the southwest. A portion collapsed in January 2023; repaired and reopened to traffic August 2026. Settlement risk remains the key question.",
+  "sources": [
+   {
+    "title": "Mosquito Creek Elevated Segment Opened (MOWT)",
+    "url": "https://mowt.gov.tt/News-Room/Latest-News-Announcements/Mosquito-Creek-Elevated-Segment-Opened",
+    "date": "2019-10-23"
+   },
+   {
+    "title": "4 years later, Mosquito Creek crack repaired (Express)",
+    "url": "https://trinidadexpress.com/newsextra/4-years-later-mosquito-creek-crack-repaired/article_92625acf-8660-4578-96e5-687550ba26b2.html",
+    "date": "2026-08-12"
+   },
+   {
+    "title": "NIDCO: Construction saga of the SSHHEP",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2024/03/ConstructionSAGAofSSHHEP-NIDCO.pdf",
+    "date": "2024-03"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Cost is the Package 5A contract sum (280.98m). Repair cost was still being finalised in Aug 2026. For a backtest treat 2019-10 as partial opening, 2023-01 as disruption, 2026-08 as restoration."
+ },
+ {
+  "id": "road_pf_mondesir_labrea",
+  "name": "Point Fortin Highway: Mon Desir-Vessigny (La Brea) section",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2023-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.5604,
+    10.1954
+   ],
+   [
+    -61.5691,
+    10.1967
+   ],
+   [
+    -61.5789,
+    10.1972
+   ],
+   [
+    -61.5921,
+    10.1979
+   ],
+   [
+    -61.6024,
+    10.1986
+   ],
+   [
+    -61.6199,
+    10.1982
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2023-09-03",
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Partly opened 3 Sep 2023 between Delhi Road and Southern Main Road, Vessigny; Mon Desir-La Brea opened fully 14 Oct 2023. Businesses along the route reported immediate new trade.",
+  "sources": [
+   {
+    "title": "Partial Opening of the SHHEPF: Delhi Road to SMR, Vessigny (MOWT)",
+    "url": "https://mowt.gov.tt/News-Room/Latest-News-Announcements/MOWT-Delivering-on-our-Mandate!",
+    "date": "2023-09-03"
+   },
+   {
+    "title": "Delays and drama on highway to Point Fortin (Guardian)",
+    "url": "https://guardian.co.tt/opinion/delays-and-drama-on-highway-to-point-fortin-6.2.1826071.191d8c0185",
+    "date": "2023-10-14"
+   },
+   {
+    "title": "New highway opens door of opportunity (Guardian)",
+    "url": "https://www.guardian.co.tt/news/new-highway-opens-door-of-opportunity-6.2.1833049.3d1c37d01d",
+    "date": "2023-10-21"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ministry says 8 km opened in Sept 2023; Newsday said 4 km. Second date for this section: 2023-10-14."
+ },
+ {
+  "id": "road_pf_vance_dunlop",
+  "name": "Point Fortin Highway: Vance River-Dunlop Roundabout section",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2023-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.6364,
+    10.195
+   ],
+   [
+    -61.6476,
+    10.1875
+   ],
+   [
+    -61.6531,
+    10.181
+   ],
+   [
+    -61.6583,
+    10.1727
+   ],
+   [
+    -61.6601,
+    10.1684
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": 258.6,
+  "expected_completion": null,
+  "completion_date_actual": "2023-10-14",
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Final link into Point Fortin, opened 14 Oct 2023 and named Archibald-De Leon Highway. Press reported San Fernando-Point Fortin falling from almost an hour to about 30 minutes.",
+  "sources": [
+   {
+    "title": "Delays and drama on highway to Point Fortin (Guardian)",
+    "url": "https://guardian.co.tt/opinion/delays-and-drama-on-highway-to-point-fortin-6.2.1826071.191d8c0185",
+    "date": "2023-10-14"
+   },
+   {
+    "title": "New highway opens door of opportunity (Guardian)",
+    "url": "https://www.guardian.co.tt/news/new-highway-opens-door-of-opportunity-6.2.1833049.3d1c37d01d",
+    "date": "2023-10-21"
+   },
+   {
+    "title": "NIDCO: Construction saga of the SSHHEP",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2024/03/ConstructionSAGAofSSHHEP-NIDCO.pdf",
+    "date": "2024-03"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Cost is the Package 5D contract sum (258.56m)."
+ },
+ {
+  "id": "road_pf_residual",
+  "name": "Point Fortin Highway: outstanding packages (La Brea and Mon Desir)",
+  "category": "road",
+  "status": "under_construction",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.6199,
+    10.1982
+   ],
+   [
+    -61.6285,
+    10.1952
+   ],
+   [
+    -61.6364,
+    10.195
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "Remaining work: La Brea interchange and Southern Main Road overpass 91% complete, Mon Desir packages 98%, Godineau bridge 99%. $95.5m spent in FY2026 and $60m allocated for FY2027.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "high",
+  "notes": "No completion date is stated in the FY2027 documents read. Line shows the main unfinished gap at the La Brea overpass as tagged in OSM."
+ },
+ {
+  "id": "road_pf_debe_mondesir",
+  "name": "Point Fortin Highway: Debe-Penal-Fyzabad-Mon Desir section",
+  "category": "road",
+  "status": "stalled",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4594,
+    10.208
+   ],
+   [
+    -61.4626,
+    10.1936
+   ],
+   [
+    -61.4756,
+    10.1819
+   ],
+   [
+    -61.4936,
+    10.1754
+   ],
+   [
+    -61.5119,
+    10.1734
+   ],
+   [
+    -61.5303,
+    10.178
+   ],
+   [
+    -61.545,
+    10.1896
+   ],
+   [
+    -61.5603,
+    10.1957
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "The unbuilt inland leg. The FY2027 budget speech called the highway to Fyzabad and San Francique \"abandoned\" by the last government and promised to fix it, but the published capital programme shows no construction allocation.",
+  "sources": [
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "MOWT: Solomon Hochoy Highway Extension project page",
+    "url": "https://www.mowt.gov.tt/Divisions/Highways-Division/Projects/Solomon-Hochoy-Highway-Extension-to-PointFortin",
+    "date": null
+   }
+  ],
+  "confidence": "medium",
+  "notes": "High-upside option: large accessibility gain for Penal and Siparia if revived. Passes the Oropouche flood basin. Geometry from OSM ways tagged under construction, though work has stopped."
+ },
+ {
+  "id": "road_chaguanas_ring",
+  "name": "Chaguanas Ring Road",
+  "category": "road",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4072,
+    10.5322
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "New FY2027 project. $20m allocated for surveys, traffic studies, geotechnical work, environmental assessment and design review. Studies money only; construction is not funded.",
+  "sources": [
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "high",
+  "notes": "No route published, so shown as a point at Chaguanas centre. Total cost and date null for the same reason."
+ },
+ {
+  "id": "road_uwi_connector",
+  "name": "Connector road, Solomon Hochoy Highway to UWI Debe campus",
+  "category": "road",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4506,
+    10.2247
+   ],
+   [
+    -61.4467,
+    10.2212
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "New FY2027 line item with $2.661m to link the highway directly to the UWI South Campus at Debe.",
+  "sources": [
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Alignment not published; drawn as a straight link. Allocation is for FY2027 only, not total cost."
+ },
+ {
+  "id": "road_crh_p1",
+  "name": "Elmina Clarke-Allen Highway (Churchill-Roosevelt extension phase 1, Cumuto-Sangre Grande)",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2025-04",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.2059,
+    10.5919
+   ],
+   [
+    -61.2004,
+    10.5907
+   ],
+   [
+    -61.1912,
+    10.5896
+   ],
+   [
+    -61.1674,
+    10.5918
+   ],
+   [
+    -61.1605,
+    10.5921
+   ],
+   [
+    -61.1446,
+    10.5863
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": 500,
+  "expected_completion": null,
+  "completion_date_actual": "2025-04-24",
+  "radius_km": 7,
+  "direction": "positive",
+  "summary": "About 7 km from Cumuto to Guaico, Sangre Grande, at $500m. Opened just before the April 2025 election. An engineer said in May 2025 the Guaico end was a temporary alignment with works unfinished.",
+  "sources": [
+   {
+    "title": "Elmina Clarke-Allen Highway Opens (TTT)",
+    "url": "https://www.ttt.live/?p=105337",
+    "date": "2025-04-25"
+   },
+   {
+    "title": "Cracks near Elmina Clarke-Allen Highway (Guardian)",
+    "url": "https://guardian.co.tt/news/cracks-near-elmina-clarkeallen-highway-engineer-says-work-not-finished-6.2.2316623.7830654d89",
+    "date": "2025-05-25"
+   },
+   {
+    "title": "Complete the Elmina Clarke-Allen Highway (Express letter)",
+    "url": "https://trinidadexpress.com/opinion/letters/complete-the-elmina-clarke-allen-highway/article_41addedb-d9cc-455f-bf3f-8003d8998ffe.html",
+    "date": "2026-04-15"
+   }
+  ],
+  "confidence": "high",
+  "notes": "OSM still tags a separate Wallerfield-Cumuto link as construction, so it may not join the main highway at grade. Not confirmed from an official source."
+ },
+ {
+  "id": "road_crh_manzanilla",
+  "name": "Churchill-Roosevelt Highway extension, Sangre Grande-Manzanilla",
+  "category": "road",
+  "status": "stalled",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.1631,
+    10.592
+   ],
+   [
+    -61.1002,
+    10.5967
+   ],
+   [
+    -61.0635,
+    10.5274
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 7,
+  "direction": "positive",
+  "summary": "The remaining leg to the east coast. It has no line in the FY2027 capital programme or Works Ministry budget guide. The previous ministry had considered upgrading the Eastern Main Road instead.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "Elmina Clarke-Allen Highway (MOWT/PURE)",
+    "url": "https://mowt.gov.tt/Divisions/Programme-For-Upgrading-Roads-Efficiency-(PURE)-Un/Media-Releases/Elmina-Clarke-Allen-Highway",
+    "date": null
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Stalled is inferred from absence in budget documents; no formal cancellation was found. Last leg to Manzanilla is hand-drawn."
+ },
+ {
+  "id": "road_valencia_toco",
+  "name": "Valencia-Toco Road upgrade, phase 1",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2023-05",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.1873,
+    10.6448
+   ],
+   [
+    -61.15,
+    10.653
+   ],
+   [
+    -61.0997,
+    10.6457
+   ],
+   [
+    -61.056,
+    10.6789
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": 196,
+  "expected_completion": null,
+  "completion_date_actual": "2023-05",
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "Upgrade between Valencia and the Toco Road, commissioned around May 2023 and reported as under its $196m projected cost. Retaining-wall and drainage work continued on the Toco Road in 2026.",
+  "sources": [
+   {
+    "title": "Sinanan: Valencia to Toco Road upgrade completed under budget (Newsday)",
+    "url": "https://newsday.co.tt/?p=1018214",
+    "date": "2023-05-26"
+   },
+   {
+    "title": "Valencia to Toco Road Upgrade Project (MOWT)",
+    "url": "https://mowt.gov.tt/News-Room/Latest-News-Announcements/Valencia-to-Toco-Road-Upgrade-Project",
+    "date": null
+   },
+   {
+    "title": "Budget debate, Hansard 19 Oct 2026 (Works Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261019u.pdf",
+    "date": "2026-10-19"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Newsday was read only as a search extract (site unreachable). 196m is the projected cost; final cost not found. Sources conflict on extent: headline says whole upgrade, caption says phase 1. Ministry gives 12.4 km in two phases; phase 2 completion not confirmed."
+ },
+ {
+  "id": "road_curepe",
+  "name": "Curepe Interchange",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2020-06",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4114,
+    10.6347
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": 323.5,
+  "expected_completion": null,
+  "completion_date_actual": "2020-04-29",
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "Overpass at Churchill-Roosevelt Highway and Southern Main Road. Phase 1 opened to traffic 29 April 2020; commissioned 8 June 2020. Built to cut congestion near UWI St Augustine.",
+  "sources": [
+   {
+    "title": "Phase 1 of the Curepe Interchange Project Successfully Completed (MOWT)",
+    "url": "https://mowt.gov.tt/News-Room/Latest-News-Announcements/Phase-1-of-the-Curepe-Interchange-Project-Successf",
+    "date": "2020-04-29"
+   },
+   {
+    "title": "The Curepe Interchange Project Officially Commissioned (MOWT)",
+    "url": "https://mowt.gov.tt/News-Room/Latest-News-Announcements/The-Curepe-Interchange-Project-Officially-Commissi",
+    "date": "2020-06-08"
+   },
+   {
+    "title": "OPM statement on Curepe Interchange (page no longer resolves)",
+    "url": "https://www.opm.gov.tt/?p=17953",
+    "date": "2020-06-08"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Cost is construction 221.7m plus consultancy 17.8m plus land 84m, from the OPM page, which now returns not-found."
+ },
+ {
+  "id": "road_westmoorings",
+  "name": "Diego Martin-Westmoorings Interchange",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2023-12",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.5516,
+    10.6793
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": 185,
+  "expected_completion": null,
+  "completion_date_actual": "2023-12-22",
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Overpass at Western Main Road and Diego Martin Highway, reported at $185m and opened 22 December 2023. Works had started in March 2021.",
+  "sources": [
+   {
+    "title": "PM hails nation-builders as $185m Westmoorings interchange opens (Newsday)",
+    "url": "https://newsday.co.tt/?p=1051699",
+    "date": "2023-12"
+   },
+   {
+    "title": "PM laments public complaints over Diego Martin interchange (Guardian)",
+    "url": "https://www.guardian.co.tt/news/pm-laments-public-complaints-over-diego-martin-interchange-6.2.1883861.268630b3f5",
+    "date": "2023-12-23"
+   },
+   {
+    "title": "The Diego Martin Interchange Project (MOWT)",
+    "url": "https://mowt.gov.tt/Divisions/Highways-Division/Projects/The-Diego-Martin-Interchange-Project",
+    "date": null
+   }
+  ],
+  "confidence": "high",
+  "notes": "Newsday read only as a search extract."
+ },
+ {
+  "id": "road_third_lane",
+  "name": "Solomon Hochoy Highway third lane, Chaguanas-Chase Village",
+  "category": "road",
+  "status": "operational",
+  "status_date": "2025-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4075,
+    10.5143
+   ],
+   [
+    -61.4072,
+    10.5078
+   ],
+   [
+    -61.4068,
+    10.5015
+   ],
+   [
+    -61.4061,
+    10.4932
+   ],
+   [
+    -61.4048,
+    10.4762
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2025-10",
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Highway widened from two to three lanes each way between Chaguanas and Chase Village. The Works Ministry declared the additional lane officially open in early October 2025, with defects work continuing.",
+  "sources": [
+   {
+    "title": "Third lane on Sir Solomon Hochoy Highway officially opens (Guardian)",
+    "url": "https://guardian.co.tt/news/third-lane-on-sir-solomon-hochoy-highway-officially-opens-6.2.2418363.b0a8b605a8",
+    "date": "2025-10-06"
+   }
+  ],
+  "confidence": "high",
+  "notes": "A northbound lane opened earlier in 2025. Contract cost not verified."
+ },
+ {
+  "id": "road_manz_mayaro",
+  "name": "Manzanilla-Mayaro Road reconstruction",
+  "category": "road",
+  "status": "under_construction",
+  "status_date": "2024-07",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.0435,
+    10.509
+   ],
+   [
+    -61.0419,
+    10.4743
+   ],
+   [
+    -61.0343,
+    10.4382
+   ],
+   [
+    -61.0263,
+    10.4071
+   ],
+   [
+    -61.0227,
+    10.3945
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": 118,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "mixed",
+  "summary": "Rebuild of the Nariva coastal road washed out by floods in November 2022. Phase 1 ($63m) completed July 2024; phase 2 (about $55m) then began towards the Nariva bridge. Restores access but shows how fragile the corridor is.",
+  "sources": [
+   {
+    "title": "Phase one of Manzanilla Mayaro Road completed (Guardian)",
+    "url": "https://www.guardian.co.tt/news/phase-one-of-manzanilla-mayaro-road-completed-6.2.2060108.5e650d038c",
+    "date": "2024-07-25"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Cost is phase 1 plus the phase 2 estimate. Phase 1 completion about 2024-07-24 for a backtest. No 2026 status for phase 2 found."
+ },
+ {
+  "id": "road_reserve_redef",
+  "name": "Highway reserve redefinition (Uriah Butler, South Trunk Road, Wrightson Road)",
+  "category": "road",
+  "status": "under_construction",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4134,
+    10.565
+   ],
+   [
+    -61.4193,
+    10.582
+   ],
+   [
+    -61.4228,
+    10.603
+   ],
+   [
+    -61.4256,
+    10.6153
+   ],
+   [
+    -61.4298,
+    10.6326
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 1,
+  "direction": "negative",
+  "summary": "Ministry is re-surveying highway reserves and enforcing against developers who encroach. Raises title and access risk for frontage parcels on Uriah Butler Highway, South Trunk Road (Cipero-Oropouche) and Wrightson Road.",
+  "sources": [
+   {
+    "title": "Budget debate, Hansard 19 Oct 2026 (Works Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261019u.pdf",
+    "date": "2026-10-19"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Only the Uriah Butler stretch (Munroe Road to Churchill-Roosevelt) is drawn. Check boundary surveys on any frontage parcel."
+ },
+ {
+  "id": "port_toco",
+  "name": "Toco port and ferry terminal",
+  "category": "port",
+  "status": "stalled",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -60.9377,
+    10.8368
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 10,
+  "direction": "positive",
+  "summary": "In February 2025 designs were complete but environmental clearance and a tender were outstanding. The project does not appear in the FY2027 capital programme.",
+  "sources": [
+   {
+    "title": "Toco port project awaiting approvals for construction (Guardian)",
+    "url": "https://www.guardian.co.tt/news/toco-port-project-awaiting-approvals-for-construction-6.2.2225294.4c2fe63804",
+    "date": "2025-02-05"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "No 2026 source says it was cancelled; stalled is inferred from absence. Point is Toco village, not the port site."
+ },
+ {
+  "id": "port_pos",
+  "name": "Port of Port of Spain: CARICOM wharf and Port City concept",
+  "category": "port",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.5114,
+    10.6472
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "FY2027 has $16.2m for CARICOM wharf phase III and cranes. Separately, the blueprint proposes a 4-million-TEU port city on 400 acres of reclaimed land, which is only a concept.",
+  "sources": [
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "TT Revitalisation Blueprint launched (TTT)",
+    "url": "https://www.ttt.live/?p=126978",
+    "date": "2025-11-06"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Status refers to the wharf works. Treat Port City as announced only; no developer or financing found."
+ },
+ {
+  "id": "port_piarco",
+  "name": "Piarco Airport runway and apron rehabilitation",
+  "category": "port",
+  "status": "under_construction",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.3362,
+    10.5961
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Runway 10/28 and south apron rehabilitation began in FY2026, with $33m spent across both national airports. The Airports Authority gets $17.4m in FY2027. Maintenance, not capacity expansion.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Total project cost and completion date not found in the document read."
+ },
+ {
+  "id": "port_galeota",
+  "name": "Galeota port upgrade and Manatee logistics",
+  "category": "port",
+  "status": "announced",
+  "status_date": "2025-11",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -60.9887,
+    10.1395
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 8,
+  "direction": "positive",
+  "summary": "Port upgrade named in the November 2025 blueprint alongside the Mayaro highway. Galeota already supports offshore gas; Manatee heavy-haul moves took place in 2026. No funded port contract verified.",
+  "sources": [
+   {
+    "title": "PM unveils revitalisation plan (Guardian)",
+    "url": "https://guardian.co.tt/news/pm-unveils-revitalisation-plan-convert-carrera-prison-to-resort-50000-jobs-to-come-6.2.2442946.f5907b763c",
+    "date": "2025-11-07"
+   },
+   {
+    "title": "Moonilal: Manatee Plus on track (Express)",
+    "url": "https://trinidadexpress.com/business/local/moonilal-manatee-plus-on-track/article_06ea66d0-b905-4fb4-9d26-9eb4fd064ed5.html",
+    "date": "2026-04-14"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "A Newsday report of Cabinet approving contractor negotiations was seen only as a search extract."
+ },
+ {
+  "id": "ind_phoenix_park",
+  "name": "Phoenix Park Industrial Estate",
+  "category": "industrial",
+  "status": "operational",
+  "status_date": "2026-07",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4661,
+    10.3847
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2024-01-10",
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "144-acre estate near Point Lisas built with Chinese finance at US$104m; opened 10 January 2024. Named in July 2026, with Debe, Point Fortin, Dow Village and Factory Road, as a special economic zone location.",
+  "sources": [
+   {
+    "title": "PM opens eTecK's Phoenix Park Industrial Estate (Daily Herald)",
+    "url": "https://thedailyherald.sx/regional/pm-opens-eteck-s-phoenix-park-industrial-estate",
+    "date": "2024-01-10"
+   },
+   {
+    "title": "Opening speech, Minister of Trade",
+    "url": "https://tradeind.gov.tt/quo_storage/2024/01/Jan-10-Opening-of-the-Phoenix-Park-Industrial-Estate-Min-of-Trade-Speech.pdf",
+    "date": "2024-01-10"
+   },
+   {
+    "title": "Trade Ministry: TTSEZA stakeholder session remarks",
+    "url": "https://tradeind.gov.tt/wp-content/uploads/2026/07/30-7-26-TTSEZA-Stakeholder-Session.pdf",
+    "date": "2026-07-30"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Cost published only in US dollars (US$104m), so TT field is null. 2026 occupancy not found. No designation order found for any of the five parks; the only 2026 order found is a single-company zone at Longdenville (Legal Notice 322/2026). Qualifying firms pay 15% corporation tax."
+ },
+ {
+  "id": "ind_factory_road",
+  "name": "Factory Road Industrial Park, Chaguanas",
+  "category": "industrial",
+  "status": "operational",
+  "status_date": "2026-07",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4177,
+    10.512
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "67-acre park with 12 lots, all reported tenanted in 2024 before commissioning. Brydens regional distribution centre takes 24 acres. Named as a special economic zone location in July 2026.",
+  "sources": [
+   {
+    "title": "Trade Minister praises Brydens Group's investment at sod turning",
+    "url": "https://tradeind.gov.tt/trade-minister-praises-brydens-groups-investment-in-local-economy-at-sod-turning/",
+    "date": "2024-01-29"
+   },
+   {
+    "title": "eTecK celebrates 20 years (Trade Ministry)",
+    "url": "https://tradeind.gov.tt/mtis-eteck-celebrates-20-years-of-advancing-industrial-and-socio-economic-development/",
+    "date": "2024-12-07"
+   },
+   {
+    "title": "Trade Ministry: TTSEZA stakeholder session remarks",
+    "url": "https://tradeind.gov.tt/wp-content/uploads/2026/07/30-7-26-TTSEZA-Stakeholder-Session.pdf",
+    "date": "2026-07-30"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Guardian gives 69 acres. Commissioning date and 2026 build-out not verified. Point is on Factory Road, not the park boundary."
+ },
+ {
+  "id": "ind_dow_village",
+  "name": "Dow Village Industrial Estate, California",
+  "category": "industrial",
+  "status": "announced",
+  "status_date": "2026-07",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4681,
+    10.4013
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "147 acres planned by eTecK. Design consultancy was at tender in March 2024. Named by the Trade Minister as a special economic zone location in July 2026.",
+  "sources": [
+   {
+    "title": "eTecK continues diversification efforts (Guardian)",
+    "url": "https://www.guardian.co.tt/business/eteck-continues-diversification-efforts-6.2.1958258.e8f634e729",
+    "date": "2024-03-22"
+   },
+   {
+    "title": "Trade Ministry: TTSEZA stakeholder session remarks",
+    "url": "https://tradeind.gov.tt/wp-content/uploads/2026/07/30-7-26-TTSEZA-Stakeholder-Session.pdf",
+    "date": "2026-07-30"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "No construction contract or budget line found."
+ },
+ {
+  "id": "ind_debe_sez",
+  "name": "Debe special economic zone and AI data centres",
+  "category": "industrial",
+  "status": "announced",
+  "status_date": "2026-08",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4515,
+    10.2107
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Q1 2028 (developer target)",
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "mixed",
+  "summary": "Government signed non-binding MOUs in July 2026 with EY and Hummingbird AI for data centres of 300 MW and 150 MW rising to 500 MW, and points to a Debe zone. Residents object over water, power and noise.",
+  "sources": [
+   {
+    "title": "Govt says AI data centres planned for Debe (Guardian)",
+    "url": "https://guardian.co.tt/news/govt-says-ai-data-centres-planned-for-debe-water-supply-protected-6.2.2624745.e352a855ee",
+    "date": "2026-07-12"
+   },
+   {
+    "title": "Trade Ministry: TTSEZA stakeholder session remarks",
+    "url": "https://tradeind.gov.tt/wp-content/uploads/2026/07/30-7-26-TTSEZA-Stakeholder-Session.pdf",
+    "date": "2026-07-30"
+   },
+   {
+    "title": "The Golconda gamble (Express)",
+    "url": "https://trinidadexpress.com/opinion/columnists/the-golconda-gamble/article_42fa843c-6f30-4906-af60-3cc14181f213.html",
+    "date": "2026-08-23"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Sources conflict on location: minister says Debe, a US embassy statement named Point Lisas. Zone boundary unpublished. Power demand sits awkwardly with the gas shortage."
+ },
+ {
+  "id": "ind_ptl_expansion",
+  "name": "Point Lisas northward expansion (500 acres)",
+  "category": "industrial",
+  "status": "announced",
+  "status_date": "2026-09",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.475,
+    10.413
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "mixed",
+  "summary": "NGC chairman says Government decided to extend the estate by 500 acres to the north to attract new downstream investment. Announced while existing plants are idle for lack of gas.",
+  "sources": [
+   {
+    "title": "Govt plans to expand Pt Lisas by 500 acres (Express)",
+    "url": "https://trinidadexpress.com/business/local/govt-plans-to-expand-pt-lisas-by-500-acres/article_48abbf7f-13a3-45ef-8a27-779456c33fa0.html",
+    "date": "2026-09-23"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Point hand-placed north of the estate. No boundary, acquisition notice or budget line found. State or former Caroni land nearby could be affected."
+ },
+ {
+  "id": "ind_steel",
+  "name": "Point Lisas steel plant restart (ex-ArcelorMittal)",
+  "category": "industrial",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4821,
+    10.3967
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "First production targeted end-2027",
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Budget speech says Pinnacle Steel and Vanadium / Ibis Steel will invest US$250m initially and a further US$750m, creating about 1,000 jobs. No construction start verified.",
+  "sources": [
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Investment stated in US dollars, so TT field is null. Point is the estate centroid."
+ },
+ {
+  "id": "ind_labidco",
+  "name": "LABIDCO, La Brea: divestment and revitalisation",
+  "category": "industrial",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.6348,
+    10.237
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "mixed",
+  "summary": "Government is considering selling the La Brea industrial port estate; residents fear job losses. The yard fabricated offshore structures for the Manatee project, and a La Brea Revitalisation Project is reported as advancing.",
+  "sources": [
+   {
+    "title": "La Brea residents fear job losses if LABIDCO sold (Express)",
+    "url": "https://trinidadexpress.com/newsextra/la-brea-residents-fear-job-losses-if-labidco-sold/article_1fdfacce-bc4a-41df-811c-b5b29b31440c.html",
+    "date": "2026-10-16"
+   },
+   {
+    "title": "Trade Ministry key achievements",
+    "url": "https://tradeind.gov.tt/wp-content/uploads/2026/07/Key-Achievements.pdf",
+    "date": "2026-07"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "No decision had been made as of 16 Oct 2026."
+ },
+ {
+  "id": "ind_moruga",
+  "name": "Moruga Agro-Processing and Light Industrial Park",
+  "category": "industrial",
+  "status": "operational",
+  "status_date": "2024-04",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.3,
+    10.1945
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": 90,
+  "expected_completion": null,
+  "completion_date_actual": "2020-07-15",
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Small eTecK park at Saunders Trace, about $90m, with five factory shells and six land lots. Opened mid-July 2020. An indoor-farming tenant was operating in April 2024.",
+  "sources": [
+   {
+    "title": "T&T's first agro-processing plant opened in Moruga (Trade Ministry)",
+    "url": "https://tradeind.gov.tt/moruga-agro-processing-plant-opened/",
+    "date": "2020-07-15"
+   },
+   {
+    "title": "Gopee-Scoon tours agro-processing facility at eTecK Moruga Park (Guardian)",
+    "url": "https://guardian.co.tt/news/gopeescoon-toursagroprocessingfacility-at-etecks-moruga-park-6.2.1988069.91c6bf4d6e",
+    "date": "2024-04-28"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Sources give 14 or 15 July. No 2025-26 occupancy found."
+ },
+ {
+  "id": "ind_tamana_park",
+  "name": "Tamana InTech Park and UTT main campus, Wallerfield",
+  "category": "industrial",
+  "status": "under_construction",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.2347,
+    10.606
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "State technology park. FY2027 gives $50m to the University of Trinidad and Tobago main campus there; a cell tower is in pre-construction.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Exact campus point not in OSM or Nominatim; hand-placed at Wallerfield. Total cost, completion and 2026 tenancy not found."
+ },
+ {
+  "id": "en_nutrien",
+  "name": "Point Lisas gas-starved plants (Nutrien closure, Methanex idling, Proman cuts)",
+  "category": "energy",
+  "status": "closed",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.484,
+    10.4
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2025-10-23",
+  "radius_km": 8,
+  "direction": "negative",
+  "summary": "Nutrien stopped 23 October 2025 and announced indefinite closure on 5 October 2026 over gas supply. Methanex has idled Titan and Atlas. Proman, the largest tenant, cut staff in September but began a $270m maintenance turnaround in November 2026.",
+  "sources": [
+   {
+    "title": "Nutrien to shut Pt Lisas operations (Express)",
+    "url": "https://trinidadexpress.com/news/local/nutrien-to-shut-pt-lisas-operations/article_145da0da-2065-444f-a591-65b929ad0066.html",
+    "date": "2026-10-06"
+   },
+   {
+    "title": "Talks under way to restart Point Lisas plants (Express)",
+    "url": "https://trinidadexpress.com/business/local/talks-under-way-to-restart-point-lisas-plants/article_5c026345-eeb9-4756-9fec-48094e7781dc.html",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "$270m turnaround at Proman (Express)",
+    "url": "https://trinidadexpress.com/news/local/270m-turnaround-at-proman/article_c90ad832-499a-465d-a949-6a717f21bff0.html",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "Proman to reduce headcount amid gas supply constraints (Express)",
+    "url": "https://trinidadexpress.com/business/local/proman-to-reduce-headcount-amid-gas-supply-constraints/article_d0411694-92eb-4fc6-b0b7-e3eaed249389.html",
+    "date": "2026-09-23"
+   }
+  ],
+  "confidence": "high",
+  "notes": "completion_date_actual holds the Nutrien shutdown date. NGC said in Dec 2026 it is discussing restarts, so indefinite is not necessarily permanent; some trade press says permanent."
+ },
+ {
+  "id": "en_refinery",
+  "name": "Pointe-a-Pierre (Guaracara) refinery restart",
+  "category": "energy",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.44,
+    10.32
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Operator negotiations targeted May 2027",
+  "completion_date_actual": null,
+  "radius_km": 8,
+  "direction": "positive",
+  "summary": "Closed since November 2018. Government opened operator prequalification on 14 December 2026, with responses due 7 January 2027 after ending talks with Oando.",
+  "sources": [
+   {
+    "title": "Guaracara refinery restart advances (OilNOW)",
+    "url": "https://oilnow.gy/regional/guaracara-refinery-restart-advances-as-trinidad-and-tobago-invites-firms-to-prequalify-for-operations",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Government ponders reopening Pointe-a-Pierre refinery (Hydrocarbon Processing)",
+    "url": "https://www.hydrocarbonprocessing.com/news/2026/11/trinidad-and-tobagos-government-ponders-reopening-pointe-a-pierre-refinery/",
+    "date": "2026-11"
+   },
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "For a backtest the closure date is 2018-11. No restart cost or date published."
+ },
+ {
+  "id": "en_manatee",
+  "name": "Shell Manatee gas field (first gas)",
+  "category": "energy",
+  "status": "under_construction",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Late 2027",
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "Platform topside arrived 12 October 2026. First gas due late 2027 at up to 600 million cubic feet a day, the largest near-term addition to output now running at 2.2-2.4 billion against a 4.4 billion peak.",
+  "sources": [
+   {
+    "title": "Shell's Manatee platform arrives in T&T (Express)",
+    "url": "https://trinidadexpress.com/business/local/shell-s-manatee-platform-arrives-in-t-t/article_890604d9-4848-4e8a-aefc-a15c64905ba6.html",
+    "date": "2026-10-19"
+   },
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Offshore. Point Lisas, Mayaro and Point Fortin are the most exposed land markets. Aphrodite (Q2 2027), Ginger (Q1 2027) and Coconut (Q3 2027) are smaller."
+ },
+ {
+  "id": "en_crossborder",
+  "name": "Dragon and Loran-Manatee cross-border gas",
+  "category": "energy",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Dragon: Q4 2027 at earliest (minister, Jan 2026)",
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "Venezuela signed new licences in August 2026 covering Loran and Plataforma Deltana. Dragon still lacked a final investment decision in the sources found, and in October the minister questioned the validity of past agreements.",
+  "sources": [
+   {
+    "title": "Kamla hails Delcy (Express)",
+    "url": "https://trinidadexpress.com/news/local/kamla-hails-delcy/article_df268840-d041-447f-8c6c-515ec2d6bcbb.html",
+    "date": "2026-08-15"
+   },
+   {
+    "title": "Dragon deal not in English (Express)",
+    "url": "https://trinidadexpress.com/news/local/dragon-deal-not-in-english/article_bc50c4ee-edb8-43d5-8234-8db5ca9ac999.html",
+    "date": "2026-10-19"
+   },
+   {
+    "title": "Trinidad eyes late 2027 start for Venezuelan gas field (Argus)",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2781306-trinidad-eyes-late-2027-start-for-venezuelan-gas-field",
+    "date": "2026-01-28"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "A late-2026 investment decision could not be ruled out or confirmed."
+ },
+ {
+  "id": "en_exxon",
+  "name": "ExxonMobil ultra-deepwater block TTUD-1",
+  "category": "energy",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "3D seismic finished in 2026. Government cites up to US$21bn of investment if commercial oil is found. Exploration stage only; no discovery and no well result.",
+  "sources": [
+   {
+    "title": "ExxonMobil completes ultra-deepwater seismic survey (Express)",
+    "url": "https://trinidadexpress.com/business/local/exxonmobil-completes-ultra-deepwater-seismic-survey/article_80807906-2684-4f73-a698-7770685ca160.html",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "A tail scenario for the 10 and 15 year horizons, not a base case."
+ },
+ {
+  "id": "en_brechin_solar",
+  "name": "Brechin Castle solar farm",
+  "category": "energy",
+  "status": "operational",
+  "status_date": "2026-07",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4608,
+    10.4102
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2025-07-17",
+  "radius_km": 3,
+  "direction": "mixed",
+  "summary": "First utility-scale solar plant, first power 17 July 2025. In July 2026 the minister confirmed the power utility was not taking its output because there is no battery backup.",
+  "sources": [
+   {
+    "title": "T&TEC stops taking power from Brechin Castle solar plant (Guardian)",
+    "url": "https://guardian.co.tt/business/ttec-stops-taking-power-from-brechin-castle-solar-plant-6.2.2636324.9a54dfdb08",
+    "date": "2026-07-30"
+   },
+   {
+    "title": "PM: Unfair to future generations (Express)",
+    "url": "https://trinidadexpress.com/news/local/pm-unfair-to-future-generations/article_d396155b-1c78-46eb-a5ec-3ed74080bece.html",
+    "date": "2026-12-17"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Brechin Castle and Orange Grove together are planned at about 112 MW. Current offtake after July 2026 not verified. On 16 Dec 2026 the Prime Minister said RFPs will be issued for five more 100 MW solar farms at unnamed sites."
+ },
+ {
+  "id": "urb_blueprint",
+  "name": "Trinidad Revitalisation Blueprint (programme)",
+  "category": "urban",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "2030 (phase 1), 2035 (phase 2)",
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "129 projects launched November 2025. Drew 965 expressions of interest but missed an August 2026 start and was still in procurement in August and October 2026. The minister says it depends on private money.",
+  "sources": [
+   {
+    "title": "TT Revitalisation Blueprint launched (TTT)",
+    "url": "https://www.ttt.live/?p=126978",
+    "date": "2025-11-06"
+   },
+   {
+    "title": "Revitalisation Blueprint remains in procurement stage (Guardian)",
+    "url": "https://guardian.co.tt/news/revitalisation-blueprint-remains-in-procurement-stage-6.2.2654892.527f9e864b",
+    "date": "2026-08-28"
+   },
+   {
+    "title": "Budget debate, Hansard 19 Oct 2026 (Works Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261019u.pdf",
+    "date": "2026-10-19"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Discount heavily: apart from Invaders Bay and San Fernando waterfront no blueprint project was verified on site."
+ },
+ {
+  "id": "urb_invaders",
+  "name": "Invaders Bay mixed-use development",
+  "category": "urban",
+  "status": "contracted",
+  "status_date": "2026-11",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.5359,
+    10.658
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": 1750,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Mouttet Capital and UDeCOTT turned the sod on 20 November 2026 for a $1.75bn, 590,000 sq ft hotel, office, residential and retail scheme. Phase 1 exceeds $620m; construction is scheduled for the second half of 2027.",
+  "sources": [
+   {
+    "title": "TTMA wants local manufacturers to benefit (Express)",
+    "url": "https://trinidadexpress.com/business/local/ttma-wants-local-manufacturers-to-benefit/article_bc5ba372-4baf-4a4c-b39d-2562c0cc392b.html",
+    "date": "2026-11-24"
+   },
+   {
+    "title": "Moving forward. Together (Express column)",
+    "url": "https://trinidadexpress.com/opinion/columnists/moving-forward-together/article_02c7ec9f-2c30-450b-8aab-27afff06e082.html",
+    "date": "2026-11-23"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Status is contracted, not under construction, because building has not started. The wider 40-acre reclamation, marina and convention centre remain concepts."
+ },
+ {
+  "id": "urb_sando_waterfront",
+  "name": "San Fernando Waterfront redevelopment",
+  "category": "urban",
+  "status": "under_construction",
+  "status_date": "2026-08",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4697,
+    10.2813
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Work resumed in August 2026 after stalling since the 2025 election. Reclamation, fishing facility and parking are done; UDeCOTT has invited development proposals. The previous plan included housing, a marina and a hotel.",
+  "sources": [
+   {
+    "title": "Work restarts on billion-dollar San Fernando Waterfront (Express)",
+    "url": "https://trinidadexpress.com/newsextra/work-restarts-on-billion-dollar-san-fernando-waterfront/article_e4274044-6ca1-469c-a333-066ebfbd6dc9.html",
+    "date": "2026-08-11"
+   },
+   {
+    "title": "UDeCOTT RFP: environmental and geotechnical consultancy, Revitalisation Programme",
+    "url": "https://udecott.com/wp-content/uploads/RFP-FOR-CONSULTANCY-SERVICES-FOR-THE-TRINIDAD-AND-TOBAGO-REVITALISATION-PROGRAMME-ENVIRONMENTAL-AND-GEOTECHNICAL.pdf",
+    "date": "2026-04"
+   }
+  ],
+  "confidence": "high",
+  "notes": "A $6-8bn all-phases figure appeared in Newsday (search extract only), so cost is null. FY2027 allocates $2m for the nearby Vistabella seawall."
+ },
+ {
+  "id": "urb_tarouba_hotel",
+  "name": "Hilton Garden Inn, South Park, Tarouba",
+  "category": "urban",
+  "status": "contracted",
+  "status_date": "2026-04",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4444,
+    10.29
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": 220,
+  "expected_completion": "2028",
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Hotel at South Park, near the cricket academy, due to open in 2028. Sod turned 22 April 2026 at a stated $220m. Strengthens the Tarouba node where the Mayaro highway would start.",
+  "sources": [
+   {
+    "title": "An economic asset for T&T (Express)",
+    "url": "https://trinidadexpress.com/news/local/an-economic-asset-for-t-t/article_1d1ec89f-c87d-44f2-89d4-e885dc0164b3.html",
+    "date": "2026-04-23"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Physical progress after April 2026 not verified. Point is SouthPark Plaza in OSM."
+ },
+ {
+  "id": "urb_chaguanas_city",
+  "name": "Chaguanas city status",
+  "category": "policy",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4072,
+    10.5322
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "Act 24 of 2026 creates the City of Chaguanas. First sections took effect 14 December 2026 so electoral districts can be drawn; the sections that actually establish the city still await a second proclamation.",
+  "sources": [
+   {
+    "title": "EBC to begin work on new city, borough boundaries (Express)",
+    "url": "https://trinidadexpress.com/newsextra/ebc-to-begin-work-on-new-city-borough-boundaries/article_c0d85ab9-970f-4ff0-9697-1040c62b6556.html",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Bill Essentials: Municipal Corporations (Amendment) Bill 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/b2026h18be.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "City status long overdue (Express)",
+    "url": "https://trinidadexpress.com/business/local/city-status-long-overdue/article_f882186d-57e8-4b70-9659-b66ce2df02ee.html",
+    "date": "2026-12-20"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Headlines saying Chaguanas is now a city run ahead of the law. Boundary report due within 90 days. No planning powers or budget uplift found in the bill summary."
+ },
+ {
+  "id": "urb_new_boroughs",
+  "name": "New boroughs: Couva, St Augustine, Barataria, Sangre Grande",
+  "category": "policy",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4587,
+    10.4223
+   ],
+   [
+    -61.4008,
+    10.6464
+   ],
+   [
+    -61.4623,
+    10.6499
+   ],
+   [
+    -61.1319,
+    10.5965
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Four boroughs legislated in November 2026, with existing municipal boundaries still in force until a further proclamation. Signals administrative upgrading of these town centres rather than funded works.",
+  "sources": [
+   {
+    "title": "EBC to begin work on new city, borough boundaries (Express)",
+    "url": "https://trinidadexpress.com/newsextra/ebc-to-begin-work-on-new-city-borough-boundaries/article_c0d85ab9-970f-4ff0-9697-1040c62b6556.html",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Bill Essentials: Municipal Corporations (Amendment) Bill 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/b2026h18be.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "Couva in favour (Express)",
+    "url": "https://trinidadexpress.com/news/local/couva-in-favour/article_c0304a46-90b4-48a2-ac4a-6ff234c293e4.html",
+    "date": "2026-10-10"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Multi-point item: four town centres in the order named. Split if your loader expects one coordinate per point."
+ },
+ {
+  "id": "urb_aranguez",
+  "name": "Aranguez highway retail cluster",
+  "category": "urban",
+  "status": "operational",
+  "status_date": "2026-08",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4458,
+    10.6306
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2026-05",
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "New Icon Plaza and Xtra Plaza have opened along the Churchill-Roosevelt Highway in former farm country. Evidence of organic, privately funded land-use change, not government spending.",
+  "sources": [
+   {
+    "title": "Aranguez emerging as retail hotspot (Express)",
+    "url": "https://trinidadexpress.com/business/local/aranguez-emerging-as-retail-hotspot/article_9f865fe8-05c3-4a71-bcef-dbf37ade06d9.html",
+    "date": "2026-05-06"
+   },
+   {
+    "title": "Churchill Roosevelt Highway attracting more commerce (Guardian)",
+    "url": "https://guardian.co.tt/business/churchill-roosevelt-highway-attracting-more-commerce-6.2.2645165.44948b4fbb",
+    "date": "2026-08-13"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Date is the report calling Icon Plaza newly opened, not an exact opening date."
+ },
+ {
+  "id": "urb_trincity",
+  "name": "Trincity and Piarco retail and logistics growth",
+  "category": "urban",
+  "status": "under_construction",
+  "status_date": "2026-08",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.3548,
+    10.626
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "positive",
+  "summary": "Pennywise Plaza opened in late July 2026, Piarco Plaza is trading, an Xtra Foods plaza is planned and Trincity Mall announced a multi-phase refit. Firms are moving from the Eastern Main Road to highway sites.",
+  "sources": [
+   {
+    "title": "Trincity Mall unveils restructuring plan (Guardian)",
+    "url": "https://guardian.co.tt/business/trincity-mall-unveils-restructuring-plan-6.2.2640054.535d14a344",
+    "date": "2026-08-05"
+   },
+   {
+    "title": "Churchill Roosevelt Highway attracting more commerce (Guardian)",
+    "url": "https://guardian.co.tt/business/churchill-roosevelt-highway-attracting-more-commerce-6.2.2645165.44948b4fbb",
+    "date": "2026-08-13"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Point is Trincity Mall."
+ },
+ {
+  "id": "urb_beetham",
+  "name": "Beetham landfill phase-out",
+  "category": "urban",
+  "status": "announced",
+  "status_date": "2026-08",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4831,
+    10.6391
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": "About 2028 (EMA target)",
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "The environmental regulator says talks are under way to stop dumping at Beetham within two years. Fires in 2026 sent smoke over Port of Spain. Closure would lift a long-standing blight, but needs a replacement site.",
+  "sources": [
+   {
+    "title": "EMA: Plans to relocate Beetham Landfill in two years (Express)",
+    "url": "https://trinidadexpress.com/newsextra/ema-plans-to-relocate-beetham-landfill-in-two-years/article_6cf31c65-81cb-461a-acab-dc5643da22a2.html",
+    "date": "2026-08-13"
+   },
+   {
+    "title": "Beetham Landfill must change (Express editorial)",
+    "url": "https://trinidadexpress.com/opinion/editorials/beetham-landfill-must-change/article_72a767b8-f565-4076-a794-55e214fa5676.html",
+    "date": "2026-09-06"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Until closed it is a continuing negative for Laventille, Barataria and Sea Lots. Forres Park at Claxton Bay (-61.415,10.371) has been raised as the replacement, which would shift the nuisance there; no decision found."
+ },
+ {
+  "id": "urb_golden_grove",
+  "name": "Golden Grove prison lands (270 acres) for housing",
+  "category": "urban",
+  "status": "announced",
+  "status_date": "2025-11",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.3343,
+    10.6194
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "positive",
+  "summary": "Blueprint would move prisoners to Tamana and use Golden Grove for housing. It depends on the Tamana campus being built first; the October 2026 budget was still funding security works at Golden Grove.",
+  "sources": [
+   {
+    "title": "TT Revitalisation Blueprint launched (TTT)",
+    "url": "https://www.ttt.live/?p=126978",
+    "date": "2025-11-06"
+   },
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Ten-year-plus option on well-located State land between Arouca and Piarco."
+ },
+ {
+  "id": "urb_tamana_justice",
+  "name": "Tamana prison and judicial campus (500 acres)",
+  "category": "urban",
+  "status": "announced",
+  "status_date": "2026-04",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.2387,
+    10.6232
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "mixed",
+  "summary": "Proposed consolidation of prisons on 500 acres. A judicial complex at Tamana was included in UDeCOTT's 2026 site-investigation tender. Jobs and roads would help Wallerfield; a prison neighbour may not.",
+  "sources": [
+   {
+    "title": "TT Revitalisation Blueprint launched (TTT)",
+    "url": "https://www.ttt.live/?p=126978",
+    "date": "2025-11-06"
+   },
+   {
+    "title": "PM unveils revitalisation plan (Guardian)",
+    "url": "https://guardian.co.tt/news/pm-unveils-revitalisation-plan-convert-carrera-prison-to-resort-50000-jobs-to-come-6.2.2442946.f5907b763c",
+    "date": "2025-11-07"
+   },
+   {
+    "title": "UDeCOTT RFP: environmental and geotechnical consultancy, Revitalisation Programme",
+    "url": "https://udecott.com/wp-content/uploads/RFP-FOR-CONSULTANCY-SERVICES-FOR-THE-TRINIDAD-AND-TOBAGO-REVITALISATION-PROGRAMME-ENVIRONMENTAL-AND-GEOTECHNICAL.pdf",
+    "date": "2026-04"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Exact site unpublished; Wallerfield centroid used."
+ },
+ {
+  "id": "hou_arima",
+  "name": "HDC housing pipeline, Arima",
+  "category": "housing",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.2736,
+    10.6128
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Within 15 months of Oct 2026 (minister)",
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "mixed",
+  "summary": "About 1,070 single-family units planned: Santa Rosa 1 (179) and 2 (332), La Culebra (334), Carson Yard (163), Malabar (61). Adds amenities and supply together, which can cap nearby lot prices.",
+  "sources": [
+   {
+    "title": "Budget debate, Hansard 16 Oct 2026 (Housing Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf",
+    "date": "2026-10-16"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Largest named HDC cluster. Schedule is a ministerial target; delivery in FY2026 was 393 units nationally."
+ },
+ {
+  "id": "hou_mausica",
+  "name": "HDC housing pipeline, Arouca-Mausica-D'Abadie",
+  "category": "housing",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.309,
+    10.628
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Within 15 months of Oct 2026 (minister)",
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "mixed",
+  "summary": "About 670 units planned: Trestrail Park (118 plus 155), Mausica Estate (148), Pineapple Smith (225) and Bon Air South (20). Trestrail delivered 46 units in FY2026.",
+  "sources": [
+   {
+    "title": "Budget debate, Hansard 16 Oct 2026 (Housing Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf",
+    "date": "2026-10-16"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Cluster point near Mausica Road."
+ },
+ {
+  "id": "hou_edinburgh",
+  "name": "HDC housing pipeline, Edinburgh 500 and Oasis Greens, Chaguanas",
+  "category": "housing",
+  "status": "announced",
+  "status_date": "2026-12",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.3986,
+    10.5106
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Within 15 months of Oct 2026 (minister)",
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "mixed",
+  "summary": "512 units planned at Edinburgh 16th Street and about 86 more at Oasis Greens, after 78 delivered in FY2026. The long-unfinished Edinburgh towers may become government offices.",
+  "sources": [
+   {
+    "title": "Budget debate, Hansard 16 Oct 2026 (Housing Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf",
+    "date": "2026-10-16"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Edinburgh Towers 'would never finish' (Express)",
+    "url": "https://trinidadexpress.com/newsextra/edinburgh-towers-would-never-finish/article_fbd8d70e-cc30-4a9a-8087-2b7e53081284.html",
+    "date": "2026-12-21"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Use of the towers is unconfirmed press reporting."
+ },
+ {
+  "id": "hou_savonetta",
+  "name": "HDC Couva pipeline (Savonetta, Couva North, Lisas Gardens)",
+  "category": "housing",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4719,
+    10.388
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "Within 15 months of Oct 2026 (minister)",
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "mixed",
+  "summary": "About 920 units planned: Savonetta phases 1 and 3 (642), Couva North Exchange (147) and Lisas Gardens (133). They sit beside Point Lisas and Phoenix Park, so demand depends on industrial jobs.",
+  "sources": [
+   {
+    "title": "Budget debate, Hansard 16 Oct 2026 (Housing Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261016u.pdf",
+    "date": "2026-10-16"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Point is Savonetta, the largest site; Exchange is near -61.462,10.431 and Lisas Gardens -61.466,10.418."
+ },
+ {
+  "id": "hou_cypress",
+  "name": "HDC Cypress Ridge / Cypress Hills, Union Hall",
+  "category": "housing",
+  "status": "operational",
+  "status_date": "2026-12",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4469,
+    10.2605
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2026-12-05",
+  "radius_km": 2,
+  "direction": "mixed",
+  "summary": "Forty homeowners received keys on 5 December 2026. The minister put the national waiting list at about 200,000 and expects 2,000 single-family homes handed over by the end of 2027 through private partners.",
+  "sources": [
+   {
+    "title": "Alexander: It's crazy (Express)",
+    "url": "https://trinidadexpress.com/news/local/alexander-it-s-crazy/article_5db9f87c-af28-4ba2-a042-aa9cd4e1bd4a.html",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Source uses both names. The 2,000 figure is lower than the 3,300 given to Parliament in October."
+ },
+ {
+  "id": "hou_petit_morne",
+  "name": "EMBD Petit Morne II and III residential lots, Ste Madeleine",
+  "category": "housing",
+  "status": "under_construction",
+  "status_date": "2026-08",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4273,
+    10.2678
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "mixed",
+  "summary": "273 acres off the M2 Ring Road being cleared since July 2026 for about 1,176 residential lots for former Caroni workers. The biggest single block of new serviced lots found near San Fernando.",
+  "sources": [
+   {
+    "title": "613 former Caroni workers to access cleared Petit Morne lands (Express)",
+    "url": "https://trinidadexpress.com/newsextra/613-former-caroni-workers-to-access-cleared-petit-morne-lands/article_664276db-daf9-42ab-858a-3f9367fca4b7.html",
+    "date": "2026-08-17"
+   },
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Leases, so resale terms matter. Supply may weigh on lot prices short term and deepen the market later."
+ },
+ {
+  "id": "hou_embd_sites",
+  "name": "EMBD Caroni residential lots programme (13 sites)",
+  "category": "housing",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "mixed",
+  "summary": "$50m in FY2027 towards 13 former sugar-land sites yielding about 5,000 residential lots. Over 800 residential leases were distributed in a year. Orange Grove, about 300 ha near Trincity, is being laid out as 271 farm lots instead.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Budget debate, Hansard 19 Oct 2026 (Works Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261019u.pdf",
+    "date": "2026-10-19"
+   },
+   {
+    "title": "250 ex-Caroni workers get leases after decades-long wait (Express)",
+    "url": "https://trinidadexpress.com/newsextra/250-ex-caroni-workers-get-leases-after-decades-long-wait/article_f2ea6154-0662-49db-9584-2077730d9099.html",
+    "date": "2026-01-21"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Site list not published in the documents read. Mostly central and south Trinidad, so weight those areas rather than the island. Orange Grove is near -61.370,10.625; keeping it in farming limits urban supply on the East-West Corridor."
+ },
+ {
+  "id": "hou_land_landless",
+  "name": "Land for the Landless subsidised lots (central and south sites)",
+  "category": "housing",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4068,
+    10.461
+   ],
+   [
+    -61.4296,
+    10.4234
+   ],
+   [
+    -61.3776,
+    10.4041
+   ],
+   [
+    -61.419,
+    10.5189
+   ],
+   [
+    -61.4674,
+    10.2338
+   ],
+   [
+    -61.4396,
+    10.2328
+   ],
+   [
+    -61.4388,
+    10.2502
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 3,
+  "direction": "mixed",
+  "summary": "Subsidised lots on 199-year leases at Arena II, Balmain, La Phillipine II, Woodford Lodge, Hermitage, Picton, Ponderosa and Cedar Hill. Has $20m for FY2027 but spent only about $3m in FY2026 because of procurement delays.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Budget Guide 2027: Ministry of Housing (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_61_MinHousing.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Multi-point item in order: Arena II (Freeport), Balmain, Gran Couva village, Woodford Lodge, Hermitage, Picton, Ponderosa (placed at Golconda Settlement). Cedar Hill not plotted: location ambiguous. Lot counts per site not found."
+ },
+ {
+  "id": "edu_uwi_debe",
+  "name": "UWI South Campus, Debe",
+  "category": "education",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4467,
+    10.2212
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Mostly built but unused for years. Refurbishment is under way with $60m in FY2027. A 2026 opening target was missed and the minister gave no new date in September 2026.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "UWI Debe campus opening still has no timeline (Express)",
+    "url": "https://trinidadexpress.com/newsextra/uwi-debe-campus-opening-still-has-no-timeline/article_4ceda9c8-2973-4ec1-a7bf-c1b5be39cf0d.html",
+    "date": "2026-09-03"
+   },
+   {
+    "title": "Govt pushes ahead with UWI Debe campus repairs (Guardian)",
+    "url": "https://guardian.co.tt/news/govt-pushes-ahead-with-uwi-debe-campus-repairs-6.2.2626487.df74d498ed",
+    "date": "2026-07-15"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Enrolment and programmes for opening not published."
+ },
+ {
+  "id": "hlt_couva",
+  "name": "Couva Children's Hospital",
+  "category": "health",
+  "status": "operational",
+  "status_date": "2026-03",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.4141,
+    10.4053
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2025-11",
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Idle for a decade, then began treating children in November 2025. Services are phased: in March 2026 much equipment and many beds were still unused.",
+  "sources": [
+   {
+    "title": "After a decade lying idle, Couva Children's Hospital poised for full activation (TTT)",
+    "url": "https://www.ttt.live/?p=147081",
+    "date": "2026-03-23"
+   },
+   {
+    "title": "PM: Children will no longer be denied lifesaving care (103FM)",
+    "url": "https://103fm.tt/news/pm-children-will-no-longer-be-denied-lifesaving-care",
+    "date": "2025-12-08"
+   },
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Date is first patient care, not full activation."
+ },
+ {
+  "id": "hlt_arima",
+  "name": "Arima General Hospital",
+  "category": "health",
+  "status": "operational",
+  "status_date": "2022-06",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.2863,
+    10.6351
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2020-06-09",
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "Opened June 2020, used first as a COVID facility, and recommissioned for general public use on 5 June 2022.",
+  "sources": [
+   {
+    "title": "Arima Hospital Recommissioned (TTT)",
+    "url": "https://www.ttt.live/arima-hospital-recommissioned",
+    "date": "2022-06-05"
+   },
+   {
+    "title": "Official opening of the Arima General Hospital (OPM, page no longer resolves)",
+    "url": "https://www.opm.gov.tt/?p=17938",
+    "date": "2020-06-09"
+   }
+  ],
+  "confidence": "high",
+  "notes": "For a backtest the service date for residents is 2022-06. Reported costs range from $1.2bn to $1.6bn, so null."
+ },
+ {
+  "id": "hlt_ptfortin",
+  "name": "Point Fortin Hospital",
+  "category": "health",
+  "status": "operational",
+  "status_date": "2020-07",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.6699,
+    10.168
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2020-07-04",
+  "radius_km": 5,
+  "direction": "positive",
+  "summary": "100-bed hospital opened July 2020, converted to COVID use in 2021 and later returned to normal service.",
+  "sources": [
+   {
+    "title": "Point Fortin hospital added to parallel healthcare system (Guardian)",
+    "url": "https://www.guardian.co.tt/news/point-fortin-hospital-added-to-parallel-healthcare-system-6.2.1331960.5c45393e51",
+    "date": "2021-05-22"
+   },
+   {
+    "title": "OPM opening notice (page no longer resolves)",
+    "url": "https://opm.gov.tt/?p=18078",
+    "date": "2020-07-04"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Exact day comes from the OPM notice date seen in search results. Final cost not verified."
+ },
+ {
+  "id": "hlt_sgrande",
+  "name": "Sangre Grande Hospital Campus",
+  "category": "health",
+  "status": "operational",
+  "status_date": "2025-04",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.1319,
+    10.5965
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2024-04-17",
+  "radius_km": 6,
+  "direction": "positive",
+  "summary": "New 106-bed campus officially opened 17 April 2024 and described as fully operational a year later. With the 2025 highway it anchors Sangre Grande as the northeast service centre.",
+  "sources": [
+   {
+    "title": "PM Tours Sangre Grande Hospital Campus (TTT)",
+    "url": "https://www.ttt.live/?p=104899",
+    "date": "2025-04-17"
+   },
+   {
+    "title": "OPM opening statement (page no longer resolves)",
+    "url": "https://opm.gov.tt/?p=22002",
+    "date": "2024-04-17"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Final cost not verified."
+ },
+ {
+  "id": "pol_property_tax",
+  "name": "Property tax repealed",
+  "category": "policy",
+  "status": "operational",
+  "status_date": "2025-12",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2025-12",
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "Finance Act 14 of 2025 repealed the Property Tax Act. The Valuation of Land Act was amended but not repealed, so the valuation roll machinery survives and a future government could reintroduce a tax.",
+  "sources": [
+   {
+    "title": "Finance Act 2025 (Act 14 of 2025)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2025/12/a2025-14g.pdf",
+    "date": "2025-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Zero holding cost supports land hoarding and prices but removes a disciplining force on idle land."
+ },
+ {
+  "id": "pol_landlord",
+  "name": "Landlord Business Surcharge on rents",
+  "category": "policy",
+  "status": "operational",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": "2026-01-01",
+  "radius_km": 60,
+  "direction": "negative",
+  "summary": "Charge of 2.5% or 3.5% of gross rent from 1 January 2026. 18,678 landlords registered and $85.6m collected by the FY2027 budget. A small drag on rental yields, not on vacant land.",
+  "sources": [
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Finance Act 2025 (Act 14 of 2025)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2025/12/a2025-14g.pdf",
+    "date": "2025-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "pol_foreign",
+  "name": "Foreign Investment Act reform",
+  "category": "policy",
+  "status": "announced",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": "1 January 2027 (proposed)",
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "Budget proposes simpler foreign purchases of land and shares for transactions up to US$100,000, wider CARICOM exemption and ownership disclosure. Legislation was still awaited in the sources found.",
+  "sources": [
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "EY Focus on T&T Budget 2027",
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "The low threshold limits the effect to small parcels. Check Parliament before relying on the 1 January date."
+ },
+ {
+  "id": "pol_stamp",
+  "name": "Stamp duty bands on conveyances",
+  "category": "policy",
+  "status": "operational",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "mixed",
+  "summary": "Vacant land pays more than homes: residential land without a house is taxed from $450,000 and reaches 7% above $850,000, while a home is exempt to $850,000 or $2m for first-time buyers. No change found in the 2026 or 2027 budgets.",
+  "sources": [
+   {
+    "title": "EY Focus on T&T Budget 2027",
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "EY table: house 0% to 850k, 3% to 1.25m, 5% to 1.75m, 7.5% above; first-time owners 0% to 2m, 5% to 2.25m, 7.5% above; land without house 0% to 450k, 2% to 650k, 5% to 850k, 7% above. Confirm with the Board of Inland Revenue."
+ },
+ {
+  "id": "pol_rates",
+  "name": "Interest rates and mortgage pricing",
+  "category": "policy",
+  "status": "operational",
+  "status_date": "2026-09",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "negative",
+  "summary": "Repo rate held at 3.5% since March 2020, including September 2026. New residential mortgage rates still rose from 4.45% in March 2025 to 4.85% in June 2026, and mortgage growth slowed to 5.1%.",
+  "sources": [
+   {
+    "title": "Central Bank mortgage market indicators, June 2026",
+    "url": "https://www.central-bank.org.tt/wp-content/uploads/2026/08/selected-mortgage-market-indicators-jun2026-august-2026.pdf",
+    "date": "2026-08"
+   },
+   {
+    "title": "Central Bank: Jobless rate rises to 5.4% (Express)",
+    "url": "https://trinidadexpress.com/business/local/central-bank-jobless-rate-rises-to-5-4-inflation-0-6/article_6e0694ea-5dc7-48d4-983b-82b0e2b8bc60.html",
+    "date": "2026-09-30"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The December 2026 decision was not yet published when checked. The file also gives a quarterly series back to June 2014, useful for a backtest."
+ },
+ {
+  "id": "pol_planning",
+  "name": "Planning approvals: DevelopTT digitisation",
+  "category": "policy",
+  "status": "funded",
+  "status_date": "2026-10",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "positive",
+  "summary": "Town and Country Planning Division gets FY2027 money for DevelopTT help desks ($1.0m), records digitisation ($3.8m) and municipal planning authorities and mapping ($2.7m). Faster approvals would raise the value of unapproved land.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Could not verify whether the 2014 Planning and Facilitation of Development Act is fully in force. No new national land-use plan or rezoning map was found."
+ },
+ {
+  "id": "risk_crime",
+  "name": "Violent crime and states of emergency",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-12",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "mixed",
+  "summary": "Third state of emergency since December 2024 ended 17 September 2026. Killings fell to 306 by early December 2026 from 336 a year earlier and 563 in 2024. The US lowered its travel advisory on 18 December.",
+  "sources": [
+   {
+    "title": "Murders drop by 8.9% in 2026 (Express)",
+    "url": "https://trinidadexpress.com/news/local/murders-drop-by-8-9-in-2026/article_d9e9dbbb-03d0-4185-81e1-1833c1afdbc5.html",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "US eases T&T travel advisory (Express)",
+    "url": "https://trinidadexpress.com/news/local/us-eases-t-t-travel-advisory/article_8bc0af3d-6c48-456f-b476-18837e3aaba4.html",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Trinidad and Tobago ends state of emergency (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2026/9/17/trinidad-and-tobago-ends-state-of-emergency-amid-pushback-over-mass-arrests",
+    "date": "2026-09-17"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Level is still high; trend is improving. No police-division counts for 2026 found, so no local crime surface can be built from this."
+ },
+ {
+  "id": "risk_maloney",
+  "name": "Maloney Gardens Special Operations Area",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-11",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.3178,
+    10.6222
+   ]
+  ],
+  "coord_quality": "exact",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 2,
+  "direction": "negative",
+  "summary": "First area declared under the new Special Operations Act, November 2026, after gang gunfire. Residents faced movement controls. Near-term stigma for adjoining Arouca and D'Abadie land.",
+  "sources": [
+   {
+    "title": "Getting Maloney's operation right (Express editorial)",
+    "url": "https://trinidadexpress.com/opinion/editorials/getting-maloney-s-operation-right/article_4bee1b59-d6be-4126-bcc1-1f004c7a4018.html",
+    "date": "2026-11-12"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "End date and any extension not verified."
+ },
+ {
+  "id": "risk_venezuela",
+  "name": "US-Venezuela military situation",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-11",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "mixed",
+  "summary": "US forces removed President Maduro in January 2026 with Trinidad openly aligned with Washington. Tension has eased and gas licences followed, but dependence on US permission and Venezuelan politics remains.",
+  "sources": [
+   {
+    "title": "Kamla aligned T&T's foreign policy to Trump. Now what? (Express)",
+    "url": "https://trinidadexpress.com/special-report/kamla-aligned-t-ts-foreign-policy-to-trump-now-what/article_1ce0bb92-4b14-4836-b242-d8a4f8dfbefa.html",
+    "date": "2026-11-06"
+   },
+   {
+    "title": "Kamla now persona grata in Venezuela (Express)",
+    "url": "https://trinidadexpress.com/newsextra/kamla-now-persona-grata-in-venezuela/article_be45f6ea-6ea9-4167-97b2-44a3357127da.html",
+    "date": "2026-09-23"
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "risk_macro",
+  "name": "Weak growth and foreign-exchange shortage",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-12",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "negative",
+  "summary": "Moody's holds the rating at Ba2 but expects output to fall 2.2% in 2026 and 0.2% in 2027, then grow 4.7% in 2028 on new gas. Reserves are about US$4bn.",
+  "sources": [
+   {
+    "title": "Moody's maintains T&T credit rating (Express)",
+    "url": "https://trinidadexpress.com/business/local/moody-s-maintains-t-t-credit-rating/article_4648ce6c-ca7b-4146-9188-69d73d85fdb3.html",
+    "date": "2026-12-11"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Implies a two-year soft patch before a gas-led upturn. Real land prices may lag nominal ones, or the reverse if the currency is adjusted."
+ },
+ {
+  "id": "risk_public_funding",
+  "name": "State unable to pay contractors on time",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-11",
+  "geometry_type": "island",
+  "coords": [
+   [
+    -61.25,
+    10.45
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 60,
+  "direction": "negative",
+  "summary": "Works Ministry capital money is thin: $216.8m for roads and bridges in FY2027, UDeCOTT owes about $1.5bn, and contractors report delayed payments. Expect slippage on every State-funded catalyst here.",
+  "sources": [
+   {
+    "title": "PSIP Trinidad 2027 (FY2027 budget document)",
+    "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/PSIP-TRINIDAD-2027-DIGITAL-FINAL.pdf",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Budget debate, Hansard 19 Oct 2026 (Works Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261019u.pdf",
+    "date": "2026-10-19"
+   },
+   {
+    "title": "...And delayed payments (Express)",
+    "url": "https://trinidadexpress.com/business/local/and-delayed-payments/article_1faaef57-eca1-45fe-8544-471f062c0d90.html",
+    "date": "2026-11-21"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Apply as a delay factor to announced and funded items."
+ },
+ {
+  "id": "risk_flood_caroni",
+  "name": "Caroni basin flooding (Bamboo and lower Caroni plain)",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.4484,
+    10.5841
+   ],
+   [
+    -61.4283,
+    10.6199
+   ],
+   [
+    -61.3976,
+    10.6056
+   ],
+   [
+    -61.36,
+    10.6
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "negative",
+  "summary": "Recurrent riverine flooding along the Caroni River. Redefinition of the river from Uriah Butler Highway to the Gulf was only 20% complete in October 2026, from a $30m national drainage allocation.",
+  "sources": [
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "Budget debate, Hansard 19 Oct 2026 (Works Minister)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261019u.pdf",
+    "date": "2026-10-19"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Line approximates the lower river; flood extent further east (La Horquetta, Arima south) was not sourced here. Use a hydrological flood layer for magnitude."
+ },
+ {
+  "id": "risk_flood_oropouche",
+  "name": "South Oropouche basin flooding (Penal, Debe, Woodland, Barrackpore)",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-06",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.5113,
+    10.2351
+   ],
+   [
+    -61.5004,
+    10.202
+   ],
+   [
+    -61.4644,
+    10.18
+   ],
+   [
+    -61.4527,
+    10.1685
+   ],
+   [
+    -61.3721,
+    10.197
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "negative",
+  "summary": "Flooding hit Barrackpore to San Francique in January 2026, outside the wet season, and Woodland residents were still asking for fixes in June. Directly offsets the campus and highway story for low-lying Debe and Penal.",
+  "sources": [
+   {
+    "title": "Unseasonal floods hit parts of Trinidad (TTWC)",
+    "url": "https://ttweathercenter.com/2026/01/23/unseasonal-floods-hit-parts-of-trinidad/32177/",
+    "date": "2026-01-23"
+   },
+   {
+    "title": "Woodland can't wait: steps to reduce floods (Express letter)",
+    "url": "https://trinidadexpress.com/opinion/letters/woodland-can-t-wait-steps-to-reduce-floods/article_7a5a3454-a920-4d8b-b3a3-0916a5a9b597.html",
+    "date": "2026-06-06"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Elevation separates winners from losers within a few hundred metres here."
+ },
+ {
+  "id": "risk_erosion_sw",
+  "name": "Southwest coastal erosion (Cedros, Icacos, Columbus Bay)",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2019-01",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.8602,
+    10.0928
+   ],
+   [
+    -61.895,
+    10.075
+   ],
+   [
+    -61.914,
+    10.0456
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 2,
+  "direction": "negative",
+  "summary": "Institute of Marine Affairs measured retreat of 1.91 m a year at Columbus Bay in 2011-15 and 150 m at Corral Point from 1994 to 2007. More than an acre has been lost in Cedros.",
+  "sources": [
+   {
+    "title": "Coastal erosion is transforming T&T's landscape (Guardian)",
+    "url": "https://www.guardian.co.tt/news/coastal-erosion-is-transforming-tts-landscape-6.2.766308.c049e1181b",
+    "date": "2019-01-27"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Rates are about a decade old; no 2025-26 measurements found."
+ },
+ {
+  "id": "risk_erosion_east",
+  "name": "East coast erosion (Manzanilla-Mayaro-Guayaguayare)",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-10",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.0435,
+    10.509
+   ],
+   [
+    -61.0343,
+    10.4382
+   ],
+   [
+    -61.0032,
+    10.3539
+   ],
+   [
+    -61.0052,
+    10.2951
+   ],
+   [
+    -61.0046,
+    10.1671
+   ],
+   [
+    -61.0355,
+    10.1468
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 1.5,
+  "direction": "negative",
+  "summary": "Manzanilla was measured at 0.65-1.52 m a year and Guayaguayare at 0.75 m a year in the 2010s. FY2027 gives $3.0m for Mayaro-Guayaguayare shore protection, too little to defend the whole coast.",
+  "sources": [
+   {
+    "title": "Coastal erosion is transforming T&T's landscape (Guardian)",
+    "url": "https://www.guardian.co.tt/news/coastal-erosion-is-transforming-tts-landscape-6.2.766308.c049e1181b",
+    "date": "2019-01-27"
+   },
+   {
+    "title": "Budget Guide 2027: Ministry of Works and Infrastructure (Parliament)",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/BG2027_69_MOWI.pdf",
+    "date": "2026-10"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Apply only to a narrow beachfront strip. The adequacy remark is the researcher's judgement."
+ },
+ {
+  "id": "risk_quarry_ne",
+  "name": "Northeast quarry belt (Valencia, Melajo, Matura, Turure)",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-05",
+  "geometry_type": "point",
+  "coords": [
+   [
+    -61.172,
+    10.645
+   ],
+   [
+    -61.0735,
+    10.6104
+   ],
+   [
+    -61.0465,
+    10.6641
+   ],
+   [
+    -61.1538,
+    10.6103
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 4,
+  "direction": "negative",
+  "summary": "State list shows well over ten sand and gravel licences here, including an 826-hectare National Quarries site at Turure Road. Illegal quarrying with gang links has been reported at Wallerfield, Valencia and Manuel Congo.",
+  "sources": [
+   {
+    "title": "Ministry of Energy: Licensed mining operations as at 22 May 2026",
+    "url": "https://www.energy.gov.tt/wp-content/uploads/2026/05/Mining-and-Processing-Operations_LIcensed_May-23-2026-.pdf",
+    "date": "2026-05-22"
+   },
+   {
+    "title": "CoP warns illegal quarrying fuels gangs and homicides (Guardian)",
+    "url": "https://guardian.co.tt/news/cop-warns-illegal-quarrying-fuels-gangs-and-homicides-6.2.2454115.dc4cff7449",
+    "date": "2025-11-21"
+   },
+   {
+    "title": "TTPS responds to illegal quarrying (TTT)",
+    "url": "https://www.ttt.live/?p=111551",
+    "date": "2025-07-03"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Multi-point item: Valencia (Plantation Road), Melajo, Orosco Road, Turure Road. Many licences run on hold-over letters dated 21 May 2026."
+ },
+ {
+  "id": "risk_water_east",
+  "name": "East coast water shortages",
+  "category": "risk",
+  "status": "operational",
+  "status_date": "2026-07",
+  "geometry_type": "line",
+  "coords": [
+   [
+    -61.0635,
+    10.5274
+   ],
+   [
+    -61.0263,
+    10.4071
+   ],
+   [
+    -61.0081,
+    10.3028
+   ]
+  ],
+  "coord_quality": "approx",
+  "cost_ttd_m": null,
+  "expected_completion": null,
+  "completion_date_actual": null,
+  "radius_km": 6,
+  "direction": "negative",
+  "summary": "Manzanilla villages went about six weeks without piped water in spring 2026. Government proposes desalination plants for Moruga-Tableland and Mayaro, but no contract was found. Limits resort and housing plans on this coast.",
+  "sources": [
+   {
+    "title": "Weeks without water (Express)",
+    "url": "https://trinidadexpress.com/newsextra/weeks-without-water/article_da74a644-8839-4919-be90-911ae11f1e00.html",
+    "date": "2026-05-26"
+   },
+   {
+    "title": "Govt says AI data centres planned for Debe (Guardian)",
+    "url": "https://guardian.co.tt/news/govt-says-ai-data-centres-planned-for-debe-water-supply-protected-6.2.2624745.e352a855ee",
+    "date": "2026-07-12"
+   },
+   {
+    "title": "FY2027 Budget speech, Hansard 12 Oct 2026",
+    "url": "https://www.ttparliament.org/wp-content/uploads/2026/10/hh20261012u.pdf",
+    "date": "2026-10-12"
+   }
+  ],
+  "confidence": "high",
+  "notes": "A signed desalination contract would turn this into a positive catalyst."
+ }
+]

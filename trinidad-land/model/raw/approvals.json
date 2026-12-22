@@ -1,0 +1,722 @@
+[
+ {
+  "topic": "stamp_duty_residential_land",
+  "figure": 0,
+  "unit": "percent",
+  "detail": "Residential land with no dwelling: marginal rate on the slice from TT$0 to TT$450,000. Requires wholly residential use.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_land",
+  "figure": 2,
+  "unit": "percent",
+  "detail": "Residential land with no dwelling: marginal rate on the slice from TT$450,000 to TT$650,000. Requires wholly residential use.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_land",
+  "figure": 5,
+  "unit": "percent",
+  "detail": "Residential land with no dwelling: marginal rate on the slice from TT$650,000 to TT$850,000. Requires wholly residential use.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_land",
+  "figure": 7,
+  "unit": "percent",
+  "detail": "Residential land with no dwelling: marginal rate on the slice from TT$850,000 to any higher price. Requires wholly residential use.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_commercial_or_other_land",
+  "figure": 2,
+  "unit": "percent",
+  "detail": "Commercial, agricultural or other non-residential land: rate where the price is between TT$0 and TT$300,000. On the Act's wording (First Schedule, para. 1) the rate is set by the total price and applies to all of it, unlike the sliced residential scale; EY's October 2026 table shows the same rates.",
+  "date": "2015-12",
+  "source_url": "https://www.finance.gov.tt/wp-content/uploads/2019/07/The-Stamp-Duty-Act.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_commercial_or_other_land",
+  "figure": 5,
+  "unit": "percent",
+  "detail": "Commercial, agricultural or other non-residential land: rate where the price is between TT$300,000 and TT$400,000. On the Act's wording (First Schedule, para. 1) the rate is set by the total price and applies to all of it, unlike the sliced residential scale; EY's October 2026 table shows the same rates.",
+  "date": "2015-12",
+  "source_url": "https://www.finance.gov.tt/wp-content/uploads/2019/07/The-Stamp-Duty-Act.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_commercial_or_other_land",
+  "figure": 7,
+  "unit": "percent",
+  "detail": "Commercial, agricultural or other non-residential land: rate where the price is between TT$400,000 and any higher price. On the Act's wording (First Schedule, para. 1) the rate is set by the total price and applies to all of it, unlike the sliced residential scale; EY's October 2026 table shows the same rates.",
+  "date": "2015-12",
+  "source_url": "https://www.finance.gov.tt/wp-content/uploads/2019/07/The-Stamp-Duty-Act.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_with_dwelling",
+  "figure": 0,
+  "unit": "percent",
+  "detail": "Residential property with a dwelling: rate on the slice from TT$0 to TT$850,000.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_with_dwelling",
+  "figure": 3,
+  "unit": "percent",
+  "detail": "Residential property with a dwelling: rate on the slice from TT$850,000 to TT$1,250,000.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_with_dwelling",
+  "figure": 5,
+  "unit": "percent",
+  "detail": "Residential property with a dwelling: rate on the slice from TT$1,250,000 to TT$1,750,000.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_residential_with_dwelling",
+  "figure": 7.5,
+  "unit": "percent",
+  "detail": "Residential property with a dwelling: rate on the slice from TT$1,750,000 to any higher price.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_first_time_owner_exemption",
+  "figure": 2000000,
+  "unit": "TTD",
+  "detail": "First-time home owner buying a property with a dwelling pays nothing to TT$2,000,000, then 5% on the next TT$250,000 and 7.5% above. The IRD FAQ page still shows the older TT$1,500,000. Does not cover land without a dwelling.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "stamp_duty_change_of_use_clawback",
+  "figure": 1,
+  "unit": "years",
+  "detail": "Residential relief is clawed back in full if the use changes within 1 year and by half within 2 years.",
+  "date": "undated",
+  "source_url": "https://www.ird.gov.tt/stamp-duty/FAQs",
+  "confidence": "medium"
+ },
+ {
+  "topic": "capital_gains_tax_holding_period",
+  "figure": 12,
+  "unit": "months",
+  "detail": "Gains are taxed only when the asset is sold within 12 months of purchase, at personal rates of 25% or 30%. Gains on longer holdings are not taxed.",
+  "date": "2026",
+  "source_url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-trinidadandtobagohighlights-2026.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "property_tax_residential",
+  "figure": 0,
+  "unit": "percent",
+  "detail": "Not currently collected on residential property. The Senate Hansard of 9 Dec 2025 (Finance Bill clause 17) and the IMF describe repeal, while EY (Oct 2026) describes collection as suspended. Treat the zero as current policy that a later government could reverse.",
+  "date": "2026-10",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2025/12/hs20251209u.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "landlord_business_surcharge_low",
+  "figure": 2.5,
+  "unit": "percent",
+  "detail": "Surcharge on gross quarterly rent of TT$20,000 or less, from 1 Jan 2026; creditable against tax liability.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "landlord_business_surcharge_high",
+  "figure": 3.5,
+  "unit": "percent",
+  "detail": "Surcharge on gross quarterly rent above TT$20,000; creditable against tax liability.",
+  "date": "2026-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-2027-budget-review.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "landlord_registration_fee",
+  "figure": 2500,
+  "unit": "TTD",
+  "detail": "One-time landlord registration fee.",
+  "date": "2025-10",
+  "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-tt/documents/ey-tt-budget-review-2026-10142026.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "legal_fee_typical_low",
+  "figure": 0.5,
+  "unit": "percent",
+  "detail": "Typical legal fee on a transfer as a share of price, plus 12.5% VAT.",
+  "date": "2026",
+  "source_url": "https://cornerstone.co.tt/how-to-sell-a-house-in-trinidad-and-understand-fees-and-timing/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "legal_fee_typical_high",
+  "figure": 1.5,
+  "unit": "percent",
+  "detail": "Upper end of typical legal fee, plus 12.5% VAT. A second page from the same agency says the 1997 scale averages from just under 1% to just under 2%.",
+  "date": "2026",
+  "source_url": "https://cornerstone.co.tt/how-to-sell-a-house-in-trinidad-and-understand-fees-and-timing/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "legal_fee_proposed_scale",
+  "figure": 7500,
+  "unit": "TTD",
+  "detail": "Law Association proposal of June 2017: flat TT$7,500 to TT$500,000, then TT$7,500 plus 1% of the price; vendor attorney half. Proposed only; no evidence found that it became law.",
+  "date": "2017-06",
+  "source_url": "https://lawassociationtt.com/wp-content/uploads/2017/06/June-13-2017-Scale-Fees-Cmtee-Report-11-June-2017.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "agent_commission_low",
+  "figure": 3,
+  "unit": "percent",
+  "detail": "Typical agent commission, paid by the seller.",
+  "date": "2026",
+  "source_url": "https://cornerstone.co.tt/how-to-sell-a-house-in-trinidad-and-understand-fees-and-timing/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "agent_commission_high",
+  "figure": 5,
+  "unit": "percent",
+  "detail": "Upper end of typical agent commission, paid by the seller.",
+  "date": "2026",
+  "source_url": "https://cornerstone.co.tt/how-to-sell-a-house-in-trinidad-and-understand-fees-and-timing/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "purchase_deposit",
+  "figure": 10,
+  "unit": "percent",
+  "detail": "Usual deposit on signing the sale agreement; balance normally due within 90 days.",
+  "date": "undated",
+  "source_url": "https://cornerstone.co.tt/buying-property-in-tt/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "bank_loan_to_value_normal",
+  "figure": 80,
+  "unit": "percent",
+  "detail": "Republic Bank normal lending limit on the lower of cost or value of house or land; up to 90% with mortgage indemnity insurance. Its page also states a 20-25% normal down payment.",
+  "date": "undated",
+  "source_url": "https://republictt.com/mortgage-centre/",
+  "confidence": "high"
+ },
+ {
+  "topic": "foreign_ownership_residential_limit",
+  "figure": 1,
+  "unit": "acres",
+  "detail": "A foreign investor may acquire up to 1 acre for residence without a licence (Foreign Investment Act Ch. 70:07 s.6(1)); notice to the Minister still required.",
+  "date": "undated",
+  "source_url": "https://law.martingeorge.net/doing-business-trinidad-tobago/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "foreign_ownership_trade_business_limit",
+  "figure": 5,
+  "unit": "acres",
+  "detail": "Up to 5 acres for trade or business without a licence (s.7). A licence is needed above that. Read from two law or agency summaries, not the Act itself.",
+  "date": "undated",
+  "source_url": "https://law.martingeorge.net/doing-business-trinidad-tobago/",
+  "confidence": "medium"
+ },
+ {
+  "topic": "foreign_ownership_reform_threshold",
+  "figure": 100000,
+  "unit": "USD",
+  "detail": "Budget 2027 proposes simpler rules for foreign purchases of land and shares, including transactions up to US$100,000 in total, exempts CARICOM nationals from the consideration rule and requires beneficial ownership disclosure. Proposed start 1 Jan 2027; legislation not seen.",
+  "date": "2026-10",
+  "source_url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/Budget-Statement-2027.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "minimum_residential_lot",
+  "figure": 465,
+  "unit": "square metres",
+  "detail": "Standard minimum plot, about 5,000 sq ft (15 m x 30 m).",
+  "date": "2019-07",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/08/Spatial-Planning-Guideline-No-7-Site-Development-Standards-and-Small-Lots.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "minimum_small_lot_sewered",
+  "figure": 300,
+  "unit": "square metres",
+  "detail": "Small lots allowed only on central or public sewer, not septic; corner lots 400 m2.",
+  "date": "2019-07",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/08/Spatial-Planning-Guideline-No-7-Site-Development-Standards-and-Small-Lots.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "residential_density_R1",
+  "figure": 15,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R1: minimum plot 750 m2, maximum 2 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R2",
+  "figure": 40,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R2: minimum plot 600 m2, maximum 2 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R3",
+  "figure": 60,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R3: minimum plot 465 m2, maximum 3 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R4",
+  "figure": 80,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R4: minimum plot 600 m2, maximum 4 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R5",
+  "figure": 100,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R5: minimum plot 1000 m2, maximum 6 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R6",
+  "figure": 120,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R6: minimum plot 1200 m2, maximum 9 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R7",
+  "figure": 150,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R7: minimum plot 1500 m2, maximum 12 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "residential_density_R8",
+  "figure": 200,
+  "unit": "dwellings per hectare",
+  "detail": "Residential class R8: minimum plot 2000 m2, maximum 20 floors.",
+  "date": "2021",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2021/07/APPROVED-UPDATED-HIERARCHY-of-SETTLEMENTS-POS.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "public_open_space",
+  "figure": 10,
+  "unit": "percent",
+  "detail": "Share of the developed land that may be required as open space (1988 developer guide; scan is poor).",
+  "date": "1988",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2023/08/Guide-to-Developers-and-Applicants-for-Planning-Permission-1988.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "hillside_vegetation_retained",
+  "figure": 50,
+  "unit": "percent",
+  "detail": "Minimum vegetative cover and trees to be preserved on hillside developments (1988 guide).",
+  "date": "1988",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2023/08/Guide-to-Developers-and-Applicants-for-Planning-Permission-1988.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "agricultural_minimum_parcel_A1",
+  "figure": 8,
+  "unit": "hectares",
+  "detail": "Minimum parcel when subdividing class A1 agricultural land.",
+  "date": "2020-06",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/06/Spatial-Planning-Guideline-No-6-Subdivisions-Agricultural-Layouts.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "agricultural_minimum_parcel_A2",
+  "figure": 4,
+  "unit": "hectares",
+  "detail": "Minimum parcel when subdividing class A2 agricultural land.",
+  "date": "2020-06",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/06/Spatial-Planning-Guideline-No-6-Subdivisions-Agricultural-Layouts.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "agricultural_minimum_parcel_A3",
+  "figure": 2,
+  "unit": "hectares",
+  "detail": "Minimum parcel when subdividing class A3 agricultural land.",
+  "date": "2020-06",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/06/Spatial-Planning-Guideline-No-6-Subdivisions-Agricultural-Layouts.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "agricultural_minimum_parcel_A4",
+  "figure": 1.2,
+  "unit": "hectares",
+  "detail": "Minimum parcel when subdividing class A4 agricultural land.",
+  "date": "2020-06",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/06/Spatial-Planning-Guideline-No-6-Subdivisions-Agricultural-Layouts.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "agricultural_minimum_parcel_A5",
+  "figure": 0.5,
+  "unit": "hectares",
+  "detail": "Minimum parcel when subdividing class A5 agricultural land.",
+  "date": "2020-06",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/06/Spatial-Planning-Guideline-No-6-Subdivisions-Agricultural-Layouts.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "agricultural_homestead_parcel",
+  "figure": 0.4,
+  "unit": "hectares",
+  "detail": "About 1 acre; one dwelling, allowed within 0.6 km of an established village.",
+  "date": "2020-06",
+  "source_url": "https://tcpd.gov.tt/wp-content/uploads/2020/06/Spatial-Planning-Guideline-No-6-Subdivisions-Agricultural-Layouts.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "planning_fee_outline_simple",
+  "figure": 600,
+  "unit": "TTD",
+  "detail": "Simple outline application. Set by Legal Notice 173 of 2015, which takes effect only when the 2014 planning Act is fully in force; status not confirmed. The DevelopTT FAQ says there is no portal fee at present.",
+  "date": "2015-09",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/10/The-Planning-and-Facilitation-of-Development-Application-Fees-Regulations-2015.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "planning_fee_final_subdivision_simple",
+  "figure": 1200,
+  "unit": "TTD",
+  "detail": "Simple change of use or subdivision, plus TT$250 per lot. Set by Legal Notice 173 of 2015, which takes effect only when the 2014 planning Act is fully in force; status not confirmed. The DevelopTT FAQ says there is no portal fee at present.",
+  "date": "2015-09",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/10/The-Planning-and-Facilitation-of-Development-Application-Fees-Regulations-2015.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "planning_fee_outline_complex",
+  "figure": 2500,
+  "unit": "TTD",
+  "detail": "Complex outline for subdivision or change of use, plus TT$1,000 per hectare. Set by Legal Notice 173 of 2015, which takes effect only when the 2014 planning Act is fully in force; status not confirmed. The DevelopTT FAQ says there is no portal fee at present.",
+  "date": "2015-09",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/10/The-Planning-and-Facilitation-of-Development-Application-Fees-Regulations-2015.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "planning_fee_final_subdivision_complex",
+  "figure": 5000,
+  "unit": "TTD",
+  "detail": "Complex change of use, subdivision and engineering works, plus TT$300 per lot. Set by Legal Notice 173 of 2015, which takes effect only when the 2014 planning Act is fully in force; status not confirmed. The DevelopTT FAQ says there is no portal fee at present.",
+  "date": "2015-09",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/10/The-Planning-and-Facilitation-of-Development-Application-Fees-Regulations-2015.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "wasa_outline_approval_fee",
+  "figure": 187.5,
+  "unit": "TTD per lot",
+  "detail": "WASA charge per lot listed in the DevelopTT FAQ.",
+  "date": "undated",
+  "source_url": "https://www.developtt.gov.tt/ttacps_appr/mvvmc/eservices/acpsService.tcpdPortalFaq",
+  "confidence": "medium"
+ },
+ {
+  "topic": "processing_time_outline_approval",
+  "figure": 60,
+  "unit": "days",
+  "detail": "Baseline processing time before DevelopTT; the target was 40 days. Whether the target was met is not published.",
+  "date": "2021-03",
+  "source_url": "https://tradeind.gov.tt/developtt-crosses-1000-applications/",
+  "confidence": "high"
+ },
+ {
+  "topic": "processing_time_planning_permission",
+  "figure": 90,
+  "unit": "days",
+  "detail": "Baseline processing time before DevelopTT; the target was 55 days. Whether the target was met is not published.",
+  "date": "2021-03",
+  "source_url": "https://tradeind.gov.tt/developtt-crosses-1000-applications/",
+  "confidence": "high"
+ },
+ {
+  "topic": "processing_time_construction_permits_all_agencies",
+  "figure": 253,
+  "unit": "days",
+  "detail": "Baseline processing time before DevelopTT; the target was 170 days. Whether the target was met is not published.",
+  "date": "2021-03",
+  "source_url": "https://tradeind.gov.tt/developtt-crosses-1000-applications/",
+  "confidence": "high"
+ },
+ {
+  "topic": "processing_time_target_all_statutory",
+  "figure": 45,
+  "unit": "days",
+  "detail": "Government target for all statutory approvals, set April 2026. A target, not a result.",
+  "date": "2026-04",
+  "source_url": "https://www.ttt.live/minister-hosein-hosts-multi-ministerial-meeting-to-modernise-development-approval-processes/",
+  "confidence": "high"
+ },
+ {
+  "topic": "processing_time_cmoh_actual",
+  "figure": 67,
+  "unit": "days",
+  "detail": "Actual average wait at the County Medical Officer of Health for approved building permit applications against a 21-day standard; 15% met it and 22% waited over 90 days. The government moved in 2026 to remove this step.",
+  "date": "2026-09",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2026/09/hs20260915u.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "processing_time_housing_project_low",
+  "figure": 6,
+  "unit": "months",
+  "detail": "Developers put the full approval process for a housing development at six months to a year, longer in some cases.",
+  "date": "2026-03",
+  "source_url": "https://www.guardian.co.tt/news/families-waiting-decades-for-lands-purchased-from-former-minister-6.2.2538781.29b617cc01",
+  "confidence": "medium"
+ },
+ {
+  "topic": "processing_time_housing_project_high",
+  "figure": 12,
+  "unit": "months",
+  "detail": "Upper end of the normal range quoted by developers.",
+  "date": "2026-03",
+  "source_url": "https://www.guardian.co.tt/news/families-waiting-decades-for-lands-purchased-from-former-minister-6.2.2538781.29b617cc01",
+  "confidence": "medium"
+ },
+ {
+  "topic": "processing_time_long_tail",
+  "figure": 24,
+  "unit": "months",
+  "detail": "A 2026 industry panel cited plans that take more than two years to be approved.",
+  "date": "2026",
+  "source_url": "https://guardian.co.tt/business/tt-needs-integrated-housing-panel-agrees-6.2.2664422.4cce0d4bef",
+  "confidence": "medium"
+ },
+ {
+  "topic": "processing_time_worst_case",
+  "figure": 12,
+  "unit": "years",
+  "detail": "Hillview Park, Longdenville: buyers from 2014 still without deeds, utilities or final approval in March 2026.",
+  "date": "2026-03",
+  "source_url": "https://www.guardian.co.tt/news/families-waiting-decades-for-lands-purchased-from-former-minister-6.2.2538781.29b617cc01",
+  "confidence": "high"
+ },
+ {
+  "topic": "cost_of_delay",
+  "figure": 2.25,
+  "unit": "percent of project value",
+  "detail": "Senator estimate: a three-month delay on a TT$100 million project costs about TT$2.25 million.",
+  "date": "2026-09",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2026/09/hs20260915u.pdf",
+  "confidence": "low"
+ },
+ {
+  "topic": "infrastructure_cost_per_lot_low",
+  "figure": 130000,
+  "unit": "TTD per lot",
+  "detail": "Land Settlement Agency cost to develop one lot (squatter regularisation sites).",
+  "date": "2016-11",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s2-J-20161109-LASC-R1.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "infrastructure_cost_per_lot_high",
+  "figure": 160000,
+  "unit": "TTD per lot",
+  "detail": "Upper end of the same estimate. 2016 prices; not adjusted. Squatters paid a subsidised TT$50,000-80,000.",
+  "date": "2016-11",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s2-J-20161109-LASC-R1.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "embd_residential_estates_spent",
+  "figure": 3077845000,
+  "unit": "TTD",
+  "detail": "State cost of developing 30 residential estates on former Caroni land to 31 Dec 2018. A further TT$1,903.9 million was estimated to finish 14 of them.",
+  "date": "2018-12",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s4-J-20190430-PAEC-R18.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "embd_implied_cost_per_lot",
+  "figure": 564000.0,
+  "unit": "TTD per lot",
+  "detail": "My division: total spent, arrears and cost to complete over 8,855 residential lots. A State cost overrun case, not a private benchmark; assumes all 8,855 lots are on these estates.",
+  "date": "2018-12",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s4-J-20190430-PAEC-R18.pdf",
+  "confidence": "low"
+ },
+ {
+  "topic": "embd_original_budget_per_lot",
+  "figure": 117000.0,
+  "unit": "TTD per lot",
+  "detail": "My division: TT$592.5 million original budget over 5,062 eligible former employees (June 2008).",
+  "date": "2008-06",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2022/01/hh20080606.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "embd_assumed_sale_value_residential_lot",
+  "figure": 500000,
+  "unit": "TTD per lot",
+  "detail": "Sale value per serviced lot assumed in the parliamentary accounts report.",
+  "date": "2018-12",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s4-J-20190430-PAEC-R18.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "embd_agricultural_infrastructure_per_plot",
+  "figure": 82500.0,
+  "unit": "TTD per 2-acre plot",
+  "detail": "My division: TT$598.1 million over 7,246 plots; the same report assumes each plot would sell for TT$140,000.",
+  "date": "2018-12",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s4-J-20190430-PAEC-R18.pdf",
+  "confidence": "medium"
+ },
+ {
+  "topic": "electricity_connection_development",
+  "figure": 349043.55,
+  "unit": "TTD",
+  "detail": "T&TEC charge to electrify the Hillview Park development, Longdenville (Feb 2026).",
+  "date": "2026-02",
+  "source_url": "https://www.guardian.co.tt/news/families-waiting-decades-for-lands-purchased-from-former-minister-6.2.2538781.29b617cc01",
+  "confidence": "high"
+ },
+ {
+  "topic": "wasa_interconnection_fee",
+  "figure": 45000,
+  "unit": "TTD",
+  "detail": "WASA interconnection fee for a small Santa Cruz development, as reported by a resident.",
+  "date": "2024-03",
+  "source_url": "https://www.guardian.co.tt/news/exminister-in-land-development-controversy-6.2.1958600.fe961155c9",
+  "confidence": "low"
+ },
+ {
+  "topic": "approval_uplift_gasparillo_pair",
+  "figure": 1.97,
+  "unit": "ratio approved to unapproved",
+  "detail": "Same district, both asking in 2026: Duncan Blvd with all approvals TT$75.00 per sq ft against Houssa Trace with none TT$38.13. One pair; plots differ in more than approvals.",
+  "date": "2026",
+  "source_url": "https://www.fairdealrealestate.net/?q=node%2F20",
+  "confidence": "medium"
+ },
+ {
+  "topic": "approval_uplift_couva_preysal_pair",
+  "figure": 2.56,
+  "unit": "ratio approved to unapproved",
+  "detail": "Exchange II, Couva, approved, TT$104.58 per sq ft against Las Jobas Road, Preysal, no approvals, TT$40.78. Different locations and tenure; weak pair.",
+  "date": "2026",
+  "source_url": "https://www.fairdealrealestate.net/?q=node%2F20",
+  "confidence": "low"
+ },
+ {
+  "topic": "approval_discount_santa_cruz",
+  "figure": 50,
+  "unit": "percent discount",
+  "detail": "Developer said unapproved Santa Cruz lots (8,000 sq ft at TT$300,000) sold for about half price because the land was undeveloped.",
+  "date": "2024-03",
+  "source_url": "https://www.guardian.co.tt/news/exminister-in-land-development-controversy-6.2.1958600.fe961155c9",
+  "confidence": "medium"
+ },
+ {
+  "topic": "approval_uplift_mausica_valuations",
+  "figure": 1.43,
+  "unit": "ratio",
+  "detail": "Two valuations of the 514-acre Mausica estate: TT$66 million assuming outline approval across it (Jul 2012) against TT$46 million with approval on about 73 acres (Feb 2013).",
+  "date": "2013-02",
+  "source_url": "https://www.guardian.co.tt/article-6.2.358089.625d11ddf0",
+  "confidence": "medium"
+ },
+ {
+  "topic": "median_asking_agricultural",
+  "figure": 2.19,
+  "unit": "TTD per sq ft",
+  "detail": "My calculation: median of 13 asking prices dated 2022 to 2026 in comps_published.csv, range 0.92 to 5.76. Not controlled for location or lot size, so differences between classes are not pure approval gains.",
+  "date": "2022-2026",
+  "source_url": "comps_published.csv (per-row sources)",
+  "confidence": "low"
+ },
+ {
+  "topic": "median_asking_development_acreage",
+  "figure": 28.7,
+  "unit": "TTD per sq ft",
+  "detail": "My calculation: median of 4 asking prices dated 2022 to 2026 in comps_published.csv, range 6.34 to 66.05. Not controlled for location or lot size, so differences between classes are not pure approval gains.",
+  "date": "2022-2026",
+  "source_url": "comps_published.csv (per-row sources)",
+  "confidence": "low"
+ },
+ {
+  "topic": "median_asking_unserviced_residential",
+  "figure": 40.78,
+  "unit": "TTD per sq ft",
+  "detail": "My calculation: median of 5 asking prices dated 2022 to 2026 in comps_published.csv, range 32.02 to 135. Not controlled for location or lot size, so differences between classes are not pure approval gains.",
+  "date": "2022-2026",
+  "source_url": "comps_published.csv (per-row sources)",
+  "confidence": "low"
+ },
+ {
+  "topic": "median_asking_serviced_residential",
+  "figure": 83.07,
+  "unit": "TTD per sq ft",
+  "detail": "My calculation: median of 34 asking prices dated 2022 to 2026 in comps_published.csv, range 18.37 to 440. Not controlled for location or lot size, so differences between classes are not pure approval gains.",
+  "date": "2022-2026",
+  "source_url": "comps_published.csv (per-row sources)",
+  "confidence": "low"
+ },
+ {
+  "topic": "housing_allocation_fy2027",
+  "figure": 904,
+  "unit": "TTD million",
+  "detail": "State housing allocation for fiscal 2027, up from TT$662 million in fiscal 2026 as reported by EY.",
+  "date": "2026-10",
+  "source_url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/Budget-Statement-2027.pdf",
+  "confidence": "high"
+ },
+ {
+  "topic": "squatter_sites_recorded",
+  "figure": 350,
+  "unit": "count",
+  "detail": "Up from 251 listed in the 1998 Act; relevant to title and possession checks on State land.",
+  "date": "2012",
+  "source_url": "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s2-J-20161109-LASC-R1.pdf",
+  "confidence": "high"
+ }
+]

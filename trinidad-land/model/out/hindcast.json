@@ -1,0 +1,309 @@
+{
+ "path": {
+  "1975": -1.269,
+  "1980": -0.276,
+  "1985": -0.247,
+  "1990": -0.843,
+  "1995": -0.922,
+  "2000": -0.511,
+  "2005": 0.308,
+  "2010": -0.018,
+  "2015": 0.023,
+  "2020": 0.144,
+  "2026": 0.0
+ },
+ "growth": {
+  "1975-2026": [
+   2.4,
+   0.6
+  ],
+  "1985-2026": [
+   0.6,
+   0.7
+  ],
+  "1995-2026": [
+   2.9,
+   0.8
+  ],
+  "2005-2026": [
+   -1.4,
+   1.1
+  ],
+  "2010-2026": [
+   0.1,
+   1.4
+  ],
+  "2015-2026": [
+   -0.2,
+   1.7
+  ],
+  "1995-2005": [
+   12.3,
+   2.6
+  ],
+  "1995-2010": [
+   6.0,
+   1.7
+  ]
+ },
+ "tests": [
+  {
+   "cut": 2005,
+   "train": 52,
+   "test": 109,
+   "h": 16.4,
+   "rho": 0.86,
+   "rho_lots": 0.66,
+   "bias": -0.01,
+   "rmse": 0.71,
+   "real": -0.1,
+   "cover": 0.92
+  },
+  {
+   "cut": 2008,
+   "train": 68,
+   "test": 103,
+   "h": 14.1,
+   "rho": 0.85,
+   "rho_lots": 0.63,
+   "bias": -0.3,
+   "rmse": 0.74,
+   "real": -2.1,
+   "cover": 0.89
+  },
+  {
+   "cut": 2010,
+   "train": 69,
+   "test": 99,
+   "h": 12.4,
+   "rho": 0.85,
+   "rho_lots": 0.66,
+   "bias": 0.09,
+   "rmse": 0.67,
+   "real": 0.6,
+   "cover": 0.93
+  },
+  {
+   "cut": 2012,
+   "train": 75,
+   "test": 89,
+   "h": 11.4,
+   "rho": 0.85,
+   "rho_lots": 0.69,
+   "bias": -0.26,
+   "rmse": 0.73,
+   "real": -2.1,
+   "cover": 0.89
+  },
+  {
+   "cut": 2015,
+   "train": 88,
+   "test": 78,
+   "h": 9.5,
+   "rho": 0.85,
+   "rho_lots": 0.66,
+   "bias": -0.22,
+   "rmse": 0.68,
+   "real": -2.3,
+   "cover": 0.87
+  }
+ ],
+ "coef": {
+  "const": [
+   0.91,
+   0.24
+  ],
+  "acc": [
+   0.16,
+   0.12
+  ],
+  "pos": [
+   0.34,
+   0.09
+  ],
+  "dens": [
+   0.0,
+   0.09
+  ],
+  "coast": [
+   0.2,
+   0.06
+  ],
+  "agricultural": [
+   -1.77,
+   0.34
+  ],
+  "development_acreage": [
+   -0.24,
+   0.36
+  ],
+  "unserviced_residential": [
+   -0.78,
+   0.16
+  ],
+  "commercial": [
+   0.68,
+   0.21
+  ],
+  "industrial": [
+   0.35,
+   0.51
+  ],
+  "raw_x_access": [
+   0.04,
+   0.11
+  ],
+  "size_lot": [
+   -0.06,
+   0.08
+  ],
+  "size_acre": [
+   -0.37,
+   0.08
+  ],
+  "trend_real": [
+   0.03,
+   0.01
+  ],
+  "house_cycle": [
+   0.93,
+   0.3
+  ],
+  "asking": [
+   0.11,
+   0.15
+  ],
+  "valuation": [
+   -0.12,
+   0.12
+  ]
+ },
+ "local": [
+  {
+   "cut": 2005,
+   "driver": "catch-up gap",
+   "slope": 0.05,
+   "lo": -0.01,
+   "hi": 0.15
+  },
+  {
+   "cut": 2005,
+   "driver": "building growth forecast",
+   "slope": 0.26,
+   "lo": 0.18,
+   "hi": 0.34
+  },
+  {
+   "cut": 2005,
+   "driver": "observed building growth",
+   "slope": -0.09,
+   "lo": -0.17,
+   "hi": 0.01
+  },
+  {
+   "cut": 2005,
+   "driver": "scarcity",
+   "slope": 0.22,
+   "lo": 0.14,
+   "hi": 0.29
+  },
+  {
+   "cut": 2005,
+   "driver": "risk",
+   "slope": -0.05,
+   "lo": -0.14,
+   "hi": 0.05
+  },
+  {
+   "cut": 2005,
+   "driver": "2000-11 population growth",
+   "slope": 0.01,
+   "lo": -0.1,
+   "hi": 0.1
+  },
+  {
+   "cut": 2010,
+   "driver": "catch-up gap",
+   "slope": 0.12,
+   "lo": 0.04,
+   "hi": 0.21
+  },
+  {
+   "cut": 2010,
+   "driver": "building growth forecast",
+   "slope": 0.27,
+   "lo": 0.2,
+   "hi": 0.34
+  },
+  {
+   "cut": 2010,
+   "driver": "observed building growth",
+   "slope": -0.12,
+   "lo": -0.19,
+   "hi": -0.02
+  },
+  {
+   "cut": 2010,
+   "driver": "scarcity",
+   "slope": 0.22,
+   "lo": 0.14,
+   "hi": 0.3
+  },
+  {
+   "cut": 2010,
+   "driver": "risk",
+   "slope": -0.1,
+   "lo": -0.18,
+   "hi": -0.0
+  },
+  {
+   "cut": 2010,
+   "driver": "2000-11 population growth",
+   "slope": 0.04,
+   "lo": -0.08,
+   "hi": 0.13
+  },
+  {
+   "cut": 2015,
+   "driver": "catch-up gap",
+   "slope": 0.08,
+   "lo": -0.09,
+   "hi": 0.16
+  },
+  {
+   "cut": 2015,
+   "driver": "building growth forecast",
+   "slope": 0.16,
+   "lo": 0.07,
+   "hi": 0.25
+  },
+  {
+   "cut": 2015,
+   "driver": "observed building growth",
+   "slope": -0.12,
+   "lo": -0.21,
+   "hi": -0.02
+  },
+  {
+   "cut": 2015,
+   "driver": "scarcity",
+   "slope": 0.16,
+   "lo": 0.08,
+   "hi": 0.25
+  },
+  {
+   "cut": 2015,
+   "driver": "risk",
+   "slope": -0.07,
+   "lo": -0.16,
+   "hi": 0.04
+  },
+  {
+   "cut": 2015,
+   "driver": "2000-11 population growth",
+   "slope": 0.11,
+   "lo": -0.01,
+   "hi": 0.19
+  }
+ ]
+}

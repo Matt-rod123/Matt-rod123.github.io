@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trinidad land forecast</title>
+<meta name="claude:search" content="An interactive 3D map and forecast of land values in Trinidad for 5, 10 and 15 years. People switch heat layers, change assumptions and project odds, rank 110 areas, add their own sale prices and read an investment thesis with backtests. Dark green relief map with coral hexagon columns, then charts and tables. Also known as a property heatmap, land price model or real estate dashboard.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="stage" id="map" aria-label="Interactive map">
+  <div id="deck"></div>
+  <div class="head"><h1>The northern foothills lead, but timing matters more than place</h1><p>Land value forecasts for 110 areas of Trinidad, built from 177 dated prices, satellite building counts and 30 projects. 22 December 2026.</p></div>
+  <div class="top"><input id="find" list="names" placeholder="Find an area" aria-label="Find an area"><datalist id="names"></datalist><button type="button" id="v3">Flat view</button><button type="button" id="vh">Reset view</button></div>
+  <div class="panel left">
+    <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="p_map">Map</button><button type="button" role="tab" aria-selected="false" data-t="p_as">Assumptions</button><button type="button" role="tab" aria-selected="false" data-t="p_my">Your prices</button></div>
+    <div class="tabp" id="p_map">
+      <div class="seg hz" role="group" aria-label="Forecast horizon"><button type="button" data-v="5" aria-pressed="false">5 years</button><button type="button" data-v="10" aria-pressed="true">10 years</button><button type="button" data-v="15" aria-pressed="false">15 years</button></div>
+      <div class="seg" id="bs" role="group" aria-label="Money basis"><button type="button" data-v="nom" aria-pressed="true">TT$</button><button type="button" data-v="real" aria-pressed="false">After inflation</button><button type="button" data-v="usd" aria-pressed="false">US$</button></div>
+      <div class="lay" id="lay"></div>
+      <div class="lay" style="margin:0"><label><input type="checkbox" id="t_cat" checked>Projects</label><label><input type="checkbox" id="t_ev">Price evidence</label><label><input type="checkbox" id="t_dim" checked>Dim areas with little evidence</label></div>
+      <div class="legend" id="lg"></div>
+    </div>
+    <div class="tabp" id="p_as" hidden><div id="as"></div></div>
+    <div class="tabp" id="p_my" hidden>
+      <h3>Add a price you trust</h3><p style="font-size:14px;color:var(--mutDeep);margin:0 0 10px">It adjusts the value of land within about 5 km and updates every forecast.</p>
+      <form id="cf"><div class="f"><label style="grid-column:1/-1">Area<select id="m_a"></select></label><label>Price, TT$<input id="m_p" type="number" min="0" inputmode="numeric"></label><label>Size, sq ft<input id="m_s" type="number" min="0" inputmode="numeric"></label><label style="grid-column:1/-1">Type<select id="m_c"><option value="lot">Approved, serviced lot</option><option value="raw">Raw acreage, no approval</option></select></label></div><button class="btn" id="m_add">Add price</button><p id="m_e" role="alert" style="font-size:14px;margin:8px 0 0;color:#ffb99a"></p></form>
+      <h3>Your prices</h3><div id="mine"></div>
+    </div>
+  </div>
+  <aside class="panel card" id="card" aria-live="polite"></aside>
+  <div class="tip" id="tip" hidden></div>
+  <div class="load" id="load">Loading the model</div>
+</section>
+<nav class="links" aria-label="Sections"><a href="#answer">Answer</a><a href="#ranking">Rankings</a><a href="#where">Where to buy</a><a href="#why">Why</a><a href="#when">When</a><a href="#approval">Approvals</a><a href="#tests">Backtest</a><a href="#method">Method and sources</a></nav>
+
+<section class="band" id="answer"><div class="in">
+  <h2>Land should roughly match inflation. The best areas may do a little better.</h2>
+  <p class="lead">The central case has Trinidad land rising {{pct(natl)}} over ten years, the same as assumed inflation. A government bond at the September 2026 yield of 6.8% would return {{pct(bond10)}}. Even in my &ldquo;Gas returns&rdquo; scenario the best area gains only about {{pct(bull)}}. Winning approval on raw land is the one route that clearly beats it, and it often fails. So keep positions small now, pay below modelled value, and hold cash to buy in size when growth returns.</p>
+  <div class="figs num">
+    <div><b>{{sg('Tacarigua',10,'p50')}}</b><span>Tacarigua over ten years: the highest median among areas with reasonable price evidence. Range {{sg('Tacarigua',10,'p10')}} to {{sg('Tacarigua',10,'p90')}}.</span></div>
+    <div><b>{{sg('Freeport',10,'p50')}}</b><span>Freeport over ten years: the lowest, because new lots keep arriving nearby.</span></div>
+    <div><b>{{pp('Tacarigua',10,'bond')}}</b><span>Chance that even Tacarigua beats a 6.8% bond over ten years.</span></div>
+    <div><b>{{x('Santa Cruz Valley')}}&times;</b><span>Santa Cruz raw land if it wins approval, before counting the {{pct(1-g('Santa Cruz Valley',10).ap)}} chance that it does not.</span></div>
+  </div>
+  <div class="three">
+    <div><h3>Where</h3><p>The foothills from St Joseph to Tacarigua, then Petit Valley and Diego Martin. Flat buildable land is scarce there. Sangre Grande and Guaico suit a five-year hold, because the 2025 highway may not be fully priced.</p></div>
+    <div><h3>Why</h3><p>In {{n177}} dated prices, land rose faster where buildable land is scarce. It rose more slowly where building is quickest. The Chaguanas to Freeport belt is growing fastest and ranks near the bottom.</p></div>
+    <div><h3>When</h3><p>In size after growth returns, not before. When three-year GDP growth was below 1%, real house prices were higher five years later in only 1 case out of 10. Manatee gas, due in late 2027, is the event to watch.</p></div>
+  </div>
+</div></section>
+
+<section class="band soft" id="ranking"><div class="in">
+  <h2>Rank all 110 areas your way</h2>
+  <p class="lead">The table follows the map's horizon and assumptions. Bars show the 80% range and dots the median. By default it hides areas with little nearby price evidence, including Glencoe and Carenage, which rank slightly higher.</p>
+  <div class="flt">
+    <label>Horizon<span class="seg hz" style="margin:0;border-color:var(--line);background:var(--bg);min-width:190px" role="group" aria-label="Ranking horizon"><button type="button" data-v="5" aria-pressed="false" style="color:var(--ink)">5 yr</button><button type="button" data-v="10" aria-pressed="true" style="color:var(--ink)">10 yr</button><button type="button" data-v="15" aria-pressed="false" style="color:var(--ink)">15 yr</button></span></label>
+    <label for="r_by">Rank by<select id="r_by"><option value="p50">Median appreciation</option><option value="p10">Best bad case</option><option value="out">Chance of beating the average</option><option value="gap">Most undervalued</option><option value="unl">Approval upside</option></select></label>
+    <label for="r_reg">Region<select id="r_reg"></select></label>
+    <label for="r_cf">Price evidence<select id="r_cf"><option value="0">Any</option><option value="40" selected>Some nearby (40+)</option><option value="65">Strong (65+)</option></select></label>
+    <label for="r_bud">Budget for a 5,000 sq ft lot<input id="r_bud" type="number" min="0" step="50000" placeholder="No limit" inputmode="numeric" style="width:170px"></label>
+    <button class="btn q" type="button" id="copy">Copy as CSV</button><span class="note" id="r_n"></span>
+  </div>
+  <table class="rank" id="rank"><thead><tr><th>#</th><th>Area</th><th class="r">Lot value, TT$ per sq ft</th><th class="r">Median, <span id="r_h">10 years</span></th><th class="hs">80% range</th><th class="r hs">Beats average area</th><th class="r hs">Beats <span id="r_b">6.8%</span> bond</th><th class="r">Approval upside</th><th class="r hs">Evidence, 0 to 100</th><th class="hs">Main driver</th></tr></thead><tbody></tbody></table>
+  <p style="margin:18px 0 0"><button class="btn q" type="button" id="r_all">Show all</button></p>
+</div></section>
+
+<section class="band" id="where"><div class="in">
+  <h2>Five positions, and what to pay</h2>
+  <p class="lead">Prices are for an approved, serviced lot unless marked raw. If you want land for protection or a stake in an energy recovery, pay at most 10% below modelled value. That covers about 6% in costs and some model error. If return is the only goal, pay the bond-matching price or buy the bond.</p>
+  <div class="scroll"><table class="t stack num" id="picks"><thead><tr><th>Position</th><th>Value today, TT$ per sq ft</th><th>Pay up to</th><th>Price that matches the bond over 10 years</th><th>Median gain at 5, 10, 15 years</th><th>Case for it</th><th>Buy when</th></tr></thead><tbody>
+{{pick('Hold 10 to 15 years','Tunapuna, Tacarigua, St Joseph',['Tunapuna','Tacarigua','St Joseph'],'Scarce foothill land close to highway, airport and university jobs, at a lower entry price than the west. Trincity and Piarco retail is being built with private money.','A small position now if you can pay the limit or less. Add after the triggers below')}}
+{{pick('Hold 10 to 15 years','Petit Valley, Diego Martin',['Petit Valley','Diego Martin'],'Among the least open land left. Asking prices in Diego Martin ran from TT$80 to TT$250 per sq ft in May 2026, so the site matters more than the area. Only a few prices back this value.','Now only for clearly discounted lots, after slope and drainage checks')}}
+{{pick('Hold 5 years','Guaico, Sangre Grande',['Guaico','Sangre Grande'],'The highway opened in April 2025 and the new hospital in 2024. I assume part of the gain is still to come.','Before the highway premium shows in asking prices, by about 2028')}}
+{{pick('Win approval, then sell','Santa Cruz Valley, Diego Martin, raw land',['Santa Cruz Valley','Diego Martin'],'Finished lots sell high enough to pay for roads and drains. Satellite maps show about '+g('Santa Cruz Valley',10).open+' and '+g('Diego Martin',10).open+' acres of open, gentle land.','Only on an option or a price conditional on approval',1)}}
+{{pick('Wait for gas','Couva',['Couva'],'Recent price evidence sits about '+pct(Math.exp(g('Couva',10).gap)-1)+' below fundamentals, the widest gap found. Plant closures and new State lots explain some of it.','After Manatee gas flows and a closed plant restarts')}}
+  </tbody></table></div>
+  <div class="two" style="margin-top:34px">
+    <div><h3>Buy options, not land, on highway routes</h3><p>Princes Town, Penal and Siparia would gain if their highways are built. None is funded: I use a {{pct(0.35)}} chance for San Fernando to Princes Town and {{pct(0.25)}} for Debe to Mon Desir. An option to purchase captures the upside without paying for a road that may not come.</p></div>
+    <div><h3>Avoid for appreciation alone</h3><p>Freeport, Chase Village, Cunupia and Ste Madeleine rank in the bottom group at every horizon. New supply is the reason, including about 1,176 lots at Petit Morne. They can still work if you plan to build or earn rent.</p></div>
+  </div>
+</div></section>
+
+<section class="band soft" id="why"><div class="in">
+  <h2>Scarcity helped. Fast building nearby did not.</h2>
+  <p class="lead">I tested eight possible drivers against every dated price from {{y0}} to 2026. Each bar shows how much extra yearly growth went with a high reading of that driver.</p>
+  <div class="two"><div><div id="g_drv"></div></div>
+  <div><h3>How far to trust this</h3><p>Scarcity is the clearest signal, but it leans on a few prime sales. Without seven prices around the Queen's Park Savannah and St Clair the effect shrinks by 60%. South of the east-west corridor it disappears.</p><p>I therefore use 0.30 points a year, just below the weakest result from dropping one district at a time, with wide error bars. No area has better than about {{pct(maxout)}} odds of beating the average.</p><p>I began by assuming that fast-building areas would lead. The evidence pointed the other way, so the model now treats heavy building nearby as extra supply.</p></div></div>
+</div></section>
+
+<section class="band deep" id="when"><div class="in">
+  <h2>Buy in size after growth returns, not before</h2>
+  <p class="lead">Land has followed the same boom and bust as houses. The model estimates that land moved about 0.9% for every 1% move in real house prices. That swing dwarfs any difference between areas.</p>
+  <div id="g_house"></div>
+  <div class="two" style="margin-top:34px"><div><h3>What house prices did in the next five years, after inflation</h3><div id="g_reg"></div><p class="note" style="margin-top:12px">Grouped by average GDP growth over the previous three years, 1971 to 2012 starting years. The weak group comes from two slumps, 1981 to 1988 and 2008 to 2009, so treat it as a strong hint rather than a law.</p></div>
+  <div><h3>The signal today is on the line</h3><p>IMF figures put average growth for 2024 to 2026 at about 1.4%. Using the national estimates of &minus;0.5% for 2025 and &minus;2.2% for 2026, it is about zero.</p><h3>Three triggers to buy in size</h3><p>Manatee gas flowing, due in late 2027. Three-year growth above 1% on national figures. A Point Lisas plant restarting.</p><h3>One trigger to stop</h3><p>A sharp fall in the TT$. It would raise prices in TT$ while lowering them in US$. Test it with the &ldquo;Gas drought&rdquo; scenario.</p></div></div>
+  <h3 style="margin:38px 0 6px">When each project could affect prices</h3><p class="note">Dots mark my central date and the percentage is my estimate of the chance. Neither is an official figure. Change the odds in the Assumptions panel.</p>
+  <div class="gan" id="g_gan"></div>
+</div></section>
+
+<section class="band" id="approval"><div class="in">
+  <h2>Approval gains are a separate bet</h2>
+  <p class="lead">Market appreciation comes to every owner. Approval gains go only to those who win permission and pay for services, so the model never adds the two together. Areas with little open land show no approval figure. At base costs, approval pays only where finished lots sell above about TT${{breakeven}} per sq ft.</p>
+  <div class="two"><div><h3 id="ap_h">Five raw acres</h3><div id="g_apr"></div><p class="note" id="ap_n"></p></div>
+  <div><h3>What the evidence says</h3><p>Published pairs show approved land at 1.4, 2.0 and 2.6 times unapproved land. The model gives {{x('D\'Abadie')}} times in D'Abadie and {{x('Santa Cruz Valley')}} times in Santa Cruz Valley, so treat the higher figures with care.</p><h3>What can go wrong</h3><p>Developers quote 6 to 12 months for approvals, but buyers at Hillview Park, Longdenville, were still waiting 12 years on. The 45-day target set in April 2026 is a target, not a result.</p><h3>Watch the tax bands</h3><p>Stamp duty on a residential lot is nil to TT$450,000 and about TT$14,000 at TT$850,000. Non-residential land above TT$400,000 pays 7% on the whole price. Take legal advice on which applies.</p></div></div>
+</div></section>
+
+<section class="band soft" id="tests"><div class="in">
+  <h2>The model places value reasonably well. It cannot call the cycle.</h2>
+  <p class="lead">Each price below was predicted with every price in its 6 km block hidden. For residential lots sold or valued since 2010, the typical miss was {{cvRecent}}%.</p>
+  <div class="two"><div><h3>Predicted against actual, TT$ per sq ft in 2026 money</h3><div id="g_sc"></div></div>
+  <div><h3>Standing in the past and forecasting forward</h3><div class="scroll"><table class="t num"><thead><tr><th>Forecast made in</th><th>Later prices tested</th><th>Order right (1 = perfect)</th><th>Inside the 80% range</th><th>Real growth needed to fit</th></tr></thead><tbody id="g_hind"></tbody></table></div><p class="note" style="margin-top:12px">The model assumed no growth above inflation. Forecasts made in 2005 and 2010 were close. Those from 2008, 2012 and 2015 were too optimistic by about 2 points a year. Today's access and density maps were used throughout, which flatters the ordering.</p></div></div>
+  <div class="three" style="margin-top:36px">
+    <div><h3>National ranges</h3><p>Against 1971 to 2017 house prices, the 80% range held {{nat5}}% of the time at 5 years, {{nat10}}% at 10 and {{nat15}}% at 15. The longer ranges are a little too narrow.</p></div>
+    <div><h3>Which areas outperform</h3><p>This is the weakest part. The Central Bank's new ward index covers four quarters and does not confirm the area ranking (correlation {{ward}} across 13 wards). The index is volatile: its first reading had Chaguanas down 43% in a year and Cunupia up 115%.</p></div>
+    <div><h3>Satellite forecasts</h3><p>I also trained a model to predict where building would grow. It did no better than simply using existing density, so it has only a small role.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="method"><div class="in">
+  <h2>What is measured, what is modelled and what is my judgement</h2>
+  <div class="three" style="margin-top:26px">
+    <div><h3>Observed</h3><p>{{n177}} usable dated land prices: 98 published and 79 from court judgments, {{y0}} to 2026. Nearly half are asking prices. Also satellite building counts 2016 to 2023, night lights, elevation, land cover, roads, protected areas, the 2011 census, murders by police division, and GDP and inflation.</p></div>
+    <div><h3>Modelled</h3><p>Today's value for each 500 m cell, from access to jobs, distance to Port of Spain, building density, coast, parcel size and land type, adjusted to nearby prices. Also travel times, flood-prone ground, land scarcity and the driver effects above.</p></div>
+    <div><h3>Assumed</h3><p>Project odds, dates and effects. Approval odds and building costs. Zero growth above inflation, 2.1% inflation and a 2% yearly slide in the TT$. Half of any gap between price and fundamentals closes over time. All can be changed.</p></div>
+  </div>
+  <div style="margin-top:34px">
+    <details><summary>Limits you should know before relying on this</summary><ul class="note"><li>Trinidad publishes no land price index and no register of sale prices. The national cycle rests on Central Bank house prices, which stopped in 2017.</li><li>Values are for a typical lot in an area, not a valuation of any parcel. Individual lots differ widely for title, slope, frontage and drainage.</li><li>Laventille, Morvant and Belmont have almost no comparable evidence. Their values are inferred from closeness to Port of Spain and are probably too high.</li><li>Flood-prone ground is inferred from terrain and 2011 census reports of flooding. I found no official flood-depth map I could use. Get a drainage report.</li><li>No zoning map or approval record by area was available. Approval odds come from slope, flooding, settlement and protected status.</li><li>Police divisions were approximated from the nearest station, so crime rates are rough.</li><li>Rent, holding costs, clearing and security are left out. So is tax beyond the note above.</li><li>Three listing sites were not used because their terms prohibit copying. A licence for their data would improve this model more than anything else.</li></ul></details>
+    <details><summary>How the forecast is built</summary><p class="note">Appreciation = inflation + national growth above inflation + local drivers + chance-weighted projects. Local drivers are scarcity (0.30 points a year for a high reading), new building nearby (&minus;0.25), flood, coast and crime risk (&minus;0.10) and catch-up to fundamentals. Roads work through travel time: a 10% gain in access lifts value about {{beta}}%, the midpoint of two estimates from the price data. A project's effect builds before opening and settles in the years after. Ranges combine the national cycle, local drift, error in the driver effects and the chance that projects fail. The 80% range means a 1 in 10 chance of landing above it and 1 in 10 below.</p></details>
+    <details><summary>Sources</summary><ul class="src">{{sources}}</ul></details>
+  </div>
+  <p class="note" style="margin-top:26px">Research, not investment, legal or valuation advice. Get an independent valuation, a title search and planning advice before buying.</p>
+</div></section>
+<script src="https://cdn.jsdelivr.net/npm/deck.gl@9.0.38/dist.min.js"></script>
+<script src="engine.js"></script>
+<script src="report.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
