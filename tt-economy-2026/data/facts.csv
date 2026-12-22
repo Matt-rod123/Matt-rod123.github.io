@@ -88,3 +88,11 @@ tob_air_5m26,5791,visitors,January to May 2026,roe26,Table 5,International air a
 tri_air19,367119,visitors,2019,roe23,"Table 7, page 99","International air arrivals to Trinidad, staying at least one night"
 tri_air25,357691,visitors,2025,roe26,Table 5,"International air arrivals to Trinidad, staying at least one night"
 airbridge,107.3,TT$ m,October 2025 to May 2026,roe26,Current transfers to State Enterprises,Transfers to Caribbean Airlines “to cover the Domestic Airbridge Subsidy”
+energy_share25,61.4,%,Fiscal 2025,cbar25,"Domestic foreign exchange market, PDF page 40",Energy companies' share of all US dollars that dealers bought from the public
+public_usd25,5628.0,US$ m,Fiscal 2025,cbar25,"Domestic foreign exchange market, PDF page 40",US dollars sold to the public by authorised dealers
+cb_out25,2482.4,US$ m,Fiscal 2025,cbar25,"Management of the reserves, PDF page 41","Central Bank dollar sales, “including interventions and disbursements under the various foreign exchange facilities”"
+debt_usd25,687.3,US$ m,Fiscal 2025,cbar25,"Management of the reserves, PDF page 41",Foreign debt payments of the public sector made from the reserves
+hsf_usd25,410.8,US$ m,Fiscal 2025,cbar25,"Management of the reserves, PDF page 41",Transfers into the reserves from the Heritage and Stabilisation Fund
+loans_usd25,300.6,US$ m,Fiscal 2025,cbar25,"Management of the reserves, PDF page 41",Multilateral loans received into the reserves
+budget26_oil,11.254,TT$ bn,Fiscal 2026 budget,bs26,PDF page 29,“Oil revenue” in the fiscal 2026 budget; total revenue TT$55.367bn
+budget26_energy,15.2331,TT$ bn,Fiscal 2026 budget,roe26,PDF page 110,"“Energy Sector Revenue was expected to yield 27.5 percent or $15,233.1 million” in the same budget; total revenue TT$55,366.8m"

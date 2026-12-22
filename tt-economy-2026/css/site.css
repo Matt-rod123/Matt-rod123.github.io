@@ -120,6 +120,7 @@ section > .wrap > h2 { margin-bottom: clamp(24px, 3vw, 40px); }
 .plot text { font-family: var(--sans); font-size: 13px; fill: var(--ink2); }
 .plot .lb { fill: var(--ink); font-weight: 600; }
 .plot .on { fill: #fff; font-weight: 600; }
+.plot .tl { fill: var(--ink); }
 .plot .lg { fill: var(--ink); font-size: 14px; font-weight: 600; }
 .plot .halo { paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
 .ff { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 20px; margin-top: 8px; font-size: 13px; line-height: 1.45; color: var(--ink2); }

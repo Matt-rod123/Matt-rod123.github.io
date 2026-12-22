@@ -169,10 +169,10 @@ def ledger():
 FILES = [
     ("derived.json", "All calculated figures, with formula and source"), ("model_defaults.json", "All simulated figures at the opening settings"),
     ("facts.csv", "Published figures quoted directly, with location in the source"), ("sources.csv", "Source list"), ("raw_files.csv", "Address of each official file and series used"),
-    ("annual.csv", "Yearly series: reserves, balance of payments, GDP, exchange market, births, debt"), ("neighbour.csv", "Jamaica and Trinidad and Tobago: reserves, exchange rate, GDP, current account"),
+    ("annual.csv", "Yearly series: reserves, balance of payments, GDP, exchange market, births, debt"), ("bop_before_2011.csv", "External accounts, 2005 to 2010, as first published"), ("neighbour.csv", "Jamaica and Trinidad and Tobago: reserves, exchange rate, GDP, current account"),
     ("reserves_monthly.csv", "Net reserves and import cover by month"), ("reserves_quarterly.csv", "Net reserves by quarter, 2018 to 2023"),
     ("fiscal.csv", "Central government accounts by fiscal year"), ("fiscal_partyear.csv", "Energy revenue and spending within the year"), ("imf_energy_revenue.csv", "Energy revenue, IMF definition, with projections"),
-    ("fx_market_periods.csv", "Dollars bought from and sold to the public, part years"), ("fx_market_monthly.csv", "Dollars bought and sold by month"), ("fx_deposits_by_size.csv", "Foreign-currency deposits by size of account"),
+    ("fx_market_periods.csv", "Dollars bought from and sold to the public, part years"), ("fx_market_monthly.csv", "Dollars bought and sold by month"), ("dollar_flows.csv", "Energy tax paid in dollars, dollars sold to banks and Central Bank sales, by fiscal year"), ("fx_deposits_by_size.csv", "Foreign-currency deposits by size of account"),
     ("commodity_prices.csv", "Energy prices by quarter"), ("brent_annual.csv", "Brent, yearly average"), ("brent_fiscal.csv", "Brent, fiscal-year average"),
     ("gas_monthly.csv", "Gas output, EOG's part of it, and use by month"), ("plants_monthly.csv", "Output of LNG trains and petrochemical plants by month"), ("gas_projects.csv", "Seven gas projects: first gas and peak"),
     ("gdp_quarterly.csv", "Quarterly GDP by industry"), ("production_index.csv", "Index of Domestic Production by industry"), ("hours_index.csv", "Index of hours worked by industry"), ("producer_prices.csv", "Producer price index by line"),

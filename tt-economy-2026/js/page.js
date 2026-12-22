@@ -102,8 +102,8 @@
   $("b-reset").addEventListener("click", function () { Object.assign(S.bench, M.BENCH_DEFAULT); bench(); });
 
   var RACE = [["r-dec", "decline", function (v) { return num(100 * v, 1) + "% a year"; }], ["r-del", "delay", function (v) { return v === 0 ? "not at all" : num(12 * v) + " months"; }], ["r-sha", "delivered", pct],
-    ["r-bre", "brent", function (v) { return "US$" + num(v); }], ["r-bor", "borrow", function (v) { return "US$" + num(v) + "m"; }], ["r-mov", "move", function (v) { return v ? "+" + pct(v) : "none"; }], ["r-pow", "power", function (v) { return v ? pct(v) : "none"; }]];
-  var PRE = { hold: {}, all: { delay: 0, delivered: 1 }, power: { power: .3 }, move: { move: .25 }, noborrow: { borrow: 0 } };
+    ["r-bre", "brent", function (v) { return "US$" + num(v); }], ["r-bor", "borrow", function (v) { return "US$" + num(v) + "m"; }], ["r-mov", "move", function (v) { return v ? "+" + pct(v) : "none"; }], ["r-buy", "buyers", function (v) { return num(v, 2) + "%"; }], ["r-pow", "power", function (v) { return v ? pct(v) : "none"; }]];
+  var PRE = { hold: {}, all: { delay: 0, delivered: 1 }, power: { power: .3 }, move: { move: .25 }, bare: { borrow: 0 } };
   var queued = false;
   function race(runs) {
     RACE.forEach(function (b) { $(b[0]).value = S.race[b[1]]; $(b[0] + "-o").textContent = b[2](S.race[b[1]]); track($(b[0])); });
@@ -112,6 +112,7 @@
       var q = Object.assign({}, M.RACE_DEFAULT, PRE[b.dataset.p]);
       b.setAttribute("aria-pressed", String(Object.keys(q).every(function (k) { return Math.abs(q[k] - S.race[k]) < 1e-9; })));
     });
+    $("r-buy-n").textContent = S.race.move ? "At these settings a dearer dollar closes US$" + num(M.dearer(S.race)) + "m a year of the public’s shortfall" : "Counts only when the price of a dollar moves";
     tiles($("r-tiles"), [
       [num(o.risk) + "%", "of paths fall below three months of imports before 2032"],
       [last(o.res)[2] < 50 ? "Nil" : "US$" + num(last(o.res)[2] / 1000, 1) + "bn", "median reserves at the end of 2031, against US$" + num(window.TT.v.res_now, 1) + "bn now"],

@@ -1,10 +1,10 @@
 <section class="hero" id="top">
 <div class="wrap">
-<h1>Trinidad and Tobago held its prices still, so the economy moved instead</h1>
-<p class="stand">The dollar, the policy rate, water, electricity and petrol are priced by decision, and for years the decision has mostly been to leave them alone. The adjustment went into quantities: gas, jobs, births, foreign exchange and the state's savings. The energy boom of 2026 shows how far. Energy prices rose by half. Gas output, energy taxes from April to June and the supply of dollars to the banks all fell.</p>
-<x-fig id="held" src="meei wb cbtt_dp26 cbtt_mpr26 cbtt_mpr21 cso_lfs ric_wasa ric_fd" tall>
-What was held and what gave way
-Index, 2014 = 100 (dollars sold to the public: 2015 = 100). The last gas point is the average of January to June 2026.
+<h1>Trinidad and Tobago lost two-fifths of its gas and held its prices still</h1>
+<p class="stand">Gas output is {{gas_fall_2014|0||%}} lower than in 2014. The price of a US dollar, of water and of electricity has hardly moved. When prices do not share a loss, it lands somewhere else: here on the foreign reserves, the state's savings, the unpaid bills of state companies and the plants cut off as gas ran short. In the simulation below, holding on until new gas arrives is close to an even bet.</p>
+<x-fig id="held" src="meei wb cbtt_dp26 cbtt_mpr26 cbtt_mpr21 imf26120 ric_wasa ric_fd" tall>
+What was lost, what was held and what gave way
+Index, 2014 = 100 (dollars sold and state deposits: 2015 = 100). The last gas point is the average of January to June 2026. State deposits are those at all financial institutions and end in 2024.
 </x-fig>
 <p class="by">22 December 2026. Anything with a dotted underline opens its calculation or source.</p>
 </div>
@@ -14,26 +14,26 @@ Index, 2014 = 100 (dollars sold to the public: 2015 = 100). The last gas point i
 <div class="wrap">
 <h2>What the numbers show</h2>
 <ul class="finds">
-<li><b>{{−~gas_q2_change~a1~%}}</b><p>Gas output in April to June 2026, against a year earlier. Energy prices were {{px_ecpi_q2|0||%}} higher and the state's energy revenue was {{erev_q2|a0||%}} lower.</p></li>
-<li><b>{{fx_elast|1*10||%}}</b><p>Rise in dollars reaching the banks for each 10% rise in exports. Exporters sell what their local bills require.</p></li>
+<li><b>{{−~gas_q2_change~a1~%}}</b><p>Gas output in April to June 2026, against a year earlier. Energy prices were {{px_ecpi_q2|0||%}} higher. The state's energy revenue was {{erev_q2|a0||%}} lower.</p></li>
+<li><b>{{tax_elast|0*10||%}} and {{fx_elast|0*10||%}}</b><p>Rise in energy tax paid in dollars, and in dollars sold to banks, for each 10% rise in exports. Through boom and slump the Central Bank's own sales to banks have stayed between {{US$~deal_lo~2~bn}} and {{US$~deal_hi~2~bn}} a year since 2020.</p></li>
 <li><b>{{US$~neo_sum~1~bn}}</b><p>The part of a {{US$~ca_sum~1~bn}} external surplus since 2011 that the accounts cannot trace.</p></li>
-<li><b>{{US$~und_counter~1~bn}}</b><p>Where reserves would stand without foreign borrowing and fund withdrawals since 2020. The published figure is {{US$~res_now~1~bn}}.</p></li>
+<li><b>{{US$~topup_sum~1~bn}}</b><p>Put into the reserves over six years from the savings fund, foreign loans and an IMF allocation. They fell by {{US$~res_fall_6y~1~bn}} all the same, to {{US$~res_now~1~bn}}.</p></li>
 <li><b>{{rep5_now|0||%}}</b><p>Share of the production index, by weight, that has repeated one growth rate for five quarters or longer. Among manufacturers alone it is {{rep5_mfg|0||%}}.</p></li>
-<li><b>{{sim_hold_risk|0||%}}</b><p>Simulated chance that reserves drop below three months of imports before 2032 if policy holds, new gas comes late and oil settles near US$72. Moving the dollar by a quarter cuts it to {{sim_move_risk|0||%}}.</p></li>
+<li><b>{{sim_hold_risk|0||%}}</b><p>Simulated chance that reserves drop below three months of imports before 2032 if policy holds, new gas comes late and oil settles near US$72. Moving the dollar by a quarter cuts it to {{sim_move_risk|0||%}}, or to {{sim_weak_risk|0||%}} if buyers barely respond.</p></li>
 </ul>
 </div>
 </section>
 
 <section id="test">
 <div class="wrap">
-<h2>The boom raised prices and little else</h2>
+<h2>So far the boom has raised prices and little else</h2>
 <div class="row">
 <div class="txt">
 <p>[[War effectively closed the Strait of Hormuz|cbtt_mpr26|“The conflict’s abrupt intensification, resulting in the collapse of commerce via the Strait of Hormuz”, after action began in late February 2026]] in early 2026 and handed Trinidad and Tobago the shock an energy exporter is supposed to want. Brent averaged {{US$~brent_q2~0}} a barrel in April to June, {{px_brent_q2|0||%}} above a year earlier. Ammonia nearly doubled. The Central Bank's index of the country's energy prices rose {{px_ecpi_q2|0||%}}.</p>
 <p>Volumes fell anyway. Gas output dropped {{gas_q2_change|a1||%}} and ammonia {{vol_ammonia_q2|a0||%}}. [[Urea output was zero|meei revival|Table 3 of the 2026 bulletin shows no urea in April to June 2026, against 156,100 tonnes a year earlier]], its plant shut since October 2025. The Ministry of Finance expects real GDP to shrink {{gdp_2026|a1||%}} this year.</p>
-<p>Money followed the volumes. Banks bought {{fxbuy_11m|a1||%}} fewer US dollars from the public in the eleven months to August. The state collected {{erev_q2|a0||%}} less from energy in April to June than a year before, and {{erev_9m|a0||%}} less over the nine months from October.</p>
+<p>The money has not followed either. The state collected {{erev_q2|a0||%}} less from energy in April to June than a year before, and {{erev_9m|a0||%}} less over the nine months from October. Banks bought {{fxbuy_od|a0||%}} fewer US dollars from the public in the last quarter of 2025 and {{fxbuy_ja|a0||%}} fewer in January to April 2026, then {{fxbuy_ma|0||%}} more in May to August. [[Energy companies sold slightly more in January to April|cbtt_mpr26|“The decrease in purchases emerged despite a 2.2 per cent increase in conversions by energy companies relative to the same period in 2025”]], so that fall came from everyone else.</p>
 <p>Some of that is timing, because taxes trail prices. The Ministry's full-year estimate puts energy revenue at {{TT$~energy_fy26~1~bn}}, {{erev_fy26_growth|0||%}} above fiscal 2025. To get there, about {{erev_last_q_share|0||%}} of the year's total has to arrive in the last three months, helped by [[late payments for fiscal 2023, 2024 and 2025|roe26|Revenue section: energy companies made fiscal 2023, 2024 and 2025 payments in fiscal 2026]].</p>
-<p>The boom of 2022 points the same way. Exports rose by {{US$~fx_x_2122~1~bn}} that year and dollars sold to local banks by {{US$~fx_b_2122~1~bn}}, or {{fx_pass_2122|0}} cents for each extra dollar earned.</p>
+<p>The boom of 2022 is the benchmark. Gas output rose {{gas_2122|0||%}} that year. Energy revenue came to {{erev_x_2122|1}} times the year before, and tax paid in US dollars went from {{US$~taxd_21~1~bn}} to {{US$~taxd_22~1~bn}}. The reserves fell by {{US$~res_change_22~a0~m}} all the same.</p>
 </div>
 <x-fig id="shock" src="cbtt_dp26 meei">
 Prices up, output down
@@ -47,7 +47,7 @@ Change from April–June 2025 to April–June 2026, %. Price is the internationa
 <p class="eq" aria-label="Quantity traded equals the smaller of demand and supply at the held price"><i>q</i> = min { <i>D</i>(<i>p̄</i>), <i>S</i>(<i>p̄</i>) }</p>
 </div>
 <div class="txt">
-<p>For gas the short side is supply: [[the IMF's May report expects little extra output from higher prices|imf26120|“Higher energy prices are not anticipated to materially boost energy sector growth, reflecting capacity constraints”]] because capacity is the limit. For dollars it is supply again, for a reason set out below. A better price abroad then changes what a cargo is worth and leaves the number of cargoes alone.</p>
+<p>For gas the short side is supply: [[the IMF's May report expects little extra output from higher prices|imf26120|“Higher energy prices are not anticipated to materially boost energy sector growth, reflecting capacity constraints”]] because capacity is the limit. For dollars at the bank counter it is supply again, for reasons set out below. A better price abroad then changes what a cargo is worth and leaves the number of cargoes alone.</p>
 <p>The equation is also a guide to reading the country. A held price looks calm because someone is holding it. The news is in the quantities.</p>
 </div>
 </div>
@@ -59,13 +59,13 @@ Change from April–June 2025 to April–June 2026, %. Price is the internationa
 <h2>Every held price has a bill, and someone else pays it</h2>
 <div class="row">
 <div class="txt"><p>A price that does not move still costs something. The cost turns up as a queue, a debt or a closed plant. No party owns the habit: governments led by both main parties have held these prices.</p></div>
-<div class="txt"><p>Producer prices, wages and pensions follow the same pattern further down this page. The five below are set outright by the state or its central bank.</p></div>
+<div class="txt"><p>Producer prices and National Insurance follow the same pattern further down this page. The five below are set outright by the state or its central bank.</p></div>
 </div>
 <div class="board" role="table" aria-label="Held prices, how long they have been held, and where the cost went">
 <div class="bh" role="row"><span role="columnheader">Price</span><span role="columnheader" class="ax"><i style="left:0%">1990</i><i style="left:27.03%">2000</i><i style="left:54.05%">2010</i><i style="left:81.08%">2020</i></span><span role="columnheader">Where the cost went</span></div>
 <div class="br" role="row"><span role="cell"><b>Water</b>household tariff</span><span role="cell" class="tk"><i style="left:10.5%;right:0">since {{water_year|0y}}</i></span><span role="cell">The water authority lost {{TT$~wasa_loss~0~m}} on operations in eight months.</span></div>
 <div class="br" role="row"><span role="cell"><b>Electricity</b>base rates</span><span role="cell" class="tk"><i style="left:52.5%;right:0">since {{elec_year|0y}}</i></span><span role="cell">The power company owes the state gas company {{TT$~ttec_ngc~1~bn}}.</span></div>
-<div class="br" role="row"><span role="cell"><b>US dollar</b>{{TT$~rate_now~2}}</span><span role="cell" class="tk"><i class="flip" style="left:71%;right:0"><span>since about 2016</span></i></span><span role="cell">Reserves are down {{res_fall_2014|0||%}} since 2014 and banks ration what is left.</span></div>
+<div class="br" role="row"><span role="cell"><b>US dollar</b>{{TT$~rate_now~2}}</span><span role="cell" class="tk"><i class="flip" style="left:71%;right:0"><span>since about 2016</span></i></span><span role="cell">The Central Bank sold banks {{US$~cbtt_ten~1~bn}} in ten years, and they ration what they have.</span></div>
 <div class="br" role="row"><span role="cell"><b>Policy rate</b>{{repo|2||%}}</span><span role="cell" class="tk"><i class="flip" style="left:81.5%;right:0"><span>since 2020</span></i></span><span role="cell">Three-month TT bills pay {{tb_gap|2}} points less than American ones.</span></div>
 <div class="br" role="row"><span role="cell"><b>Super petrol</b>{{TT$~petrol_price~2}} a litre</span><span role="cell" class="tk"><i class="short" style="left:96.7%;right:0"></i><em>cut in October 2025, then held</em></span><span role="cell">Fuel subsidy of {{TT$~petrol_cost~0~m}} in fiscal 2026.</span></div>
 </div>
@@ -85,17 +85,23 @@ Change from April–June 2025 to April–June 2026, %. Price is the internationa
 
 <section id="dollar">
 <div class="wrap">
-<h2>A US dollar here is a tax receipt</h2>
+<h2>Dollars come home by two routes</h2>
+<p class="lead">Energy companies earn US dollars abroad. They pay part of their tax in US dollars, straight into the Central Bank's reserves. For the rest of the local bill, which is wages, suppliers and other tax, they sell dollars to a bank and pay in TT dollars.</p>
+<x-fig id="circuit" src="cbar25 cbtt_dp25" tall>
+Where the dollars came from and where they went
+Fiscal 2025, US$ bn. The items on the Central Bank's side explain the fall in its reserves to within US$3m. Banks made up a small difference from their own balances.
+</x-fig>
 <div class="row">
 <div class="txt">
-<p>Energy companies earn US dollars and sell the amount they need to pay taxes, wages and suppliers in TT dollars. [[The IMF puts them at about three-quarters|imf26120|Box 1: “The dominant source of FX is the energy sector, accounting for about three-quarters of supply”]] of the market's supply. The flow of dollars into the banks therefore follows the size of a local bill, and only loosely the size of exports.</p>
-<p>The data agree. Between 2015 and 2025 a 10% rise in exports came with a {{fx_elast|1*10||%}} rise in dollars sold to banks (standard error {{fx_elast_se|1*10}} points, eleven years). Energy tax in fiscal 2025 equalled {{tax_to_conv|0||%}} of the dollars that energy companies are estimated to have sold that year. Most dollars that reach a bank counter are on their way to the Treasury.</p>
-<p>Two odd results follow. The first is that paying the state's debts can deepen the shortage. The government says it inherited {{TT$~refunds_owed~1~bn}} in overdue VAT and tax refunds. Each TT$1bn refunded to an exporter is {{US$~refund_per_bn~0~m}} it no longer has to sell, and [[the IMF reports that large refunds in 2023 and 2025 had this effect|imf26120|Box 1: “several energy companies received large VAT refunds which reduced the amount of FX they needed to convert to TT$”]]. How much of the backlog belongs to exporters is not published.</p>
-<p>The second is that a cheaper TT dollar brings out fewer US dollars from the sellers who matter most. Tax on dollar profits rises with the exchange rate. Wages and supplier invoices do not, and fewer US dollars settle them.</p>
+<p>Tax paid in dollars swings more than exports do. Sales to banks swing less. From fiscal 2015 to 2025 a 10% rise in exports came with {{tax_elast|0*10||%}} more tax paid in dollars (standard error {{tax_elast_se|0*10}} points) and {{fx_elast|0*10||%}} more dollars sold to banks ({{fx_elast_se|0*10}}). Together they have brought home {{home_share|0}} cents of each export dollar since fiscal 2022.</p>
+<p>A windfall in tax dollars does not reach the queue at the bank. In fiscal 2022 the Central Bank took in {{US$~taxd_22~1~bn}} of energy tax, more than three times the year before. [[Special facilities, foreign debt and the savings fund took out about US$1.6bn|cbar|Annual Report 2022, PDF page 34: “disbursements of US$0.9 billion to various foreign exchange facilities, Central Government debt payments of US$0.5 billion and other Government payments totaling US$0.2 billion”, and US$164.0 million deposited in the fund]]. Its sales to banks that year were {{US$~deal_lo~2~bn}}, the lowest of the eleven years. The length of the queue is set by this allotment as well as by exports.</p>
+<p>Two odd results follow. The first is that paying the state's debts can deepen the shortage. The government says it inherited {{TT$~refunds_owed~1~bn}} in overdue VAT and tax refunds. Each TT$1bn refunded to an exporter is {{US$~refund_per_bn~0~m}} it no longer has to sell. [[The Central Bank gave this as the reason for the fall in 2023|cbar imf26120|Annual Report 2023, PDF page 28: “lower conversions of foreign exchange to settle TT dollar obligations by energy sector companies which benefitted from the encashment of VAT bonds”. The IMF reports the same for 2023 and 2025]]. How much of the backlog belongs to exporters is not published.</p>
+<p>The second is that a cheaper TT dollar may bring out fewer US dollars from energy companies. Tax on dollar profits rises with the exchange rate and takes as many US dollars to pay as before. Wages and invoices set in TT dollars take fewer. Tax paid in TT dollars came to {{local_tax_share|0||%}} of what these companies sold to banks in fiscal 2025, so up to {{fixed_ceiling|0*100||%}} could work the second way.</p>
+<p>The state would like more of the first route. [[The 2025 budget proposed that all energy tax be paid in US dollars|bs25|“we plan to introduce legislation to encourage energy sector companies to remit all their taxes to the Government in US Dollars. Currently, only 50 percent of energy sector taxes are paid in US Dollars”]]. On fiscal 2025 figures that would move {{US$~tt_tax_25~0~m}} a year from the banks to the Central Bank, {{tax_shift|0||%}} of what banks buy from the public, and add nothing to the total. No source found says whether the plan is still alive.</p>
 </div>
-<x-fig id="scatter" src="cbtt_mpr26 cbtt_mpr21 wb">
-Exports double, dollar sales do not
-Exports of goods and services against US dollars sold to banks by the public, each year from 2015 to 2025, US$ bn, log scales
+<x-fig id="scatter" src="cbar cbar25 wb">
+Tax in dollars swings with exports; sales to banks move half as much
+Each fiscal year from 2015 to 2025, US$ bn, log scales. Exports are goods and services: a quarter of the calendar year before and three quarters of the year itself.
 </x-fig>
 </div>
 </div>
@@ -108,14 +114,14 @@ Exports of goods and services against US dollars sold to banks by the public, ea
 <div class="sim">
 <div class="ctl">
 <label for="b-eps">Buyers cut back by<output id="b-eps-o"></output><small>for each 1% rise in the price of a dollar</small></label><input type="range" id="b-eps" min="0.2" max="1.5" step="0.05" value="0.8">
-<label for="b-fix">Share of energy companies' local bills fixed in TT dollars<output id="b-fix-o"></output><small>published nowhere; at least {{tt_fixed_floor|0*100||%}} if only taxes move with the dollar</small></label><input type="range" id="b-fix" min="0" max="1" step="0.05" value="0.4">
+<label for="b-fix">Share of energy companies' local bills fixed in TT dollars<output id="b-fix-o"></output><small>published nowhere; at most {{fixed_ceiling|0*100||%}} on fiscal 2025 figures</small></label><input type="range" id="b-fix" min="0" max="1" step="0.05" value="0.4">
 <label for="b-sup">Other sellers bring in<output id="b-sup-o"></output><small>more for each 1% rise</small></label><input type="range" id="b-sup" min="0" max="1" step="0.05" value="0.3">
 <label for="b-que">Demand already going unmet<output id="b-que-o"></output><small>not measured by anyone, so it starts at zero</small></label><input type="range" id="b-que" min="0" max="3000" step="100" value="0">
 <button type="button" id="b-reset" class="btn">Back to the opening settings</button>
 </div>
 <div class="out">
 <div class="tiles" id="b-tiles" aria-live="polite"></div>
-<x-fig id="bench" src="cbtt_mpr26 imf26120 roe26" bare>
+<x-fig id="bench" src="cbtt_mpr26 cbar25 imf26120 roe26" bare>
 The market for US dollars, 2025
 US$ bn a year across, TT$ per US dollar up. Simulated from the settings; the starting point is the actual 2025 market.
 </x-fig>
@@ -123,7 +129,7 @@ US$ bn a year across, TT$ per US dollar up. Simulated from the settings; the sta
 </div>
 <div class="row">
 <div class="txt">
-<p>At the opening settings the market clears at {{TT$~bench_rate~2}}. Leave out the tax-receipt effect, as a textbook would, and the answer is {{TT$~bench_text~2}}. Once more than {{phi_crit|0||%}} of energy companies' local bills are fixed in TT dollars, a dearer dollar lowers total supply, and the whole adjustment has to come from buyers. This is arithmetic on assumed responses, not a forecast. If {{US$~queue_step~0*0.001~bn}} a year of demand is going unmet, the clearing price is {{TT$~bench_queue_rate~2}}.</p>
+<p>At the opening settings the market clears at {{TT$~bench_rate~2}}. Leave out the bills fixed in TT dollars, as a textbook would, and the answer is {{TT$~bench_text~2}}. Once more than {{phi_crit|0||%}} of energy companies' local bills are fixed that way, a dearer dollar lowers total supply, and the whole adjustment has to come from buyers. How far they would cut back is the number that matters most, and nobody has measured it here. If they respond as little as the IMF assumes for imports, 0.25% for each 1%, the clearing price is {{TT$~bench_weak_rate~2}}. This is arithmetic on assumed responses, not a forecast. If {{US$~queue_step~0*0.001~bn}} a year of demand is going unmet, the opening answer rises to {{TT$~bench_queue_rate~2}}.</p>
 </div>
 <div class="txt">
 <p>The IMF's numbers allow a check from outside. Its [[standard responses of exports and imports to the exchange rate|ebalite|“Import elasticity: 0.25” and “Export elasticity: -0.46”]], applied to this country's trade, give {{eba_eta|2}}, and its report on Trinidad and Tobago uses {{imf_ca_eta|1}}. If every export responded, the 2025 gap of {{US$~fx_gap_2025~1~bn}} between what the public bought and what it sold would close at {{TT$~fx_imf_all~2}}. Energy is {{energy_x_share|0||%}} of exports and is limited by gas. Hold it fixed and the price is {{TT$~fx_imf_fixed~2}}. Both come before any rise in local prices and assume that every extra dollar reaches a bank.</p>
@@ -154,23 +160,35 @@ Foreign-currency deposits at commercial banks, second quarter of 2023, by size o
 <h2>US$24bn of the surplus has no address</h2>
 <div class="row">
 <div class="txt">
-<p>From 2011 to 2025 the country earned {{US$~ca_sum~1~bn}} more from the world than it paid out. A surplus has to become a foreign asset somewhere. The accounts record {{US$~neo_sum~1~bn}} of it, {{neo_share|0||%}}, as net errors and omissions: the balancing line for money that nobody can trace.</p>
-<p>Honest mistakes should fall on both sides of zero. These were negative in {{neo_neg|0}} of 15 years, which a fair coin manages about once in 2,000 tries ({{neo_sign_p|2||%}}). Change the start year in the chart and the missing share runs from {{neo_share_min|0||%}} to {{neo_share_max|0||%}}.</p>
-<p>There are two readings. Residents sent money out without recording it, or imports were bigger than recorded and the surplus was never that large. The dollars left either way. Revisions favour the second reading for recent years: [[travel imports were raised from 2023|imf26120|“a large upward revision to travel imports from 2023”]], and the share since 2022 is {{neo_share_2022_25|0||%}}. A 2021 study by the UN's regional commission put eight years of losses from missing transfer-pricing rules at {{US$~eclac~1~bn}}.</p>
+<p>From 2011 to 2025 the country earned {{US$~ca_sum~1~bn}} more from the world than it paid out. A surplus has to become a foreign asset somewhere. The accounts put {{US$~neo_sum~1~bn}} of it, {{neo_share|0||%}}, under net errors and omissions: the balancing line for money that nobody recorded.</p>
+<p>Random mistakes should fall on both sides of zero. These were negative in {{neo_neg|0}} of 15 years, which a fair coin manages about once in 2,000 tries ({{neo_sign_p|2||%}}). That rules out chance. It does not rule out the same thing being missed every year. Change the start year in the chart and the missing share runs from {{neo_share_min|0||%}} to {{neo_share_max|0||%}}.</p>
+<p>The Central Bank's explanation is [[incomplete surveys and poorly measured travel spending|gd_errors|“errors by reporting agencies, and more so incomplete coverage of transactions constitute the errors and omissions”, with travel expenses and the response rate to company surveys named as the two causes]]. A former deputy governor says [[the money has been spent|gd_spent|Terrence Farrell: “not missing at all as we have already spent it and consumed it”]]. Then imports were bigger than recorded and the surplus was never that large. The other reading is that residents sent money out without recording it. The dollars left either way. Revisions favour the first reading for recent years: [[travel imports were raised from 2023|imf26120|“a large upward revision to travel imports from 2023”]], and the share since 2022 is {{neo_share_2022_25|0||%}}.</p>
 </div>
 <x-fig id="leak" src="wb">
 Surplus earned, and surplus nobody can trace
 Running total from the start year to 2025, US$ bn
-<div class="one"><label for="l-from">Start counting in <output id="l-from-o"></output></label><input type="range" id="l-from" min="2005" max="2021" step="1" value="2011"><p class="read" id="l-read" aria-live="polite"></p></div>
+<div class="one"><label for="l-from">Start counting in <output id="l-from-o"></output></label><input type="range" id="l-from" min="2011" max="2021" step="1" value="2011"><p class="read" id="l-read" aria-live="polite"></p></div>
+</x-fig>
+</div>
+<div class="row flip">
+<div class="txt">
+<h3>The gap is older than its name</h3>
+<p>[[The line turned large in 2011|gd_spent|The economist Marla Dukharan drew attention to it in 2024: it “suddenly became large and negative in 2011”]], as if something broke that year. What changed was [[the way the accounts are drawn up|bop11|Box 1, PDF page 11: improvements “starting in 2011, means that data for previous years may not be strictly comparable in some instances. This is particularly true for the investment income and the capital and financial account”]]. Until then the Central Bank entered the outflow as private capital, in [[a line that included errors and omissions|bop11|Table 1C, PDF page 26: “Includes Other Investment, Portfolio Investment and Net Errors and Omissions”]] and [[was partly an estimate|aes13|Table A.33(A), note to “Other Investment”, PDF page 93: “Represents estimated short-term foreign capital”]].</p>
+<p>From 2005 to 2010 that line came to {{US$~pre11_other~1~bn}} against a surplus of {{US$~pre11_ca~1~bn}}, or {{pre11_share|0||%}}. Only {{US$~pre11_err~1~bn}} of it was labelled as errors. For twenty years, then, most of the recorded surplus has been set against an estimate or a balancing item.</p>
+</div>
+<x-fig id="older" src="bop11 wb">
+The surplus each year, and what the accounts set against it
+US$ bn. Before 2011 the line also holds some recorded investment abroad, so the two colours are not strictly comparable.
 </x-fig>
 </div>
 <div class="row">
 <div class="txt">
 <h3>Was the gas saved or spent?</h3>
-<p>A country that sells its gas stays as rich if it turns the gas into other assets. From 2011 to 2020, on World Bank estimates, {{US$~hart_dep~1~bn}} of energy came out of the ground. After investment, wear on existing capital and the current account, the country's capital and foreign assets, net of the energy used up, still grew by {{US$~hart_net~1~bn}}.</p>
+<p>A country that sells its gas stays as rich if it turns the gas into other assets. The World Bank puts the value of the energy used up from 2011 to 2020 at {{US$~hart_dep~1~bn}}. Add up investment and the surplus with the rest of the world, take off wear on existing capital and that energy, and the country still came out {{US$~hart_net~1~bn}} ahead.</p>
 </div>
 <div class="txt pad">
-<p>Count the errors as money gone and they shrank by {{US$~hart_net_neo~a1~bn}}. Whether the last rich decade of gas was saved or spent turns on one line that no one has explained.</p>
+<p>Count the errors as money gone and it ended {{US$~hart_net_neo~a1~bn}} behind. Whether the last rich decade of gas was saved or spent turns on one line of the accounts that the public data cannot settle.</p>
+</div>
 </div>
 </div>
 </div>
@@ -178,13 +196,13 @@ Running total from the start year to 2025, US$ bn
 
 <section id="reserves">
 <div class="wrap">
-<h2>The reserves are on loan</h2>
+<h2>The reserves were topped up and still fell</h2>
 <div class="row">
 <div class="txt">
 <p>Net reserves stood at {{US$~res_now~2~bn}} at the end of August 2026, {{US$~res_change_26~0~m}} more than in September 2025. Over the fiscal year the state raised {{US$~ext_26~0~m}} abroad, net of repayments and including {{US$~hsf_draw~0~m}} from the Heritage and Stabilisation Fund.</p>
-<p>Subtract foreign borrowing, fund withdrawals and the IMF's special allocation of 2021, and the underlying account has lost money in each of the last six fiscal years: {{US$~und_sum~1~bn}} in all. Without the outside money reserves would be {{US$~und_counter~2~bn}}.</p>
+<p>Since fiscal 2021 the reserves have been given {{US$~topup_fund~1~bn}} from the fund, {{US$~topup_loans~1~bn}} of net foreign loans to the state and {{US$~topup_imf~1~bn}} from an IMF allocation. They fell by {{US$~res_fall_6y~1~bn}} all the same. Everything else together lost {{US$~und_sum~1~bn}}, and lost money in each of the six years.</p>
 <p>The loss did shrink in fiscal 2026, to {{US$~und_26~a0~m}} from {{US$~und_25~a0~m}}, so the boom brought some relief. A kinder reading counts the fund as the country's own money, which it is. The six-year loss is then {{US$~und_own_fund~1~bn}} and fiscal 2026 about breaks even. The fund is smaller by the same amount.</p>
-<p>What would stop it? Across those years each extra dollar of energy revenue improved the underlying flow by {{und_slope|0*100}} cents, and the flow reaches zero when energy revenue is {{US$~und_breakeven~1~bn}}. Fiscal 2026 is estimated at {{US$~erev_fy26_usd~1~bn}}. The boom of fiscal 2022 reached {{US$~erev_fy22_usd~1~bn}}. Six observations make a rough line (R² {{und_r2|2}}), but the economy is at half the mark.</p>
+<p>What would stop it? Across those years each extra dollar of energy revenue improved the underlying flow by {{und_slope|0*100}} cents (standard error {{und_slope_se|0*100}}). The tax paid straight into the reserves gives a cross-check: it rises by {{doors_slope|0*100}} cents (standard error {{doors_slope_se|0*100}}). On the fitted line the loss ends when energy revenue reaches {{US$~und_breakeven~1~bn}}. Fiscal 2026 is estimated at {{US$~erev_fy26_usd~1~bn}}, and the boom of fiscal 2022 reached {{US$~erev_fy22_usd~1~bn}}. Six observations leave that mark loose. The 95% range starts at {{US$~und_be_low~1~bn}} and has no upper end.</p>
 </div>
 <x-fig id="loan" src="cbtt_eb24 cbtt_dp25 cbtt_dp26 roe26">
 Reserves with and without the outside money
@@ -204,8 +222,8 @@ Published import cover, months of imports
 <div class="row">
 <div class="txt">
 <h3>The neighbour that let its price move</h3>
-<p>Jamaica is the nearest thing to a control. A US dollar cost {{jam_fx|0||%}} more in Jamaican dollars in 2025 than in 2014, against {{tto_fx|0||%}} more in TT dollars. Since 2010 Jamaica has run a cumulative current-account deficit of {{US$~jam_ca_sum~a1~bn}} and added {{US$~jam_res_gain~1~bn}} to its reserves. Trinidad and Tobago ran a surplus of {{US$~ca_sum~1~bn}} and lost {{US$~res_loss_2010~1~bn}}. Jamaica's reserves passed Trinidad and Tobago's in 2024.</p>
-<p>The comparison is not clean. Jamaica also cut its public debt, receives large remittances and never had gas to lose. It does show a small Caribbean economy letting its currency go and ending with more dollars at the central bank. Real GDP since 2014 is up {{jam_gdp|0||%}} there and down {{gdp_wb_fall|0||%}} here.</p>
+<p>Jamaica is the nearest thing to a control. A US dollar cost {{jam_fx|0||%}} more in Jamaican dollars in 2025 than in 2014, against {{tto_fx|0||%}} more in TT dollars. Since 2010 Jamaica has run a cumulative current-account deficit of {{US$~jam_ca_sum~a1~bn}} and added {{US$~jam_res_gain~1~bn}} to its reserves, which took {{US$~jam_inflow~1~bn}} of net inflows on the rest of its accounts. Trinidad and Tobago ran a surplus of {{US$~ca_sum~1~bn}} and lost {{US$~res_loss_2010~1~bn}}. Jamaica's reserves passed Trinidad and Tobago's in 2024.</p>
+<p>The comparison is not clean. These exchange rates are not adjusted for inflation, and Jamaica also cut its public debt, receives large remittances and never had gas to lose. It does show a small Caribbean economy letting its currency go and ending with more dollars at the central bank. Real GDP since 2014 is up {{jam_gdp|0||%}} there and down {{gdp_wb_fall|0||%}} here.</p>
 <p>Tobago is the test inside the country, because it sells holidays and not gas. Foreign visitors arriving there by air fell from {{tob_air19|0}} in 2019 to {{tob_air25|0}} in 2025, down {{tob_air_fall|a0||%}} against {{tri_air_fall|a0||%}} for Trinidad, and by another {{tob_air_5m|a0||%}} in the first five months of 2026. The figures do not say why; flights and hotel rooms matter as well as price. The seat from Trinidad is a held price too. It cost the state {{TT$~airbridge~0~m}} in subsidy in eight months.</p>
 </div>
 <x-fig id="jamaica" src="wb">
@@ -226,7 +244,7 @@ Natural gas by use, million cubic feet a day, monthly. The gap is 2015, for whic
 <div class="row">
 <div class="txt">
 <p>Gas output averaged {{gas_2014|0}} million cubic feet a day in 2014 and {{gas_h126|0}} in the first half of 2026, a fall of {{gas_fall_2014|0||%}}. LNG absorbed {{loss_share_lng|0||%}} of the cut in use. In the past year the squeeze moved: LNG plants took {{use_lng_yoy|0||%}} more gas and ammonia plants {{use_ammonia_yoy|a0||%}} less.</p>
-<p>When a shrinking supply is shared out by contract instead of price, somebody is cut off altogether. [[The Atlas methanol plant has been idle since September 2024|methanex meei|Idled in September 2024; the bulletins show no output since]]. [[Nutrien shut its ammonia and urea complex in October 2025|revival meei|Shut in October 2025; the chief executive has since referred to “exiting Trinidad”]] and has since left. [[Methanex said in June 2026 that it would idle Titan|methanex|“unable to agree to a new natural gas contract for its Titan methanol plant”]] after failing to agree a gas contract. Ammonia has lost the most.</p>
+<p>When a shrinking supply is shared out by contract instead of price, somebody is cut off altogether. [[The Atlas methanol plant has been idle since September 2024|methanex meei|Idled in September 2024; the bulletins show no output since]]. [[Nutrien shut its ammonia and urea complex in October 2025|revival meei|Shut in October 2025; the chief executive has since referred to “exiting Trinidad”]], in a dispute over [[port access and fees as well as gas|revival|Port access was restricted by the National Energy Corporation during the dispute]], and has since left. [[Methanex said in June 2026 that it would idle Titan|methanex|“unable to agree to a new natural gas contract for its Titan methanol plant”]] after failing to agree a gas contract. Ammonia has lost the most.</p>
 <p>In the boom ammonia's price rose {{px_ammonia_q2|0||%}}, more than any other. None of its closed plants reopened.</p>
 </div>
 <x-fig id="plants" src="meei">
@@ -238,7 +256,7 @@ Output as a share of each plant's own best month, January 2016 to June 2026. Red
 <div class="txt">
 <h3>Cheap power burns the dollars that defend the cheap dollar</h3>
 <p>One use has been sheltered. Gas for power stations is down {{cut_power|0||%}} since 2014, against {{cut_lng|0||%}} for LNG and {{cut_ammonia|0||%}} for ammonia. [[The government decides what power stations pay for it|ric_fd|“The Government will determine the final price of natural gas for use in the generation of electricity”]].</p>
-<p>In 2025 a thousand cubic feet of gas earned {{US$~mcf_lng~2}} as LNG and {{US$~mcf_pet~2}} as petrochemicals. The gas burned for electricity would have brought in {{US$~power_forgone~0~m}} as LNG, equal to {{power_vs_cbtt|0||%}} of the dollars the Central Bank sold that year to hold the exchange rate. Not all of it could be saved, and only {{fx_ratio_4y|0||%}} of export earnings have lately reached the banks. The link still holds: one held price uses up the gas that pays for another.</p>
+<p>In 2025 a thousand cubic feet of gas earned {{US$~mcf_lng~2}} as LNG and {{US$~mcf_pet~2}} as petrochemicals. Sold as LNG, the gas burned for electricity would have earned {{US$~power_forgone~0~m}}. About half of export earnings come home, which leaves {{US$~power_home~0~m}}, equal to {{power_home_share|0||%}} of the dollars the Central Bank sold to banks that year. Not all of that gas could be saved. The link still holds: one held price uses up the gas that pays for another.</p>
 </div>
 <x-fig id="cuts" src="meei">
 The sheltered use
@@ -253,11 +271,11 @@ Fall in gas used, 2014 to January–June 2026, %
 <h2>The state has been the cushion, and it is thinning</h2>
 <div class="row">
 <div class="txt">
-<p>Something has to stand between a held price and its cost. Here it is the public balance sheet. Savings went first: government deposits at the Central Bank fell from {{TT$~state_dep_2021~1~bn}} in 2021 to {{TT$~state_dep_2025~1~bn}} in 2025. Then arrears. The refunds overdue when the present government took office and the power company's gas debt add up to {{arrears_gdp|1||%}} of GDP, and neither shows in the headline deficit.</p>
-<p>Investment was cut by {{capex_fall|a0||%}} between fiscal 2023 and fiscal 2026. Debt service now takes {{debt_service_share|0||%}} of revenue. The deficit is {{deficit_26|1||%}} of GDP on the Ministry's figures and {{deficit_imf|1||%}} on the IMF's.</p>
+<p>Something has to stand between a held price and its cost. Here it is the public balance sheet. Savings went first: government deposits at the Central Bank fell from {{TT$~state_dep_2021~1~bn}} in 2021 to {{TT$~state_dep_2025~1~bn}} in 2025. Then bills went unpaid. Tax refunds overdue when the present government took office came to {{refunds_gdp|1||%}} of GDP. The power company's gas debt is another {{ttec_gdp|1||%}}. One state company owes it to another, so what the first does not pay the second does not have. Neither item shows in the headline deficit.</p>
+<p>Investment was cut by {{capex_fall|a0||%}} between fiscal 2023 and fiscal 2026. Debt service took {{debt_service_share|0||%}} of revenue in fiscal 2026, against {{debt_service_share25|0||%}} the year before. Much of the jump was refinancing: {{TT$~repay_26~1~bn}} of foreign debt was repaid and {{TT$~borrow_26~1~bn}} borrowed abroad. The deficit is {{deficit_26|1||%}} of GDP on the Ministry's figures and {{deficit_imf|1||%}} on the IMF's.</p>
 </div>
 <div class="txt">
-<p>The IMF's path for debt and reserves rests on a number the government does not use. Its May projection puts energy revenue at {{TT$~imf_rev27~1~bn}} in 2027. The budget for fiscal 2027 expects {{TT$~budget_oilrev~1~bn}}, with oil at {{US$~budget_oil~0}}. The two measures usually differ by about {{TT$~imf_def_gap~1~bn}}. The other {{TT$~imf_gap_net~1~bn}} is {{imf_gap_gdp|1||%}} of GDP.</p>
+<p>The IMF's path for debt and reserves leans on more energy revenue than the government's own. Its May projection has {{TT$~imf_rev27~1~bn}} in 2027. The budget for fiscal 2027 expects {{TT$~budget_oilrev~1~bn}} of “oil revenue”, with oil at {{US$~budget_oil~0}}. That label is narrow. In the budget for fiscal 2026 it covered {{TT$~budget26_oil~1~bn}}, while the Ministry's review counted {{TT$~budget26_energy~1~bn}} of energy revenue in the same budget. On one footing the IMF is {{TT$~imf_gap_net~1~bn}} higher in 2027, or {{imf_gap_gdp|1||%}} of GDP.</p>
 <p>Behind the state stand domestic savers. Banks and insurers hold {{fsr_hold|0||%}} of public debt. Claims on the state are {{fsr_ins|0||%}} of insurers' assets and {{fsr_bank|0||%}} of banks'. In the Central Bank's stress test half of the banks' loans to the state go bad and its securities lose half their value. The banks' capital ratio drops {{fsr_car_fall|0}} points to {{fsr_car|1||%}}, and [[some banks, one of them systemically important, fall below the legal minimum|fsr25|Page 25: “some commercial banks, including one domestic systemically important bank (D-SIB), would breach minimum capital requirements under a sovereign default scenario”]].</p>
 </div>
 </div>
@@ -322,9 +340,10 @@ Share of the population aged 65 and over, %
 
 <section id="people">
 <div class="wrap">
-<h2>People are a quantity too</h2>
+<h2>A smaller generation to pay the bill</h2>
 <div class="row">
 <div class="txt">
+<p>Nothing here shows that held prices caused what follows. It matters because costs put off now fall on fewer people later.</p>
 <p>Births fell from {{births_2020|0}} in 2020 to {{births_2025|0}} in 2025, down {{births_fall|0||%}} in five years. Deaths have exceeded births in every year since 2022, by {{natural_2025|a0}} in 2025.</p>
 <p>The official population barely moves, which implies net immigration of about {{implied_mig|0r100}} over five years. The labour survey points the other way. People aged 15 to 29 in 2013–15 outnumbered the same birth cohorts ten years later by {{cohort_young_n|0}}, a loss of {{cohort_young|a0||%}}. Emigration would do that. So would a survey that finds fewer young adults at home.</p>
 </div>
@@ -353,12 +372,13 @@ Change in the size of each birth cohort between 2013–15 and 2023–25, %, by a
 <table class="stack">
 <thead><tr><th>What is seen</th><th>The usual explanation</th><th>What the evidence points to</th></tr></thead>
 <tbody>
-<tr><td>A shortage of US dollars</td><td>Too many imports and too much card spending</td><td>Supply tied to exporters' local bills at a fixed price. Dollars sold to banks rise {{fx_elast|1*10||%}} for each 10% rise in exports.</td></tr>
-<tr><td>Reserves up in fiscal 2026</td><td>Recovery</td><td>Outside money of {{US$~ext_26~0~m}} against a rise of {{US$~res_change_26~0~m}}.</td></tr>
+<tr><td>A shortage of US dollars</td><td>Too many imports and too much card spending</td><td>A price held below the one that clears the market, and a supply set by exporters' local bills and the Central Bank's allotment. Dollars sold to banks rise {{fx_elast|0*10||%}} for each 10% rise in exports.</td></tr>
+<tr><td>Reserves up in fiscal 2026</td><td>Recovery</td><td>Loans and fund withdrawals of {{US$~ext_26~0~m}} against a rise of {{US$~res_change_26~0~m}}.</td></tr>
 <tr><td>Import cover down from {{cover_dec24|1}} to {{cover_jan25|1}} months</td><td>Vanishing reserves</td><td>A revised import forecast: {{cover_def_share|0||%}} of the drop.</td></tr>
+<tr><td>Untraced money from 2011</td><td>Dollars began to leave that year</td><td>A new presentation. From 2005 to 2010 a line partly made of estimates already absorbed {{pre11_share|0||%}} of the surplus.</td></tr>
+<tr><td>Debt service at {{debt_service_share|0||%}} of revenue</td><td>A debt spiral</td><td>A year of refinancing. It was {{debt_service_share25|0||%}} the year before.</td></tr>
 <tr><td>Growth since 2023</td><td>Diversification into manufacturing</td><td>One industry. Its main line was recorded as growing by exactly {{alc_rate|2||%}} in each of {{alc_rate_n|0w}} quarters.</td></tr>
 <tr><td>Falling participation</td><td>Discouraged workers</td><td>Ageing: {{part_ageing_share|0||%}} of the fall.</td></tr>
-<tr><td>Inflation of {{infl|1||%}}</td><td>Sound management</td><td>Prices set by decision. The water, power and fuel section of the index has read {{cpi_util|1}} for {{cpi_util_same|0}} months in a row.</td></tr>
 <tr><td>Closed plants</td><td>Difficult companies</td><td>A supply {{gas_fall_2014|0||%}} smaller, shared by contract. Whoever has no contract gets no gas.</td></tr>
 </tbody>
 </table>
@@ -381,15 +401,16 @@ Real GDP, 2007 = 100: the outcome, and the path the IMF expected each April
 </x-fig>
 </div>
 <h3 class="big">Race the gas against the reserves</h3>
-<div class="presets" role="group" aria-label="Scenarios"><button type="button" class="btn" data-p="hold" aria-pressed="true">Keep holding</button><button type="button" class="btn" data-p="all">All gas on schedule</button><button type="button" class="btn" data-p="power">Charge for power</button><button type="button" class="btn" data-p="move">Move the dollar 25%</button><button type="button" class="btn" data-p="noborrow">Stop borrowing abroad</button></div>
+<div class="presets" role="group" aria-label="Scenarios"><button type="button" class="btn" data-p="hold" aria-pressed="true">Keep holding</button><button type="button" class="btn" data-p="all">All gas on schedule</button><button type="button" class="btn" data-p="power">Charge for power</button><button type="button" class="btn" data-p="move">Move the dollar 25%</button><button type="button" class="btn" data-p="bare">No loans or withdrawals</button></div>
 <div class="sim">
 <div class="ctl">
 <label for="r-dec">Old fields decline by<output id="r-dec-o"></output></label><input type="range" id="r-dec" min="0.03" max="0.15" step="0.005" value="0.07">
 <label for="r-del">New projects run late by<output id="r-del-o"></output></label><input type="range" id="r-del" min="0" max="3" step="0.25" value="1">
 <label for="r-sha">Share of promised gas that arrives<output id="r-sha-o"></output></label><input type="range" id="r-sha" min="0" max="1" step="0.05" value="0.6">
 <label for="r-bre">Brent settles at<output id="r-bre-o"></output></label><input type="range" id="r-bre" min="45" max="120" step="1" value="72">
-<label for="r-bor">Net foreign borrowing a year<output id="r-bor-o"></output></label><input type="range" id="r-bor" min="0" max="1500" step="20" value="540">
+<label for="r-bor">Foreign loans and fund withdrawals a year<output id="r-bor-o"></output></label><input type="range" id="r-bor" min="0" max="1500" step="20" value="540">
 <label for="r-mov">Rise in the price of a US dollar, mid-2027<output id="r-mov-o"></output></label><input type="range" id="r-mov" min="0" max="0.6" step="0.05" value="0">
+<label for="r-buy">Buyers of dollars cut back by<output id="r-buy-o"></output><small id="r-buy-n">Counts only when the price of a dollar moves</small></label><input type="range" id="r-buy" min="0.2" max="1.2" step="0.05" value="0.8">
 <label for="r-pow">Power-station gas saved and exported by 2030<output id="r-pow-o"></output></label><input type="range" id="r-pow" min="0" max="0.5" step="0.05" value="0">
 </div>
 <div class="out">
@@ -403,8 +424,10 @@ Top: gas output, million cubic feet a day. Bottom: net reserves, US$ bn. Lines a
 <div class="row">
 <div class="txt">
 <h3>How it works</h3>
-<p>Old gas declines by {{hosein_decline|0||%}} a year, the rate used in a published local scenario. Energy revenue starts from the budget's own 2027 estimate and moves with gas output and with oil, at the sensitivity seen since fiscal 2021. Reserves follow the six-year relationship in the reserves section, and its uncertainty is drawn afresh in every run. The opening oil price is close to the IMF's path of {{US$~imf_brent27~1}} in 2027 and {{US$~imf_brent31~1}} in 2031, and opening borrowing is the average of the last six fiscal years, {{US$~ext_avg~0~m}}. The late and short deliveries are a judgement; move them. They bring gas to {{sim_hold_gas29|0}} million cubic feet a day at the end of 2029. Moody's expected [[3.0 to 3.5 billion by 2028–29|moodys_aug|“expected to lift natural gas output from around 2.5 billion cubic feet per day to 3.0 – 3.5 by 2028-29”]] in August 2026, and [[around 3 billion by 2029|moodys_dec|“projected to increase from approximately 2.2 billion cubic feet per day in June 2026 to around 3 billion by 2029”]] in December.</p>
-<p>One outside check: with every project on time and in full, the central path stays within {{US$~sim_vs_imf~0~m}} of the IMF's projected reserves in every year to 2031. The IMF's path is close to the one in which everything arrives.</p>
+<p>Old gas declines by {{hosein_decline|0||%}} a year, the rate used in a published local scenario. Energy revenue starts from the 2027 budget, put on the Ministry's wider measure ({{TT$~budget_wide27~1~bn}}), and moves with gas output and with oil at the sensitivity seen since fiscal 2021. Reserves follow the six-year relationship in the reserves section, and its uncertainty is drawn afresh in every run. The opening oil price is close to the IMF's path of {{US$~imf_brent27~1}} in 2027 and {{US$~imf_brent31~1}} in 2031. Loans and fund withdrawals open at the average of the last six fiscal years, {{US$~ext_avg~0~m}}, of which {{US$~fund_avg~0~m}} came from the fund.</p>
+<p>Three inputs are judgements; move them. The late and short deliveries bring gas to {{sim_hold_gas29|0}} million cubic feet a day at the end of 2029. Moody's expected [[3.0 to 3.5 billion by 2028–29|moodys_aug|“expected to lift natural gas output from around 2.5 billion cubic feet per day to 3.0 – 3.5 by 2028-29”]] in August 2026, and [[around 3 billion by 2029|moodys_dec|“projected to increase from approximately 2.2 billion cubic feet per day in June 2026 to around 3 billion by 2029”]] in December. The third is what a dearer dollar achieves. If buyers cut back by 0.8% for each 1%, a 25% rise closes {{US$~gain_move~0~m}} a year of the public's shortfall. At the IMF's 0.25% it closes {{US$~gain_weak~0~m}}.</p>
+<p>An outside check: put the IMF's own path for energy revenue into the same reserves equation and reserves end 2031 at {{US$~imf_fed_res~1~bn}}, against {{US$~imf_res31~1~bn}} in the IMF's projection. That path adds up to {{TT$~imf_rev_sum~0~bn}} over five years. The simulation collects {{TT$~sim_hold_rev~0~bn}} when gas is late and {{TT$~sim_all_rev~0~bn}} when every project arrives on time.</p>
+<p>With 4,000 runs, each chance in the table is good to about 1.5 points either way.</p>
 </div>
 <div class="tblbox">
 <table class="stack dark">
@@ -414,7 +437,8 @@ Top: gas output, million cubic feet a day. Bottom: net reserves, US$ bn. Lines a
 <tr><td>All gas on schedule</td><td>{{sim_all_risk|0||%}}</td><td>{{US$~sim_all_res~1~bn}}</td></tr>
 <tr><td>Charge for power, saving 30% of its gas</td><td>{{sim_power_risk|0||%}}</td><td>{{US$~sim_power_res~1~bn}}</td></tr>
 <tr><td>Move the dollar 25%</td><td>{{sim_move_risk|0||%}}</td><td>{{US$~sim_move_res~1~bn}}</td></tr>
-<tr><td>Stop borrowing abroad</td><td>{{sim_noborrow_risk|0||%}}</td><td>{{US$~sim_noborrow_res~1z~bn}}</td></tr>
+<tr><td>The same, if buyers barely respond</td><td>{{sim_weak_risk|0||%}}</td><td>{{US$~sim_weak_res~1~bn}}</td></tr>
+<tr><td>No foreign loans or fund withdrawals</td><td>{{sim_bare_risk|0||%}}</td><td>{{US$~sim_bare_res~1~bn}}</td></tr>
 </tbody>
 </table>
 </div>
@@ -422,10 +446,10 @@ Top: gas output, million cubic feet a day. Bottom: net reserves, US$ bn. Lines a
 <div class="row">
 <div class="txt">
 <h3>What it points to</h3>
-<p>The likeliest path is a squeeze that lasts for years. The savings fund, the country's foreign assets and [[an investment grade from S&amp;P|roe26|BBB-/A-3 with a negative outlook, reaffirmed 22 July 2026]] make a sudden stop unlikely before 2028. Until then each year's gap is met with another loan, another arrear or another cut to investment.</p>
+<p>The likeliest path is a squeeze that lasts for years. The savings fund, the country's foreign assets and [[an investment grade from S&amp;P|roe26|BBB-/A-3 with a negative outlook, reaffirmed 22 July 2026]] make a sudden stop unlikely before 2028. In the simulation reserves have fallen below three months of imports by the end of that year in {{sim_hold_by28|0||%}} of runs. Until then each year's gap is met with another loan, another withdrawal, another unpaid bill or another cut to investment.</p>
 </div>
 <div class="txt pad">
-<p>Oil decides how long that can go on. If Brent stays at {{US$~cur_brent~0}}, where it settled on 21 December, the simulated risk is {{sim_brent91_risk|0||%}} and the wait can continue. If it falls back as the IMF expects, a change in the exchange rate before the end of 2031 is more likely than not. The cheapest time to make one is while the fund is intact and new gas is arriving, in 2027 and 2028. That is a judgement drawn from the model and not an output of it.</p>
+<p>Oil decides how long that can go on. If Brent stays at {{US$~cur_brent~0}}, where it settled on 21 December, the simulated risk is {{sim_brent91_risk|0||%}} and the wait can continue. At US$60 it is {{sim_brent60_risk|0||%}}. The model says how likely the reserves are to run thin. When a government would respond by moving the dollar is a political question it does not answer. The cheapest time to move is while the fund is intact and new gas is arriving, in 2027 and 2028. That is a judgement drawn from the model and not an output of it.</p>
 </div>
 </div>
 </div>
@@ -435,25 +459,26 @@ Top: gas output, million cubic feet a day. Bottom: net reserves, US$ bn. Lines a
 <div class="wrap">
 <h2>The case against this argument</h2>
 <div class="cases">
+<article><h3>The gas fell because the fields declined, and no price would have stopped that</h3><p class="verdict holds">Holds for the loss</p><p>A dearer dollar would not have filled a well. Exports, tax and GDP would have fallen at any exchange rate. Prices decide who pays. Had a dollar cost 25% more from January 2016, the gap over ten years between what the public bought and what it sold would have been {{US$~since16_mid~1~bn}} smaller with buyers responding as in the simulation, or {{US$~since16_lo~1~bn}} if they had barely responded. The Central Bank sold {{US$~cbtt_ten~1~bn}} in that time to fill it.</p></article>
 <article><h3>The country has ample savings</h3><p class="verdict part">Partly holds</p><p>Reserves and the fund came to {{ara_all|0||%}} of the IMF's adequacy measure at the end of 2025, and net foreign assets to {{US$~iip_net~1~bn}} in March 2026. [[Moody's moved its outlook back to stable in June|roe26|Moody’s “revised the outlook for the GoRTT from negative to stable while holding its 2024 rating of Ba2”]]. This is why the path above is a squeeze and not a crash. Reserves alone were at {{ara|0||%}}, and the fund, with {{US$~hsf~2~bn}}, is already being drawn.</p></article>
 <article><h3>The IMF's models find the currency close to fair value</h3><p class="verdict part">Partly holds</p><p>One put it {{imf_reer_ca|1||%}} too high in 2025 and the other found no real gap. [[IMF staff doubted both and called the currency likely overvalued|imf26120|Annex II: “these tools may not fully reflect the structural decline in energy production and the impact of FX intervention”; “the REER is likely overvalued”]]. The first model reads a larger current-account surplus as a cheaper currency. The 2025 surplus was later raised from {{imf_ca25_first|1||%}} to {{imf_ca25_later|1||%}} of GDP, mostly because imports fell further than expected, [[in part for lack of dollars|imf26120|Statement by the IMF Staff Representative, 15 May 2026: “Such import contraction reflects sluggish domestic demand and the impact of ongoing foreign exchange shortages”]]. On that figure the same formula finds the currency {{reer_new|a0||%}} too cheap. Count the untraced {{imf_neo25|a1||%}} of GDP as imports and it is {{reer_untraced|0||%}} too dear. A shortage that cuts imports makes a currency look fairly priced.</p></article>
-<article><h3>Moving the dollar would hurt more than holding it</h3><p class="verdict part">Partly holds</p><p>A 25% dearer dollar adds {{TT$~move25_debt~1~bn}} to the state's foreign debt, {{move25_debt_gdp|1||%}} of GDP, and {{TT$~move25_imports~1~bn}} to a year's imports at unchanged volumes. Both arrive at once. Against them stands the {{US$~und_sum~1~bn}} that has drained from the reserves in six years, which is paid whether or not the dollar moves later.</p></article>
-<article><h3>Low inflation and a steady currency show that the policy works</h3><p class="verdict fails">Fails</p><p>Both are the policy. Where a decision changes a price, the index moves at once: alcohol and tobacco jumped {{alc_cpi|0||%}} in one month after [[the October 2025 budget doubled excise on rum and spirits|roe26|“a one hundred percent increase in excise duties on rum and spirits”]].</p></article>
+<article><h3>Moving the dollar would hurt more than holding it</h3><p class="verdict part">Partly holds</p><p>A 25% dearer dollar adds {{TT$~move25_debt~1~bn}} to the state's foreign debt, {{move25_debt_gdp|1||%}} of GDP, and {{TT$~move25_imports~1~bn}} to a year's imports at unchanged volumes. Both arrive at once, and the gain depends on how far buyers cut back. Holding has its own bill: the Central Bank sold {{US$~cb_out25~1*0.001~bn}} at the held price in fiscal 2025 and ended that year with net reserves of {{US$~res_sep25~1~bn}}.</p></article>
+<article><h3>Low inflation and a steady currency show that the policy works</h3><p class="verdict part">Partly holds</p><p>Inflation is low across the index, food ({{cpi_food|1||%}}) and clothing ({{cpi_cloth|1||%}}) included, so frozen tariffs are not the whole reason. The steady dollar is the policy itself. Its cost shows in the reserves and the queue, where a price index does not look. Where a decision does change a price the index moves at once: alcohol and tobacco jumped {{alc_cpi|0||%}} in one month after [[the October 2025 budget doubled excise on rum and spirits|roe26|“a one hundred percent increase in excise duties on rum and spirits”]].</p></article>
 <article><h3>The manufacturing boom is real</h3><p class="verdict fails">Fails on scale</p><p>Exports of food, drink and tobacco did rise by {{TT$~fb_exports_rise~0~m}} in two years, so something is growing. Hours, excise, company accounts and the Central Bank's own activity index do not allow {{fb_2325|0||%}}.</p></article>
 <article><h3>New gas will fix it</h3><p class="verdict part">Partly holds</p><p>If all of it arrives on time the simulated risk falls from {{sim_hold_risk|0||%}} to {{sim_all_risk|0||%}}. Old fields keep declining, and a published local scenario that reaches {{hosein_2029|0}} million cubic feet a day in 2029 is back to {{hosein_2035|0}} by 2035.</p></article>
-<article><h3>The missing US$24bn is poor bookkeeping</h3><p class="verdict open">Unresolved</p><p>Public data cannot separate unrecorded imports from unrecorded outflows. Under either reading the dollars left. Only the second leaves someone holding them.</p></article>
-<article><h3>Nutrien left over a contract, not a shortage</h3><p class="verdict part">Partly holds</p><p>[[The dispute covered port access and fees as well as gas|revival|Port access was restricted by the National Energy Corporation during the dispute]]. Atlas and Titan stopped without that dispute, and all three lacked a gas contract they would sign.</p></article>
+<article><h3>The missing US$24bn is poor bookkeeping</h3><p class="verdict part">Partly holds</p><p>The Central Bank says so, and a gap this old and this steady fits an item that is missed every year. Then the surplus was overstated, and so was what the country saved. Public data cannot separate unrecorded imports from unrecorded outflows. Only the second leaves someone holding the dollars.</p></article>
 <article><h3>Repeated growth rates are harmless smoothing</h3><p class="verdict part">Partly holds</p><p>Spreading an annual figure over four quarters would repeat a rate up to four times. That is why the test here is five. The energy lines of GDP use other data and do move. The manufacturing lines rest on this index.</p></article>
 <article><h3>Growth has followed neither price nor volume</h3><p class="verdict holds">Holds</p><p>From 2017 to 2025, leaving out 2020, real growth is uncorrelated with gas output ({{r_gas|2}}) and weakly negative with the oil price ({{r_oil|2}}). Eight observations. The argument rests on levels since 2014 and on the booms of 2022 and 2026, and claims no year-by-year law.</p></article>
 </div>
-<x-fig id="stress" src="cbtt_mpr26 cbtt_mpr21 wb cso_trade ebalite cbtt_eb24 cbtt_dp25 cbtt_dp26 roe26 cso_lfs">
+<x-fig id="stress" src="cbar cbar25 cbtt_mpr26 cbtt_mpr21 wb bop11 cso_trade ebalite cbtt_eb24 cbtt_dp25 cbtt_dp26 roe26 hansard cso_lfs">
 The main numbers, worked out other ways
 The bar is the figure used here. Each dot is the same quantity with another sample, method or setting. The dashed line is where the claim would fail. Each row has its own scale.
 </x-fig>
 <div class="row">
 <div class="txt">
 <h3>Where it is weakest</h3>
-<p>Six of the seven numbers above keep their meaning under every variation tried. The price that clears the dollar market is above today's each time, but it runs from {{TT$~bench_alt_lo~2}} to {{TT$~bench_alt_hi~2}}. The simulated risk crosses even odds. With Brent at US$60 the risk is {{sim_brent60_risk|0||%}}, and at US$91, where it settled on 21 December, it is {{sim_brent91_risk|0||%}}. Count reserves as Moody's does, without gold and special drawing rights, and it is {{sim_moodys_risk|0||%}}. The reserves relationship behind it has six observations. The share of local bills fixed in TT dollars is assumed, and the deposit breakdown is from 2023.</p>
+<p>Each number above keeps its meaning under every variation tried, but three are loose. The price that clears the dollar market runs from {{TT$~bench_alt_lo~2}} to {{TT$~bench_alt_hi~2}}, mostly on how far buyers cut back. The simulated risk runs from {{risk_alt_lo|0||%}} to {{risk_alt_hi|0||%}}, mostly on oil and outside money; count reserves as Moody's does, without gold and special drawing rights, and it is {{sim_moodys_risk|0||%}}. The {{US$~und_sum~1~bn}} lost before outside money sits at the top of its range, and other ways of counting give as little as {{US$~und_alt_lo~1~bn}}.</p>
+<p>The reserves relationship has six observations. The response of buyers and the share of local bills fixed in TT dollars are assumed. The deposit breakdown is from 2023. Four of the eleven yearly figures for tax paid in dollars are printed only to the nearest US$0.1bn.</p>
 </div>
 <div class="txt pad">
 <p>No parallel-market rate was found in a citable source, so the size of the queue is unknown. The September 2026 revenue figures are estimates; if {{TT$~erev_last_q~1~bn}} did arrive in that quarter, the 2026 boom reached the budget late and the first section overstates its failure.</p>
@@ -473,7 +498,8 @@ The bar is the figure used here. Each dot is the same quantity with another samp
 <tr><td>Net reserves</td><td>{{US$~res_now~2~bn}}, August 2026; about {{US$~gross_oct~1~bn}} in October</td><td>{{US$~sim_line~1~bn}}</td><td>Three months of imports, the line in the simulation.</td></tr>
 <tr><td>Reserves as Moody's counts them</td><td>{{US$~moodys_count~1~bn}}, October 2026</td><td>{{US$~moodys_line~1~bn}}</td><td>Moody's names this level as pressure on its rating. [[Its count leaves out gold and special drawing rights|moodys_aug|“Moody's uses a narrower metric, defined as liquid foreign-exchange reserves (gross reserves minus gold and SDR)”]], so the room is {{US$~moodys_room~1~bn}} and not what the published figure suggests.</td></tr>
 <tr><td>Underlying flow</td><td>{{−US$~und_26~a0~m}}, fiscal 2026</td><td>Above zero in fiscal 2027</td><td>The reserves section is wrong about the drain.</td></tr>
-<tr><td>Dollars bought from the public</td><td>{{US$~fxbuy_11m_usd~0~m}} in eleven months</td><td>{{US$~fx_buy_2023~0~m}} in twelve months, the 2023 level</td><td>The boom has reached the market.</td></tr>
+<tr><td>Dollars bought from the public</td><td>{{US$~fxbuy_11m_usd~0~m}} in eleven months</td><td>{{US$~fx_buy_2023~0~m}} in twelve months, the 2023 level</td><td>The boom has reached the bank counter.</td></tr>
+<tr><td>Energy tax paid in dollars</td><td>{{US$~taxd_25~0~m}}, fiscal 2025</td><td>{{US$~taxd_23~0~m}}, the fiscal 2023 level</td><td>The boom has reached the reserves. The figure for fiscal 2026 comes in the Central Bank's next annual report.</td></tr>
 <tr><td>Energy revenue, July to September 2026</td><td>{{TT$~erev_last_q~1~bn}} implied</td><td>Below TT$6bn</td><td>The full-year estimate was too high and the deficit is larger.</td></tr>
 <tr><td>Gas output</td><td>{{gas_june26|0}} million cubic feet a day, June 2026</td><td>{{gas_h125|0}} for a full quarter by the end of 2027</td><td>New fields are outrunning decline.</td></tr>
 <tr><td>Ginger, first of the seven</td><td>Official date: [[first quarter of 2027|hansard|“Ginger is targeted to deliver first gas in the first quarter of 2027”]]</td><td>No gas by July 2027</td><td>The late path in the simulation is the right one.</td></tr>
@@ -501,6 +527,8 @@ The bar is the figure used here. Each dot is the same quantity with another samp
 <li>Public debt in 2026: {{debt_mof|1||%}} of GDP (Ministry of Finance) or {{debt_imf|1||%}} (IMF).</li>
 <li>Manufacturing: a boom in the national accounts, no growth in the Central Bank's activity index.</li>
 <li>Energy revenue, April to June 2026: the subtotal in the Central Bank's table is {{TT$~erev_q2_print~1~m}}. Its own parts, its nine-month total and its deficit lines all give {{TT$~erev_q2_26~1~m}}, the figure used here.</li>
+<li>Energy revenue in the budget for fiscal 2026: {{TT$~budget26_oil~1~bn}} (“oil revenue”, budget statement) or {{TT$~budget26_energy~1~bn}} (Ministry's review). Total revenue is the same in both.</li>
+<li>Energy companies' part of the dollars banks buy: {{energy_share25|1||%}} of everything in fiscal 2025, or {{queue_energy|1||%}} of purchases above US$20,000 in January to April 2026.</li>
 <li>Energy revenue, fiscal 2025: {{TT$~energy_fy25~1~bn}} (Ministry) or {{TT$~imf_erev25~1~bn}} (IMF, wider definition).</li>
 <li>The power company's debt for gas: {{TT$~ttec_ngc~1~bn}} (finance minister) or over {{TT$~ngc_debt_chair~0~bn}} (gas company chairman).</li>
 </ul>
@@ -512,14 +540,14 @@ The bar is the figure used here. Each dot is the same quantity with another samp
 <p>Let <i>r</i> be the price of a dollar relative to today's. The public wants to buy, and offers to sell:</p>
 <p class="eq"><i>D</i>(<i>r</i>) = (<i>D</i><sub>0</sub> + <i>Q</i>) <i>r</i><sup>−ε</sup></p>
 <p class="eq"><i>S</i>(<i>r</i>) = <i>S</i><sub>0</sub> [ <i>e</i> (φ/<i>r</i> + 1 − φ) + (1 − <i>e</i>) <i>r</i><sup>σ</sup> ]</p>
-<p>In 2025 <i>D</i><sub>0</sub> was {{US$~fx_sell_2025~0~m}} and <i>S</i><sub>0</sub> {{US$~fx_buy_2025~0~m}}. Energy companies supply <i>e</i>, {{queue_energy|1||%}}. The sliders set ε, φ, σ and the unmet demand <i>Q</i>. The market clears at the lowest <i>r</i> above 1 where the two are equal. Supply falls as <i>r</i> rises from 1 whenever φ is greater than (1 − <i>e</i>)σ/<i>e</i>.</p>
+<p>In 2025 <i>D</i><sub>0</sub> was {{US$~fx_sell_2025~0~m}} and <i>S</i><sub>0</sub> {{US$~fx_buy_2025~0~m}}. Energy companies supply <i>e</i>, their {{energy_share25|1||%}} share in fiscal 2025. The sliders set ε, φ, σ and the unmet demand <i>Q</i>. The market clears at the lowest <i>r</i> above 1 where the two are equal. Supply falls as <i>r</i> rises from 1 whenever φ is greater than (1 − <i>e</i>)σ/<i>e</i>.</p>
 </div>
 <div class="txt">
 <h3>Gas against reserves, in full</h3>
 <p>Reserves change each quarter by</p>
 <p class="eq">Δ<i>R</i> = ¼ [ <i>m</i> + β(<i>V</i> − <i>v</i>) + <i>B</i> + <i>H</i> ] + <i>u</i></p>
 <p class="eq"><i>V</i> = <i>V</i><sub>0</sub> (<i>G</i>/<i>G</i><sub>0</sub>) (<i>P</i>/77)<sup>κ</sup></p>
-<p>Six fiscal years give β = {{und_slope|2}}, the mean flow <i>m</i> = {{US$~und_my~0~m}} and mean energy revenue <i>v</i> = {{US$~und_mx~0~m}}. <i>B</i> is net borrowing and <i>H</i> the gain from moving the dollar or saving power gas. Energy revenue <i>V</i> starts from the 2027 budget and follows gas <i>G</i> and Brent <i>P</i>, with κ = {{kappa|2}}. Old gas falls at a constant rate. Each project ramps up for a year, holds for two and then declines.</p>
+<p>Six fiscal years give β = {{und_slope|2}}, the mean flow <i>m</i> = {{US$~und_my~0~m}} and mean energy revenue <i>v</i> = {{US$~und_mx~0~m}}. <i>B</i> is foreign loans and fund withdrawals and <i>H</i> the gain from moving the dollar or saving power gas. Energy revenue <i>V</i> starts from the 2027 budget on the wider measure and follows gas <i>G</i> and Brent <i>P</i>, with κ = {{kappa|2}}. Oil swings are centred so that the average price is the one on the slider. Old gas falls at a constant rate. Each project ramps up for a year, holds for two and then declines.</p>
 <p>Every run draws afresh the decline rate, β, each project's size and delay, the oil price and the error <i>u</i>. Every constant is in <a href="js/models.js">models.js</a>.</p>
 </div>
 </div>

@@ -39,6 +39,14 @@
    "meei"
   ]
  },
+ "gas_2122": {
+  "value": 3.928485757784461,
+  "unit": "%",
+  "how": "Average daily gas output, 2022 against 2021",
+  "src": [
+   "meei"
+  ]
+ },
  "gas_fall_2014": {
   "value": 41.117450049131996,
   "unit": "%",
@@ -391,6 +399,36 @@
    "cbtt_dp26"
   ]
  },
+ "fxbuy_od": {
+  "value": -15.738284703801941,
+  "unit": "%",
+  "how": "US dollars bought from the public by banks, October-December 2025 against a year earlier. Both quarters are what is left of a longer published total once the published parts are taken off",
+  "src": [
+   "roe26",
+   "cbtt_mpr26",
+   "cbtt_dp25",
+   "cbtt_dp26"
+  ]
+ },
+ "fxbuy_ja": {
+  "value": -10.399467376830895,
+  "unit": "%",
+  "how": "US dollars bought from the public by banks, January-April 2026 (US$1,345.8m) against January-April 2025 (US$1,502.0m)",
+  "src": [
+   "cbtt_mpr26"
+  ]
+ },
+ "fxbuy_ma": {
+  "value": 3.5104906522981594,
+  "unit": "%",
+  "how": "US dollars bought from the public by banks, May-August 2026 against May-August 2025. May and June 2025 are the calendar-year total less every other month",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_dp25",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
  "capex_9m": {
   "value": -64.68309086921559,
   "unit": "%",
@@ -400,119 +438,332 @@
   ]
  },
  "fx_elast": {
-  "value": 0.48997281229000605,
+  "value": 0.5679911480891466,
   "unit": "",
-  "how": "Slope of ln(US$ sold to banks by the public) on ln(exports of goods and services), 2015-2025, n = 11",
+  "how": "Slope of ln(US$ sold to banks by the public) on ln(exports of goods and services, where a fiscal year takes a quarter of the calendar year before and three quarters of its own), fiscal 2015 to 2025, n = 11",
   "src": [
-   "cbtt_mpr26",
-   "cbtt_mpr21",
+   "cbar",
+   "cbar25",
    "wb"
   ]
  },
  "fx_elast_se": {
-  "value": 0.10508696534707987,
+  "value": 0.1342831227348676,
   "unit": "",
   "how": "Standard error of that slope",
   "src": [
-   "cbtt_mpr26",
-   "cbtt_mpr21",
+   "cbar",
+   "cbar25",
    "wb"
   ]
  },
  "fx_elast_r2": {
-  "value": 0.7072155308649637,
+  "value": 0.6653184324483741,
   "unit": "",
   "how": "R-squared of that regression",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "tax_elast": {
+  "value": 2.1494712018216964,
+  "unit": "",
+  "how": "Slope of ln(energy tax paid to the Central Bank in US$) on ln(exports of goods and services, where a fiscal year takes a quarter of the calendar year before and three quarters of its own), fiscal 2015 to 2025, n = 11",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "tax_elast_se": {
+  "value": 0.5355873222441117,
+  "unit": "",
+  "how": "Standard error of that slope",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "tax_elast_r2": {
+  "value": 0.6415278931593258,
+  "unit": "",
+  "how": "R-squared of that regression",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "both_elast": {
+  "value": 0.922727385219982,
+  "unit": "",
+  "how": "Slope of ln(energy tax paid in US$ plus US$ sold to banks by the public) on ln(exports of goods and services, where a fiscal year takes a quarter of the calendar year before and three quarters of its own), fiscal 2015 to 2025, n = 11",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "both_elast_se": {
+  "value": 0.1949295864814085,
+  "unit": "",
+  "how": "Standard error of that slope",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "both_elast_r2": {
+  "value": 0.7134432486951581,
+  "unit": "",
+  "how": "R-squared of that regression",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "fx_elast_cal": {
+  "value": 0.48997281229000605,
+  "unit": "",
+  "how": "Slope of ln(US$ sold to banks by the public) on ln(exports of goods and services), calendar years 2015 to 2025, n = 11",
   "src": [
    "cbtt_mpr26",
    "cbtt_mpr21",
    "wb"
   ]
  },
- "fx_ratio_2020": {
-  "value": 51.21269525791125,
+ "home_share": {
+  "value": 51.07529366454843,
   "unit": "%",
-  "how": "US$ sold to banks by the public in 2020 / exports of goods and services in 2020",
+  "how": "Energy tax paid in US$ plus US$ sold to banks by the public / exports of goods and services, fiscal 2022 to 2025 combined",
   "src": [
-   "cbtt_mpr26",
+   "cbar",
+   "cbar25",
    "wb"
   ]
  },
- "fx_ratio_2022": {
-  "value": 31.441326167931987,
+ "home_lo": {
+  "value": 40.179705474630026,
   "unit": "%",
-  "how": "US$ sold to banks by the public in 2022 / exports of goods and services in 2022",
+  "how": "Lowest yearly value of that share, fiscal 2015 to 2025 (fiscal 2017)",
   "src": [
-   "cbtt_mpr26",
+   "cbar",
+   "cbar25",
    "wb"
   ]
  },
- "fx_ratio_2025": {
-  "value": 35.0006078605047,
+ "home_hi": {
+  "value": 58.052232192311955,
   "unit": "%",
-  "how": "US$ sold to banks by the public in 2025 / exports of goods and services in 2025",
+  "how": "Highest yearly value of that share, fiscal 2015 to 2025 (fiscal 2020)",
   "src": [
-   "cbtt_mpr26",
+   "cbar",
+   "cbar25",
    "wb"
   ]
  },
- "fx_ratio_4y": {
-  "value": 36.05060531475212,
-  "unit": "%",
-  "how": "US dollars sold to banks by the public / exports of goods and services, 2022 to 2025 combined",
+ "taxd_21": {
+  "value": 0.8,
+  "unit": "US$ bn",
+  "how": "Energy receipts paid into the reserves, fiscal 2021",
   "src": [
-   "cbtt_mpr26",
-   "wb"
+   "cbar"
+  ]
+ },
+ "taxd_22": {
+  "value": 2.6,
+  "unit": "US$ bn",
+  "how": "Energy receipts paid into the reserves, fiscal 2022",
+  "src": [
+   "cbar"
+  ]
+ },
+ "taxd_23": {
+  "value": 2274.0,
+  "unit": "US$ m",
+  "how": "Energy receipts paid into the reserves, fiscal 2023, Annual Report 2024, PDF page 37",
+  "src": [
+   "cbar"
+  ]
+ },
+ "taxd_25": {
+  "value": 1487.4,
+  "unit": "US$ m",
+  "how": "Energy receipts paid into the reserves, fiscal 2025, PDF page 41",
+  "src": [
+   "cbar25"
   ]
  },
  "fx_x_2122": {
-  "value": 6.042299999999999,
+  "value": 5.807224999999999,
   "unit": "US$ bn",
-  "how": "Rise in exports of goods and services, 2021 to 2022",
+  "how": "Rise in exports of goods and services, where a fiscal year takes a quarter of the calendar year before and three quarters of its own, fiscal 2021 to 2022",
   "src": [
    "wb"
   ]
  },
  "fx_b_2122": {
-  "value": 1.3799000000000006,
+  "value": 1.8355,
   "unit": "US$ bn",
-  "how": "Rise in US$ sold to banks by the public, 2021 to 2022",
+  "how": "Rise in US$ sold to banks by the public, fiscal 2021 to 2022",
   "src": [
-   "cbtt_mpr26"
+   "cbar"
   ]
  },
- "fx_sales_2015": {
-  "value": 7.3822,
-  "unit": "US$ bn",
-  "how": "US$ sold to the public by authorised dealers in 2015",
+ "fx_pass_2122": {
+  "value": 31.607178988243103,
+  "unit": "cents per dollar",
+  "how": "Rise in US$ sold to banks / rise in exports, fiscal 2021 to 2022",
   "src": [
-   "cbtt_mpr21"
+   "cbar",
+   "wb"
   ]
  },
- "fx_sales_2025": {
-  "value": 5.4626,
+ "deal_lo": {
+  "value": 1.25,
   "unit": "US$ bn",
-  "how": "US$ sold to the public by authorised dealers in 2025",
+  "how": "Lowest yearly sale of US$ by the Central Bank to authorised dealers, fiscal 2020 to 2025 (fiscal 2022); also the lowest since fiscal 2015",
   "src": [
-   "cbtt_mpr26"
+   "cbar",
+   "cbar25"
   ]
  },
- "fx_sales_change": {
-  "value": -26.0030885102002,
+ "deal_hi": {
+  "value": 1.3700999999999999,
+  "unit": "US$ bn",
+  "how": "Highest yearly sale of US$ by the Central Bank to authorised dealers, fiscal 2020 to 2025 (fiscal 2025)",
+  "src": [
+   "cbar",
+   "cbar25"
+  ]
+ },
+ "deal_ten": {
+  "value": 14.8632,
+  "unit": "US$ bn",
+  "how": "US$ sold by the Central Bank to authorised dealers, fiscal 2016 to 2025",
+  "src": [
+   "cbar",
+   "cbar25"
+  ]
+ },
+ "taxd_ten": {
+  "value": 12.1275,
+  "unit": "US$ bn",
+  "how": "Energy receipts paid into the reserves, fiscal 2016 to 2025",
+  "src": [
+   "cbar",
+   "cbar25"
+  ]
+ },
+ "en_bank_25": {
+  "value": 2584.1418,
+  "unit": "US$ m",
+  "how": "61.4% of the US$4,208.7m that dealers bought from the public in fiscal 2025",
+  "src": [
+   "cbar25"
+  ]
+ },
+ "oth_bank_25": {
+  "value": 1624.5582,
+  "unit": "US$ m",
+  "how": "The rest of the US$4,208.7m that dealers bought from the public in fiscal 2025",
+  "src": [
+   "cbar25"
+  ]
+ },
+ "deal_25": {
+  "value": 1370.1,
+  "unit": "US$ m",
+  "how": "US$ bought by dealers from the Central Bank, fiscal 2025: US$1,250.0m in regular sales and US$120.1m under the liquidity facility, PDF page 40",
+  "src": [
+   "cbar25"
+  ]
+ },
+ "windows_25": {
+  "value": 1112.3000000000002,
+  "unit": "US$ m",
+  "how": "All Central Bank dollar sales in fiscal 2025 (US$2,482.4m) less those to dealers (US$1,370.1m): what went through the special facilities",
+  "src": [
+   "cbar25"
+  ]
+ },
+ "tt_tax_25": {
+  "value": 948.9111111111106,
+  "unit": "US$ m",
+  "how": "Energy revenue of fiscal 2025 (TT$16,445.1m at TT$6.75) less the part paid in US$ (US$1,487.4m): what was paid in TT dollars",
+  "src": [
+   "roe26",
+   "cbar25"
+  ]
+ },
+ "local_tax_share": {
+  "value": 36.72055113659439,
   "unit": "%",
-  "how": "US$ sold to the public, 2025 against 2015",
+  "how": "Energy revenue paid in TT dollars / US$ sold to banks by energy companies, fiscal 2025",
   "src": [
-   "cbtt_mpr26",
-   "cbtt_mpr21"
+   "roe26",
+   "cbar25"
   ]
  },
- "cbtt_total": {
-  "value": 17.041,
-  "unit": "US$ bn",
-  "how": "Sum of US$ sold by the Central Bank to dealers, 2015 to 2025",
+ "fixed_ceiling": {
+  "value": 0.6327944886340562,
+  "unit": "share",
+  "how": "1 less energy revenue paid in TT dollars / US$ sold to banks by energy companies, fiscal 2025: the part of their local bill that is not tax",
   "src": [
-   "cbtt_mpr26",
-   "cbtt_mpr21"
+   "roe26",
+   "cbar25"
+  ]
+ },
+ "tax_shift": {
+  "value": 22.546418397868955,
+  "unit": "%",
+  "how": "That amount / all US$ bought from the public by dealers in fiscal 2025 (US$4,208.7m)",
+  "src": [
+   "roe26",
+   "cbar25"
+  ]
+ },
+ "erev_x_2122": {
+  "value": 3.2055455284295413,
+  "unit": "times",
+  "how": "Energy revenue, fiscal 2022 (TT$30,370.3m) / fiscal 2021 (TT$9,474.3m)",
+  "src": [
+   "roe26"
+  ]
+ },
+ "usd_tax_share": {
+  "value": 56.028083613542286,
+  "unit": "%",
+  "how": "Energy receipts paid into the reserves in US$ / energy revenue at TT$6.75, fiscal 2021 to 2025",
+  "src": [
+   "roe26",
+   "cbar",
+   "cbar25"
+  ]
+ },
+ "doors_slope": {
+  "value": 0.5629333918958729,
+  "unit": "US$ per US$",
+  "how": "Slope of energy receipts paid into the reserves on energy revenue, fiscal 2021 to 2025, n = 5",
+  "src": [
+   "roe26",
+   "cbar",
+   "cbar25"
+  ]
+ },
+ "doors_slope_se": {
+  "value": 0.04473590834061797,
+  "unit": "US$ per US$",
+  "how": "Standard error of that slope",
+  "src": [
+   "roe26",
+   "cbar",
+   "cbar25"
   ]
  },
  "cbtt_2025": {
@@ -528,23 +779,6 @@
   "unit": "%",
   "how": "Central Bank sales as a share of dealers' sales to the public, 2025",
   "src": [
-   "cbtt_mpr26"
-  ]
- },
- "energy_conv_2025": {
-  "value": 2.9665216,
-  "unit": "US$ bn",
-  "how": "73.6% (energy share of purchases above US$20,000, January-April 2026) of US$4,030.6m",
-  "src": [
-   "cbtt_mpr26"
-  ]
- },
- "tax_to_conv": {
-  "value": 82.12686235323925,
-  "unit": "%",
-  "how": "Fiscal 2025 energy revenue at TT$6.75, divided by energy companies' estimated conversions in 2025",
-  "src": [
-   "roe26",
    "cbtt_mpr26"
   ]
  },
@@ -628,6 +862,38 @@
    "wb"
   ]
  },
+ "pre11_ca": {
+  "value": 30.4767,
+  "unit": "US$ bn",
+  "how": "Sum of current-account balances, 2005 to 2010, Table 1C",
+  "src": [
+   "bop11"
+  ]
+ },
+ "pre11_other": {
+  "value": 25.7111,
+  "unit": "US$ bn",
+  "how": "Net outflow entered as other private sector capital, 2005 to 2010, Table 1C. Its note reads \u201cIncludes Other Investment, Portfolio Investment and Net Errors and Omissions\u201d",
+  "src": [
+   "bop11"
+  ]
+ },
+ "pre11_err": {
+  "value": 2.5285,
+  "unit": "US$ bn",
+  "how": "The part of that line labelled net errors and omissions, 2005 to 2010, Table 1C: outflows in 2005 to 2008, small inflows in 2009 and 2010",
+  "src": [
+   "bop11"
+  ]
+ },
+ "pre11_share": {
+  "value": 84.36313642881282,
+  "unit": "%",
+  "how": "That line / the current-account surplus, 2005 to 2010",
+  "src": [
+   "bop11"
+  ]
+ },
  "neo_exports": {
   "value": 12.319831206871886,
   "unit": "%",
@@ -672,6 +938,81 @@
   "how": "Government net external financing, including fund withdrawals, fiscal 2021 to 2026, at TT$6.75",
   "src": [
    "roe26"
+  ]
+ },
+ "topup_fund": {
+  "value": 2.0558666666666667,
+  "unit": "US$ bn",
+  "how": "Withdrawals from the Heritage and Stabilisation Fund, fiscal 2021 to 2026, at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "topup_loans": {
+  "value": 1.1782074074074076,
+  "unit": "US$ bn",
+  "how": "Government net external financing less fund withdrawals, fiscal 2021 to 2026, at TT$6.75",
+  "src": [
+   "roe26"
+  ]
+ },
+ "topup_imf": {
+  "value": 0.644,
+  "unit": "US$ bn",
+  "how": "IMF allocation of special drawing rights to the country, August 2021",
+  "src": [
+   "cbtt_eb24"
+  ]
+ },
+ "topup_sum": {
+  "value": 3.8780740740740742,
+  "unit": "US$ bn",
+  "how": "Fund withdrawals, net foreign loans to the state and the IMF allocation, fiscal 2021 to 2026",
+  "src": [
+   "roe26",
+   "cbtt_eb24"
+  ]
+ },
+ "fund_avg": {
+  "value": 342.64444444444445,
+  "unit": "US$ m a year",
+  "how": "Withdrawals from the Heritage and Stabilisation Fund, average of fiscal 2021 to 2026",
+  "src": [
+   "roe26"
+  ]
+ },
+ "loans_avg": {
+  "value": 196.36790123456794,
+  "unit": "US$ m a year",
+  "how": "Government net external financing less fund withdrawals, average of fiscal 2021 to 2026",
+  "src": [
+   "roe26"
+  ]
+ },
+ "res_fall_6y": {
+  "value": 2.0141999999999998,
+  "unit": "US$ bn",
+  "how": "Net international reserves, end-September 2020 less end-August 2026",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26"
+  ]
+ },
+ "res_change_22": {
+  "value": -303.6999999999998,
+  "unit": "US$ m",
+  "how": "Net international reserves, end-September 2022 less end-September 2021",
+  "src": [
+   "cbtt_eb24"
+  ]
+ },
+ "circuit_gap": {
+  "value": -2.499999999999318,
+  "unit": "US$ m",
+  "how": "Energy receipts, fund transfers and loans less dollar sales and foreign debt payments in fiscal 2025, less the change in net reserves over the year (US$968.4m down): what the listed items leave unexplained",
+  "src": [
+   "cbar25",
+   "cbtt_dp25"
   ]
  },
  "res_change_26": {
@@ -802,6 +1143,16 @@
    "roe26"
   ]
  },
+ "und_be_low": {
+  "value": 3.6848536443818527,
+  "unit": "US$ bn",
+  "how": "Lowest energy revenue at which the 95% band around that line includes zero (Fieller's method). There is no upper bound, because the slope is less than 2.78 standard errors from zero",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
  "und_breakeven_ex26": {
   "value": 5.261519667707385,
   "unit": "US$ bn",
@@ -810,6 +1161,14 @@
    "cbtt_eb24",
    "cbtt_dp26",
    "roe26"
+  ]
+ },
+ "res_sep25": {
+  "value": 4.6909,
+  "unit": "US$ bn",
+  "how": "Net international reserves, end-September 2025",
+  "src": [
+   "cbtt_dp25"
   ]
  },
  "res_now": {
@@ -1038,12 +1397,52 @@
    "imf26120"
   ]
  },
- "arrears_gdp": {
-  "value": 12.6394023066074,
+ "debt_service_share25": {
+  "value": 26.023341602133474,
+  "unit": "%",
+  "how": "Debt service / total revenue (TT$48,334.3m), fiscal 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "repay_25": {
+  "value": 1.3485999999999998,
+  "unit": "TT$ bn",
+  "how": "Repayments of foreign debt by the central government, fiscal 2025",
+  "src": [
+   "roe26"
+  ]
+ },
+ "repay_26": {
+  "value": 8.203299999999999,
+  "unit": "TT$ bn",
+  "how": "Repayments of foreign debt by the central government, fiscal 2026",
+  "src": [
+   "roe26"
+  ]
+ },
+ "borrow_26": {
+  "value": 12.1357,
+  "unit": "TT$ bn",
+  "how": "New foreign borrowing by the central government, fiscal 2026",
+  "src": [
+   "roe26"
+  ]
+ },
+ "refunds_gdp": {
+  "value": 5.902099755508301,
   "unit": "% of GDP",
-  "how": "Tax refunds owed (TT$10.6bn) plus T&TEC's debt to NGC (TT$12.1bn) / fiscal 2026 GDP",
+  "how": "Tax refunds owed (TT$10.6bn) / fiscal 2026 GDP (TT$179,597.1m)",
   "src": [
    "hansard",
+   "roe26"
+  ]
+ },
+ "ttec_gdp": {
+  "value": 6.7373025510990985,
+  "unit": "% of GDP",
+  "how": "T&TEC's debt to the National Gas Company (TT$12.1bn) / fiscal 2026 GDP (TT$179,597.1m)",
+  "src": [
    "sur10",
    "roe26"
   ]
@@ -1638,14 +2037,29 @@
    "meei"
   ]
  },
- "power_vs_cbtt": {
-  "value": 52.499666154050296,
-  "unit": "%",
-  "how": "What the gas burned for electricity in 2025 would have earned as LNG / the Central Bank's dollar sales in 2025",
+ "power_home": {
+  "value": 345.28849647883953,
+  "unit": "US$ m a year",
+  "how": "What that gas would have earned as LNG x the share of export earnings that came home in fiscal 2022 to 2025",
   "src": [
    "roe26",
    "meei",
-   "cbtt_mpr26"
+   "cbar",
+   "cbar25",
+   "wb"
+  ]
+ },
+ "power_home_share": {
+  "value": 26.814358661088725,
+  "unit": "%",
+  "how": "That amount / the Central Bank's dollar sales to dealers in 2025 (US$1,287.7m)",
+  "src": [
+   "roe26",
+   "meei",
+   "cbar",
+   "cbar25",
+   "cbtt_mpr26",
+   "wb"
   ]
  },
  "sur_households": {
@@ -1656,29 +2070,11 @@
    "sur10"
   ]
  },
- "fx_pass_2122": {
-  "value": 22.837330155735412,
-  "unit": "cents per dollar",
-  "how": "Rise in US$ sold to banks / rise in exports, 2021 to 2022",
-  "src": [
-   "cbtt_mpr26",
-   "wb"
-  ]
- },
  "fx_gap_2025": {
   "value": 1.4320000000000004,
   "unit": "US$ bn",
   "how": "US$ sold to the public less US$ bought from the public, 2025",
   "src": [
-   "cbtt_mpr26"
-  ]
- },
- "tt_fixed_floor": {
-  "value": 0.17873137646760753,
-  "unit": "share",
-  "how": "1 - (energy revenue / energy companies' conversions): the part of their local bill that is not tax",
-  "src": [
-   "roe26",
    "cbtt_mpr26"
   ]
  },
@@ -1699,9 +2095,9 @@
   ]
  },
  "neo_share_min": {
-  "value": 41.40480591497227,
+  "value": 44.977846309995506,
   "unit": "%",
-  "how": "Lowest value of cumulative errors / cumulative surplus to 2025 across start years 2005 to 2021",
+  "how": "Lowest value of cumulative errors / cumulative surplus to 2025 across start years 2011 to 2021",
   "src": [
    "wb"
   ]
@@ -1709,7 +2105,7 @@
  "neo_share_max": {
   "value": 100.89855686321968,
   "unit": "%",
-  "how": "Highest value of the same ratio across start years 2005 to 2021",
+  "how": "Highest value of the same ratio across start years 2011 to 2021",
   "src": [
    "wb"
   ]
@@ -1862,13 +2258,23 @@
    "roe26"
   ]
  },
- "imf_vs_budget": {
-  "value": 7.708199999999998,
+ "budget_def_gap": {
+  "value": 3.9791000000000007,
   "unit": "TT$ bn",
-  "how": "IMF projection for 2027 less the budget's oil revenue for fiscal 2027 (TT$14.355bn)",
+  "how": "Energy revenue in the fiscal 2026 budget as the Ministry's review describes it (TT$15.2331bn) less \u201coil revenue\u201d in the same budget (TT$11.254bn). Total revenue is the same in both, TT$55.367bn",
   "src": [
-   "imf26120",
-   "hansard"
+   "roe26",
+   "bs26"
+  ]
+ },
+ "budget_wide27": {
+  "value": 18.3341,
+  "unit": "TT$ bn",
+  "how": "\u201cOil revenue\u201d in the fiscal 2027 budget (TT$14.355bn) plus that difference",
+  "src": [
+   "hansard",
+   "roe26",
+   "bs26"
   ]
  },
  "kappa": {
@@ -1980,6 +2386,14 @@
    "wb"
   ]
  },
+ "jam_inflow": {
+  "value": 9.7409,
+  "unit": "US$ bn",
+  "how": "Jamaica, rise in reserves plus the cumulative current-account deficit, 2011 to 2025: net money that came in on other accounts",
+  "src": [
+   "wb"
+  ]
+ },
  "jam_fx": {
   "value": 43.41471769377425,
   "unit": "%",
@@ -2062,32 +2476,44 @@
    "cso_cpi"
   ]
  },
+ "imf_res31": {
+  "value": 3.363,
+  "unit": "US$ bn",
+  "how": "IMF projection of net official reserves, end-2031",
+  "src": [
+   "imf26120"
+  ]
+ },
  "imf_gap_net": {
-  "value": 6.625599999999998,
+  "value": 2.6464999999999987,
   "unit": "TT$ bn",
-  "how": "IMF projection for 2027 less the budget estimate, less the usual difference in definition",
+  "how": "IMF projection for 2027, less the budget on the Ministry's wider definition, less the usual gap between the IMF's definition and the Ministry's",
   "src": [
    "imf26120",
    "hansard",
-   "roe26"
+   "roe26",
+   "bs26"
   ]
  },
  "imf_gap_gdp": {
-  "value": 3.4834910620399566,
+  "value": 1.391430073606729,
   "unit": "% of GDP",
-  "how": "IMF projection of 2027 energy revenue less the budget estimate and the usual difference in definition / the IMF's GDP projection for 2027 (TT$190.2bn)",
+  "how": "That gap / the IMF's GDP projection for 2027 (TT$190.2bn)",
   "src": [
    "imf26120",
    "hansard",
-   "roe26"
+   "roe26",
+   "bs26"
   ]
  },
- "reserves_erev_fy27": {
-  "value": 2.1266666666666665,
+ "erev_fy27_usd": {
+  "value": 2.716162962962963,
   "unit": "US$ bn",
-  "how": "Budget oil revenue for fiscal 2027 (TT$14.355bn) at TT$6.75",
+  "how": "Energy revenue in the fiscal 2027 budget on the Ministry's wider definition, at TT$6.75",
   "src": [
-   "hansard"
+   "hansard",
+   "roe26",
+   "bs26"
   ]
  },
  "erev_fy26_growth": {
@@ -2139,6 +2565,22 @@
   "how": "Hidden demand assumed in the example",
   "src": [
    "cbtt_mpr26"
+  ]
+ },
+ "cpi_food": {
+  "value": 0.9003215434083556,
+  "unit": "%",
+  "how": "Consumer price index for food and non-alcoholic beverages, June 2026 against June 2025",
+  "src": [
+   "cso_cpi"
+  ]
+ },
+ "cpi_cloth": {
+  "value": -1.4705882352941346,
+  "unit": "%",
+  "how": "Consumer price index for clothing and footwear, June 2026 against June 2025",
+  "src": [
+   "cso_cpi"
   ]
  },
  "alc_cpi": {
@@ -2262,11 +2704,51 @@
   ]
  },
  "phi_crit": {
-  "value": 10.76086956521739,
+  "value": 18.859934853420196,
   "unit": "%",
-  "how": "(1 - energy companies' share of supply) x response of other sellers / energy companies' share = 0.264 x 0.3 / 0.736: the fixed share of local bills above which total supply falls when the dollar gets dearer",
+  "how": "(1 - energy companies' share of supply) x response of other sellers / energy companies' share = 0.386 x 0.3 / 0.614: the fixed share of local bills above which total supply falls when the dollar gets dearer",
   "src": [
-   "cbtt_mpr26"
+   "cbar25"
+  ]
+ },
+ "since16_mid": {
+  "value": 8.238427818279542,
+  "unit": "US$ bn",
+  "how": "Sum over 2016 to 2025 of the fall in the gap between dollars sold to and bought from the public had a dollar cost 25% more, with buyers cutting back by 0.8%, as in the simulation for each 1%, 40% of energy companies' local bills fixed in TT dollars and other sellers bringing 0.3% more",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "cbar25"
+  ]
+ },
+ "since16_lo": {
+  "value": 2.09922306495021,
+  "unit": "US$ bn",
+  "how": "Sum over 2016 to 2025 of the fall in the gap between dollars sold to and bought from the public had a dollar cost 25% more, with buyers cutting back by 0.25%, the IMF's response of imports for each 1%, 40% of energy companies' local bills fixed in TT dollars and other sellers bringing 0.3% more",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "cbar25",
+   "ebalite"
+  ]
+ },
+ "since16_hi": {
+  "value": 10.290542754008301,
+  "unit": "US$ bn",
+  "how": "Sum over 2016 to 2025 of the fall in the gap between dollars sold to and bought from the public had a dollar cost 25% more, with buyers cutting back by 1% for each 1%, 40% of energy companies' local bills fixed in TT dollars and other sellers bringing 0.3% more",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21",
+   "cbar25"
+  ]
+ },
+ "cbtt_ten": {
+  "value": 14.4001,
+  "unit": "US$ bn",
+  "how": "US$ sold by the Central Bank to dealers, 2016 to 2025",
+  "src": [
+   "cbtt_mpr26",
+   "cbtt_mpr21"
   ]
  },
  "fx_sales_yoy": {
@@ -2416,6 +2898,37 @@
    "cbtt_mpr26"
   ]
  },
+ "und_alt_lo": {
+  "value": 2.603303703703703,
+  "unit": "US$ bn",
+  "how": "Smallest loss before outside money among the other ways of counting tried",
+  "src": [
+   "cbtt_eb24",
+   "cbtt_dp25",
+   "cbtt_dp26",
+   "roe26"
+  ]
+ },
+ "risk_alt_lo": {
+  "value": 14.225,
+  "unit": "%",
+  "how": "Lowest simulated risk among the settings tried, everything held",
+  "src": [
+   "cbtt_dp26",
+   "hansard",
+   "roe26"
+  ]
+ },
+ "risk_alt_hi": {
+  "value": 69.35,
+  "unit": "%",
+  "how": "Highest simulated risk among the settings tried, everything held",
+  "src": [
+   "cbtt_dp26",
+   "hansard",
+   "roe26"
+  ]
+ },
  "bench_alt_lo": {
   "value": 8.12100171239292,
   "unit": "TT$ per US$",
@@ -2427,7 +2940,7 @@
   ]
  },
  "bench_alt_hi": {
-  "value": 15.030618740828096,
+  "value": 23.031825593637862,
   "unit": "TT$ per US$",
   "how": "Highest clearing price among the other settings and methods tried (js/models.js and the IMF's trade responses)",
   "src": [
@@ -2461,10 +2974,12 @@
   ]
  },
  "fx_alt_lo": {
-  "value": 4.0960268364776296,
+  "value": 4.642327918177131,
   "unit": "%",
-  "how": "Lowest response of dollar sales to a 10% rise in exports among the other samples and methods tried",
+  "how": "Lowest response of dollars sold to banks to a 10% rise in exports among the other samples and methods tried",
   "src": [
+   "cbar",
+   "cbar25",
    "cbtt_mpr26",
    "cbtt_mpr21",
    "wb",
@@ -2472,12 +2987,36 @@
   ]
  },
  "fx_alt_hi": {
-  "value": 6.928196439503282,
+  "value": 8.53713230218103,
   "unit": "%",
-  "how": "Highest response of dollar sales to a 10% rise in exports among the other samples and methods tried",
+  "how": "Highest response of dollars sold to banks to a 10% rise in exports among the other samples and methods tried",
   "src": [
+   "cbar",
+   "cbar25",
    "cbtt_mpr26",
    "cbtt_mpr21",
+   "wb",
+   "cso_trade"
+  ]
+ },
+ "tax_alt_lo": {
+  "value": 16.810794894690307,
+  "unit": "%",
+  "how": "Lowest response of energy tax paid in dollars to a 10% rise in exports among the other samples and methods tried",
+  "src": [
+   "cbar",
+   "cbar25",
+   "wb",
+   "cso_trade"
+  ]
+ },
+ "tax_alt_hi": {
+  "value": 29.03335927353342,
+  "unit": "%",
+  "how": "Highest response of energy tax paid in dollars to a 10% rise in exports among the other samples and methods tried",
+  "src": [
+   "cbar",
+   "cbar25",
    "wb",
    "cso_trade"
   ]

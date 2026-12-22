@@ -22,45 +22,43 @@ window.State = { leak: 2011, believe: 25, bench: null, race: null, runs: 4000 };
   function mname(m) { return MON[+m.slice(5) - 1] + " " + m.slice(0, 4); }
   function ym(m) { return +m.slice(0, 4) + (+m.slice(5) - .5) / 12; }
 
-  /* ================================================================ held prices, moving quantities */
+  /* ================================================================ the loss, the held prices, and what gave way */
   var held = (function () {
     var g = {}, sum = {};
     T.gas.months.forEach(function (m, i) { var y = +m.slice(0, 4); (g[y] = g[y] || []).push(T.gas.production[i]); });
     Object.keys(g).forEach(function (y) { sum[y] = mean(g[y]); });
     function idx(o, base) { var b = o[base], r = {}; Object.keys(o).forEach(function (y) { if (+y >= base && +y <= 2026) r[y] = 100 * o[y] / b; }); return r; }
-    var jobs = {}; T.jobs.forEach(function (r) { jobs[r[0]] = r[1]; });
     var res = by(A.reserves_total); res[2026] = V.res_now * 1000;
     var flat = {}; for (var y = 2014; y <= 2026; y++) flat[y] = 100;
     return [
-      { n: "US dollar", s: "US dollar", d: idx(by(A.exchange_rate), 2014), held: true },
-      { n: "Water and electricity rates", s: "Water, power", d: flat, held: true },
-      { n: "Jobs", s: "Jobs", d: idx(jobs, 2014) },
-      { n: "Real GDP", s: "Real GDP", d: idx(by(A.gdp_real_2015usd), 2014) },
-      { n: "Dollars sold to the public", s: "Dollars sold", d: idx(by(A.fx_sales_public), 2015) },
-      { n: "Gas output", s: "Gas output", d: idx(sum, 2014) },
-      { n: "Foreign reserves", s: "Reserves", d: idx(res, 2014) }
+      { n: "US dollar", s: "US dollar", d: idx(by(A.exchange_rate), 2014), c: INK, w: 6 },
+      { n: "Water and electricity rates", s: "Water, power", d: flat, c: INK, w: 6 },
+      { n: "Real GDP", s: "Real GDP", d: idx(by(A.gdp_real_2015usd), 2014), c: MOVE, w: 2.5 },
+      { n: "Dollars sold to the public", s: "Dollars sold", d: idx(by(A.fx_sales_public), 2015), c: MOVE, w: 2.5 },
+      { n: "Gas output", s: "Gas output", d: idx(sum, 2014), c: OCHRE, w: 4 },
+      { n: "Foreign reserves", s: "Reserves", d: idx(res, 2014), c: MOVE, w: 2.5 },
+      { n: "State deposits", s: "State deposits", d: idx(by(A.imf_govt_deposits_fincorps), 2015), c: MOVE, w: 2.5 }
     ];
   })();
   C.add("held", {
     draw: function (h) {
-      var nar = h.clientWidth < 640, H = nar ? 430 : clamp(h.clientWidth * .355, 390, 455);
-      var f = C.frame(h, H, { l: 34, r: nar ? 122 : 226, t: 14, b: 28 });
-      var x = C.lin(2014, 2026, f.x0, f.x1), y = C.lin(40, 110, f.y0, f.y1);
-      C.yAxis(f, y, [40, 60, 80, 100], id);
+      var nar = h.clientWidth < 640, H = nar ? 450 : clamp(h.clientWidth * .37, 410, 470);
+      var f = C.frame(h, H, { l: 34, r: nar ? 130 : 226, t: 14, b: 28 });
+      var x = C.lin(2014, 2026, f.x0, f.x1), y = C.lin(15, 110, f.y0, f.y1);
+      C.yAxis(f, y, [20, 40, 60, 80, 100], id);
       C.xAxis(f, x, C.range(2014, 2026, gapYears((f.x1 - f.x0) / 12)), id);
       var tags = [];
       held.slice().reverse().forEach(function (s) {
-        var ks = Object.keys(s.d).map(Number).sort(), pts = [], prev = null;
-        ks.forEach(function (k) { pts.push([x(k), y(s.d[k])]); });
-        C.line(f, pts, { c: s.held ? INK : MOVE, w: s.held ? 6 : 2.5, cap: s.held ? "butt" : "round" });
-        var e = last(pts);
-        tags.push({ x: e[0], y: e[1], c: s.held ? INK : MOVE, r: s.held ? 6 : 5, v: num(last(ks.map(function (k) { return s.d[k]; }))), name: nar ? s.s : s.n, strong: s.held });
+        var ks = Object.keys(s.d).map(Number).sort(), pts = ks.map(function (k) { return [x(k), y(s.d[k])]; }), e = last(pts), thick = s.c === INK;
+        C.line(f, pts, { c: s.c, w: s.w, cap: thick ? "butt" : "round" });
+        tags.push({ x: e[0], y: e[1], c: s.c, r: thick ? 6 : 5, v: num(s.d[last(ks)]), name: nar ? s.s : s.n, strong: s.c !== MOVE });
       });
       C.ends(f, tags, { gap: 20 });
-      if (!nar) C.text(f, x(2021), (y(100) + y(105.4)) / 2 + 1, "Water last changed in 1993, electricity in 2009", { anchor: "middle", base: "central" });
+      if (!nar) C.text(f, x(2026), y(100) + 20, "Water last changed in 1993, electricity in 2009", { anchor: "end" });
+      C.key(h, [["The loss", OCHRE, "line"], ["Prices that were held", INK, "line"], ["What gave way", MOVE, "line"]]);
       C.reader(f, C.range(2014, 2026, 1).map(function (k) {
         var on = held.filter(function (s) { return s.d[k] != null; });
-        return { x: x(k), head: String(k) + (k === 2026 ? ", latest" : ""), rows: on.map(function (s) { return [num(s.d[k], 1), s.n, s.held ? INK : MOVE]; }), dots: on.map(function (s) { return [x(k), y(s.d[k]), s.held ? INK : MOVE]; }) };
+        return { x: x(k), head: String(k) + (k === 2026 ? ", latest" : ""), rows: on.map(function (s) { return [num(s.d[k], 1), s.n, s.c]; }), dots: on.map(function (s) { return [x(k), y(s.d[k]), s.c]; }) };
       }));
     },
     table: function () {
@@ -100,37 +98,80 @@ window.State = { leak: 2011, believe: 25, bench: null, race: null, runs: 4000 };
     table: function () { return { head: ["Product", "Price, % change", "Output, % change"], rows: shock.map(function (r) { return [r[0], +r[2].toFixed(1), +r[3].toFixed(1)]; }) }; }
   });
 
-  /* ================================================================ exports and dollar sales */
-  C.add("scatter", {
+  /* ================================================================ the dollar circuit, fiscal 2025 */
+  var TAX = PLUM, SOLD = OCHRE, down = -T.flow[4].change;
+  /* from, to, US$ m, what it is, colour; listed in the order in which they leave and enter each block, top to bottom */
+  var circuit = [
+    ["Drawn from reserves", "Central Bank", down, "taken out of the reserves", MOVE], ["Savings fund", "Central Bank", V.hsf_usd25, "withdrawn from the savings fund", HELP],
+    ["Foreign loans", "Central Bank", V.loans_usd25, "lent by multilateral banks", HELP], ["Energy companies", "Central Bank", V.taxd_25, "tax paid in dollars", TAX],
+    ["Central Bank", "Foreign debt", V.debt_usd25, "paid on the state’s foreign debt", MUTE2], ["Central Bank", "Special facilities", V.windows_25, "sold through special facilities", MUTE2],
+    ["Central Bank", "Banks", V.deal_25, "sold to banks", MOVE], ["Energy companies", "Banks", V.en_bank_25, "sold for TT dollars", SOLD],
+    ["Other sellers", "Banks", V.oth_bank_25, "sold for TT dollars", SOLD], ["Banks", "The public", V.public_usd25, "sold to the public", MUTE2]
+  ];
+  C.add("circuit", {
     draw: function (h) {
-      var nar = h.clientWidth < 520, X = by(A.exports_gs), B = by(A.fx_purchases_public), ks = Object.keys(B).map(Number);
-      var lx = ks.map(function (k) { return Math.log(X[k] / 1000); }), ly = ks.map(function (k) { return Math.log(B[k] / 1000); });
-      var mx = mean(lx), my = mean(ly), sxy = 0, sxx = 0;
-      lx.forEach(function (v, i) { sxy += (v - mx) * (ly[i] - my); sxx += (v - mx) * (v - mx); });
-      var b = sxy / sxx, a = my - b * mx;
-      var f = C.frame(h, nar ? 380 : 450, { l: 34, r: 16, t: 18, b: 48 });
-      var x = C.log(6, 20, f.x0, f.x1), y = C.log(3, 7, f.y0, f.y1);
-      C.yAxis(f, y, [3, 4, 5, 6, 7], id);
-      C.xAxis(f, x, nar ? [6, 8, 12, 16, 20] : [6, 8, 10, 12, 14, 16, 18, 20], id);
-      C.text(f, f.x1, f.H - 6, "Exports, US$ bn", { anchor: "end" });
-      C.text(f, f.x0 + 6, f.y1 - 4, "Dollars sold to banks, US$ bn", { cls: "halo" });
-      /* what one-for-one would look like, through the same mean point */
-      var one = function (v) { return Math.exp(my) * v / Math.exp(mx); }, hi = 7 / Math.exp(my) * Math.exp(mx), lo = 3 / Math.exp(my) * Math.exp(mx);
-      C.line(f, [[x(lo), y(3)], [x(hi), y(7)]], { c: MUTE2, w: 1.5, dash: "5 4" });
-      C.line(f, [[x(6.2), y(Math.exp(a + b * Math.log(6.2)))], [x(19), y(Math.exp(a + b * Math.log(19)))]], { c: INK, w: 2 });
-      var ang = Math.atan2(y(7) - y(3), x(hi) - x(lo)) * 180 / Math.PI, tx = x(lo) + (x(hi) - x(lo)) * .8, ty = y(3) + (y(7) - y(3)) * .8;
-      C.text(f, tx, ty - 9, "One for one", { anchor: "middle", transform: "rotate(" + ang + " " + tx + " " + ty + ")", cls: "halo" });
-      C.text(f, nar ? f.x1 : x(19), nar ? y(4.4) : y(Math.exp(a + b * Math.log(15.4))) + 20, "Actual: " + num(b, 2) + " for one", { anchor: "end", cls: "lb halo" });
-      var off = { 2015: [0, -13], 2016: [0, 21], 2017: [0, 21], 2018: null, 2019: nar ? [-12, 1] : [-6, -13], 2020: [14, 4], 2021: [13, 10, "2018, 2021 and 2025"], 2022: [0, -13], 2023: [13, 1], 2024: [-12, 1], 2025: null };
-      var stops = ks.map(function (k) {
-        var px = x(X[k] / 1000), py = y(B[k] / 1000), o = off[k];
-        C.dot(f, px, py, MOVE, 6);
-        if (o) C.text(f, px + o[0], py + o[1], o[2] || id(k), { anchor: Math.abs(o[0]) < 1 ? "middle" : o[0] > 0 ? "start" : "end", cls: "halo" });
-        return { x: px, y: py, dots: [[px, py, MOVE]], r: 0, c: k, head: id(k), rows: [["US$" + num(X[k] / 1000, 1) + "bn", "exports"], ["US$" + num(B[k] / 1000, 1) + "bn", "sold to banks"], [num(100 * B[k] / X[k]) + "%", "of exports"]] };
+      var nar = h.clientWidth < 760, side = nar ? 0 : 172, f = C.frame(h, 490, { l: side, r: side, t: 0, b: 0 }), k = .0535, bw = 12, gap = 14, top = 30;
+      var col = { left: f.x0, cb: f.x0 + (f.x1 - f.x0) * (nar ? .41 : .36), bk: f.x0 + (f.x1 - f.x0) * (nar ? .68 : .68), right: f.x1 - bw }, B = {};
+      function sum(i, n) { return circuit.reduce(function (a, r) { return a + (r[i] === n ? r[2] : 0); }, 0); }
+      function block(n, x, y) { B[n] = { n: n, x: x, y: y, h: k * Math.max(sum(0, n), sum(1, n)), v: Math.max(sum(0, n), sum(1, n)), out: y, in: y }; return y + B[n].h; }
+      var y = top; ["Drawn from reserves", "Savings fund", "Foreign loans", "Energy companies", "Other sellers"].forEach(function (n) { y = block(n, col.left, y) + gap; });
+      y = top; ["Foreign debt", "Special facilities", "The public"].forEach(function (n, i) { y = block(n, col.right, y) + (i ? 36 : gap); });      // room for the name of the banks
+      block("Central Bank", col.cb, top); block("Banks", col.bk, B["The public"].y);
+      var stops = [], labs = [];
+      circuit.forEach(function (r) {
+        var a = B[r[0]], b = B[r[1]], w = k * r[2], x0 = a.x + bw, x1 = b.x, y0 = a.out, y1 = b.in, m = (x0 + x1) / 2;
+        C.el("path", { d: "M" + x0 + " " + y0 + "C" + m + " " + y0 + " " + m + " " + y1 + " " + x1 + " " + y1 + "v" + w + "C" + m + " " + (y1 + w) + " " + m + " " + (y0 + w) + " " + x0 + " " + (y0 + w) + "Z", fill: r[4], "fill-opacity": r[4] === MUTE2 ? .3 : .42 }, f.svg);
+        a.out += w; b.in += w;
+        stops.push({ x: m, y: (y0 + y1 + w) / 2, dots: [[m, (y0 + y1 + w) / 2, r[4]]], head: r[0] + " to " + (r[1] === "Banks" ? "banks" : r[1]), rows: [["US$" + num(r[2]) + "m", r[3], r[4]]] });
+        if (!nar) labs.push([m, (y0 + y1 + w) / 2, r]);
       });
+      Object.keys(B).forEach(function (n) {
+        var b = B[n];
+        C.el("rect", { x: b.x, y: b.y, width: bw, height: b.h, fill: INK, rx: 1.5 }, f.svg);
+        stops.push({ x: b.x + bw / 2, y: b.y, box: [b.x, b.y, bw, b.h], head: n, rows: [["US$" + num(b.v) + "m", n === "Banks" ? "bought and sold" : n === "Central Bank" ? "in and out" : b.x === col.left ? "in fiscal 2025" : "received"]] });
+        var v = num(b.v / 1000, 1), mid = b.y + b.h / 2, L = b.x === col.left, mid2 = b.x === col.cb || b.x === col.bk;
+        if (mid2) return C.text(f, b.x + (nar && b.x === col.cb ? bw : 0), b.y - 9, n + " " + v, { cls: "lg halo", anchor: nar && b.x === col.cb ? "end" : "start" });
+        var X = nar ? (L ? b.x + bw + 6 : b.x - 6) : L ? b.x - 10 : b.x + bw + 10, an = nar === L ? "start" : "end";
+        if (nar && b.h > 34) { var two = n.split(" "), one = two.length > 2 ? two.slice(0, 2).join(" ") : n; C.text(f, X, mid - 5, one, { cls: "lb halo", anchor: an }); C.text(f, X, mid + 12, (two.length > 2 ? two.slice(2).join(" ") + " " : "") + v, { cls: "lb halo", anchor: an }); }
+        else C.text(f, X, mid, n + " " + v, { cls: "lb halo", anchor: an, base: "central" });
+      });
+      var say = { "tax paid in dollars": "Tax paid in dollars", "sold to banks": "Sold to banks" };
+      labs.forEach(function (l) { var t = say[l[2][3]] || (l[2][0] === "Energy companies" ? "Sold for TT dollars" : null); if (t) C.text(f, l[0], l[1], t + " " + num(l[2][2] / 1000, 1), { cls: "tl", anchor: "middle", base: "central" }); });
+      C.key(h, [["Energy tax paid in dollars", TAX], ["Dollars sold to banks", SOLD], ["The Central Bank’s own dollars", MOVE], ["Fund and loans", HELP]]);
       C.reader(f, stops, { by: "xy", reach: 60 });
     },
-    table: function () { var X = by(A.exports_gs); return { head: ["Year", "Exports, US$ m", "Dollars sold to banks, US$ m", "Share, %"], rows: A.fx_purchases_public.map(function (r) { return [id(r[0]), X[r[0]], r[1], 100 * r[1] / X[r[0]]]; }) }; }
+    table: function () { return { head: ["From", "To", "What it is", "US$ m"], rows: circuit.map(function (r) { return [r[0], r[1], r[3], r[2]]; }) }; }
+  });
+
+  /* ================================================================ exports against each of the two routes */
+  C.add("scatter", {
+    draw: function (h) {
+      var nar = h.clientWidth < 520, R = T.routes, f = C.frame(h, nar ? 470 : 560, { l: 34, r: 14, t: 18, b: 48 }), x = C.log(6.5, 18.5, f.x0, f.x1), y = C.log(.42, 6.6, f.y0, f.y1), stops = [];
+      C.yAxis(f, y, [.5, 1, 2, 3, 4, 6], id);
+      C.xAxis(f, x, nar ? [7, 10, 13, 16] : [7, 8, 10, 12, 14, 16, 18], id);
+      C.text(f, f.x1, f.H - 6, "Exports, US$ bn", { anchor: "end" });
+      C.text(f, f.x0 + 6, f.y1 - 4, "Dollars coming home, US$ bn", { cls: "halo" });
+      var lx = R.map(function (r) { return Math.log(r[1] / 1000); }), mx = mean(lx), lo = Math.exp(Math.min.apply(null, lx)) * .97, hi = Math.exp(Math.max.apply(null, lx)) * 1.03;
+      [[3, SOLD, "Sold to banks", { 2017: [0, 27], 2020: [0, -13], 2022: [0, -13], 2025: [10, 19] }], [2, TAX, "Tax paid in dollars", { 2015: [12, 5], 2017: [0, 20], 2020: [0, -13], 2022: [0, -13], 2025: [12, 5] }]].forEach(function (g, gi) {
+        var ly = R.map(function (r) { return Math.log(r[g[0]] / 1000); }), my = mean(ly), sxy = 0, sxx = 0;
+        lx.forEach(function (v, i) { sxy += (v - mx) * (ly[i] - my); sxx += (v - mx) * (v - mx); });
+        var b = sxy / sxx, at = function (v, k) { return Math.exp(my + k * (Math.log(v) - mx)); };
+        C.line(f, [[x(lo), y(at(lo, 1))], [x(hi), y(at(hi, 1))]], { c: MUTE2, w: 1.5, dash: "5 4" });
+        C.line(f, [[x(lo), y(at(lo, b))], [x(hi), y(at(hi, b))]], { c: g[1], w: 2.5 });
+        C.text(f, x(6.65), gi ? y(1.85) : y(6), g[2], { cls: "lg halo" });
+        C.text(f, x(6.65), (gi ? y(1.85) : y(6)) + 18, sg(10 * b, 0) + "% for a 10% rise in exports", { cls: "halo" });
+        if (!gi) { var a1 = Math.atan2(y(at(hi, 1)) - y(at(lo, 1)), x(hi) - x(lo)) * 180 / Math.PI, tx = x(7.75), ty = y(at(7.75, 1)); C.text(f, tx, ty + 17, "one for one", { anchor: "middle", transform: "rotate(" + a1 + " " + tx + " " + ty + ")", cls: "halo" }); }
+        R.forEach(function (r, i) {
+          var px = x(r[1] / 1000), py = y(r[g[0]] / 1000), o = g[3][r[0]];
+          C.dot(f, px, py, g[1], 6);
+          if (o) C.text(f, px + o[0], py + o[1], id(r[0]), { anchor: o[0] ? "start" : "middle", cls: "halo" });
+          stops.push({ x: px, y: py, dots: [[px, py, g[1]]], r: gi, c: r[1], head: "Fiscal " + r[0], rows: [["US$" + num(r[1] / 1000, 1) + "bn", "exports"], ["US$" + num(r[2] / 1000, 2) + "bn", "tax paid in dollars", TAX], ["US$" + num(r[3] / 1000, 2) + "bn", "sold to banks", SOLD], [num(100 * (r[2] + r[3]) / r[1]) + "%", "of exports came home"], ["US$" + num(r[4] / 1000, 2) + "bn", "sold to banks by the Central Bank"]] });
+        });
+      });
+      stops.sort(function (p, q) { return p.r - q.r || p.c - q.c; });
+      C.reader(f, stops, { by: "xy", reach: 60 });
+    },
+    table: function () { return { head: ["Fiscal year", "Exports, US$ m", "Tax paid in dollars, US$ m", "Sold to banks by the public, US$ m", "Both, % of exports", "Sold to banks by the Central Bank, US$ m"], rows: T.routes.map(function (r) { return [id(r[0]), r[1], r[2], r[3], 100 * (r[2] + r[3]) / r[1], r[4]]; }) }; }
   });
 
   /* ================================================================ simulator 1: the dollar market */
@@ -234,6 +275,22 @@ window.State = { leak: 2011, believe: 25, bench: null, race: null, runs: 4000 };
       C.reader(f, R.slice(1).map(function (r) { return { x: x(r[0]), head: "To the end of " + r[0], rows: [["US$" + num(r[1], 1) + "bn", "earned", INK], ["US$" + num(r[2], 1) + "bn", "untraced", MOVE]], dots: [[x(r[0]), y(r[1]), INK], [x(r[0]), y(r[2]), MOVE]] }; }));
     },
     table: function () { var ca = by(A.current_account), ne = by(A.net_errors_omissions), R = S.leakSum(S.leak).rows.slice(1); return { head: ["Year", "Current account, US$ m", "Errors and omissions, US$ m", "Earned to date, US$ bn", "Untraced to date, US$ bn"], rows: R.map(function (r) { return [id(r[0]), ca[r[0]], ne[r[0]], r[1], r[2]]; }) }; }
+  });
+
+  /* ================================================================ the same gap before it had its name */
+  C.add("older", {
+    draw: function (h) {
+      var R = T.gap, nar = h.clientWidth < 520, f = C.frame(h, nar ? 330 : 380, { l: 34, r: 6, t: 26, b: 28 }), x = C.lin(2004.5, 2025.5, f.x0, f.x1), y = C.lin(-2, 9, f.y0, f.y1), w = x(1) - x(0), bw = Math.min(26, w - 3);
+      C.yAxis(f, y, [-2, 0, 2, 4, 6, 8], num, { base: 0 });
+      C.xAxis(f, x, nar ? [2005, 2010, 2015, 2020, 2025] : C.range(2005, 2025, 2), id, { tick: false });
+      R.forEach(function (r) { var v = r[2] / 1000; C.bar(f, x(r[0]) - bw / 2, Math.min(y(0), y(v)), bw, Math.abs(y(v) - y(0)), r[3] ? MOVE : MUTE2, v < 0 ? "down" : "up"); });
+      C.line(f, R.map(function (r) { return [x(r[0]), y(r[1] / 1000)]; }), { c: INK, w: 2.5 });
+      C.rule(f, x(2010.5), f.y1 - 8, x(2010.5), f.y0, { c: INK });
+      C.text(f, x(2010.5) + 7, f.y1 - 12, nar ? "New presentation" : "New presentation from 2011", { cls: "lb halo" });
+      C.key(h, [["Surplus for the year", INK, "line"], ["Entered as private capital, partly estimated", MUTE2], ["Entered as errors and omissions", MOVE]]);
+      C.reader(f, R.map(function (r) { return { x: x(r[0]), head: id(r[0]), rows: [["US$" + num(r[1] / 1000, 1) + "bn", r[1] < 0 ? "deficit" : "surplus", INK], ["US$" + num(r[2] / 1000, 1) + "bn", r[3] ? "errors and omissions" : "private capital, partly estimated", r[3] ? MOVE : MUTE2]], dots: [[x(r[0]), y(r[1] / 1000), INK]] }; }));
+    },
+    table: function () { return { head: ["Year", "Current account, US$ m", "Net outflow, US$ m", "Entered as"], rows: T.gap.map(function (r) { return [id(r[0]), r[1], r[2], r[3] ? "Errors and omissions" : "Other private sector capital, including errors and omissions"]; }) }; }
   });
 
   /* ================================================================ reserves with and without outside money */

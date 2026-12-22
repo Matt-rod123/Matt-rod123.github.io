@@ -124,7 +124,7 @@ per_mcf = year["bop_gas_exports"][2025] / (g("lng", 2025) * .365)
 check("mcf_lng", per_mcf)
 check("mcf_pet", year["bop_petrochemical_exports"][2025] / (sum(g(s, 2025) for s in ("ammonia", "methanol", "ammonia_derivatives")) * .365))
 check("power_forgone", g("power", 2025) * .365 * per_mcf)
-check("power_vs_cbtt", 100 * g("power", 2025) * .365 * per_mcf / year["fx_cbtt_sales"][2025])
+check("gas_2122", up(g("production", 2022), g("production", 2021)))
 
 # the state's money
 part = {(r["series"], r["period"]): float(r["ttm"]) for r in rows("fiscal_partyear.csv")}
@@ -141,28 +141,62 @@ GDP26 = 179597.1
 check("deficit_26", (fis["expenditure"][2026] - fis["revenue"][2026]) / GDP26 * 100, 2e-3)
 check("debt_service_share", year["mof_debt_service"][2026] / fis["revenue"][2026] * 100)
 check("capex_fall", up(fis["capital_expenditure"][2026], fis["capital_expenditure"][2023]))
-check("arrears_gdp", (val["refunds_owed"] + val["ttec_ngc"]) * 1e5 / GDP26)
+check("debt_service_share25", year["mof_debt_service"][2025] / fis["revenue"][2025] * 100)
+check("refunds_gdp", val["refunds_owed"] * 1e5 / GDP26); check("ttec_gdp", val["ttec_ngc"] * 1e5 / GDP26)
+check("erev_x_2122", er[2022] / er[2021]); check("repay_26", -fis["external_repayment"][2026] / 1000); check("borrow_26", fis["external_borrowing"][2026] / 1000)
 imf = {int(r["fiscal_year"]): r for r in rows("imf_energy_revenue.csv")}
 rev27 = float(imf[2027]["imf_energy_revenue_pct_gdp"]) / 100 * float(imf[2027]["imf_nominal_gdp_ttbn"])
 wider = st.mean(float(imf[y]["imf_energy_revenue_ttm"]) - er[y] for y in (2024, 2025, 2026)) / 1000
-check("imf_rev27", rev27); check("imf_def_gap", wider); check("imf_gap_net", rev27 - val["budget_oilrev"] - wider)
-check("imf_gap_gdp", (rev27 - val["budget_oilrev"] - wider) / float(imf[2027]["imf_nominal_gdp_ttbn"]) * 100)
+ours = val["budget_oilrev"] + 15.2331 - 11.254                 # the budget for 2027, on the wider count of the Ministry's review of 2026
+check("imf_rev27", rev27); check("imf_def_gap", wider); check("budget_wide27", ours); check("imf_gap_net", rev27 - ours - wider)
+check("imf_gap_gdp", (rev27 - ours - wider) / float(imf[2027]["imf_nominal_gdp_ttbn"]) * 100)
 
 # the dollar market
 buy, sell, X = year["fx_purchases_public"], year["fx_sales_public"], year["exports_gs"]
 ys = list(range(2015, 2026))
-lx, lb = [math.log(X[y]) for y in ys], [math.log(buy[y]) for y in ys]
-fit = st.linear_regression(lx, lb)
-res = [b - fit.intercept - fit.slope * a for a, b in zip(lx, lb)]
-check("fx_elast", fit.slope)
-check("fx_elast_se", math.sqrt(sum(e * e for e in res) / (len(ys) - 2)) / math.sqrt((len(ys) - 1) * st.variance(lx)))
-check("fx_pass_2122", 100 * (buy[2022] - buy[2021]) / (X[2022] - X[2021]))
-check("fx_ratio_4y", 100 * sum(buy[y] for y in range(2022, 2026)) / sum(X[y] for y in range(2022, 2026)))
+FY = {int(r["fiscal_year"]): r for r in rows("dollar_flows.csv")}
+tax, bank, deal = ([float(FY[y][k]) for y in ys] for k in ("energy_tax_usm", "bought_from_public_usm", "sold_to_dealers_usm"))
+abroad = [(X[y - 1] + 3 * X[y]) / 4 for y in ys]                # October to September, from calendar years
+
+
+def slope(xs, zs):
+    """Least squares: slope and its standard error."""
+    f = st.linear_regression(xs, zs)
+    s2 = sum((z - f.intercept - f.slope * x) ** 2 for x, z in zip(xs, zs)) / (len(xs) - 2)
+    return f.slope, math.sqrt(s2 / ((len(xs) - 1) * st.variance(xs)))
+
+
+logs = lambda v: [math.log(x) for x in v]
+both = [t + b for t, b in zip(tax, bank)]
+for k, v in (("fx", bank), ("tax", tax), ("both", both)):
+    found = slope(logs(abroad), logs(v))
+    check(f"{k}_elast", found[0]); check(f"{k}_elast_se", found[1])
+check("fx_elast_cal", slope(logs(X[y] for y in ys), logs(buy[y] for y in ys))[0])
+at22 = ys.index(2022)
+check("fx_pass_2122", 100 * (bank[at22] - bank[at22 - 1]) / (abroad[at22] - abroad[at22 - 1]))
+check("home_share", 100 * sum(both[at22:]) / sum(abroad[at22:])); share = [100 * a / b for a, b in zip(both, abroad)]; check("home_lo", min(share)); check("home_hi", max(share))
+check("deal_lo", min(deal[5:]) / 1000); check("deal_hi", max(deal[5:]) / 1000); check("deal_ten", sum(deal[1:]) / 1000); check("taxd_ten", sum(tax[1:]) / 1000)
+found = slope([er[y] / FX for y in range(2021, 2026)], tax[6:])
+check("doors_slope", found[0]); check("doors_slope_se", found[1])
+tax_tt, by_energy = er[2025] / FX - tax[-1], bank[-1] * val["energy_share25"] / 100
+check("tt_tax_25", tax_tt); check("en_bank_25", by_energy); check("local_tax_share", 100 * tax_tt / by_energy); check("fixed_ceiling", 1 - tax_tt / by_energy); check("tax_shift", 100 * tax_tt / bank[-1])
+check("power_home", g("power", 2025) * .365 * per_mcf * sum(both[at22:]) / sum(abroad[at22:]))
+check("power_home_share", 100 * g("power", 2025) * .365 * per_mcf * sum(both[at22:]) / sum(abroad[at22:]) / year["fx_cbtt_sales"][2025])
 check("fx_sales_yoy", up(sell[2025], sell[2024]))
-check("tax_to_conv", er[2025] / FX / (val["queue_energy"] / 100 * buy[2025]) * 100)
+# had a dollar cost a quarter more since 2016
+for k, cut in (("lo", .25), ("mid", .8), ("hi", 1)):
+    esh = val["energy_share25"] / 100
+    check(f"since16_{k}", sum((sell[y] - sell[y] / 1.25 ** cut) - (buy[y] - buy[y] * (esh * (.4 / 1.25 + .6) + (1 - esh) * 1.25 ** .3)) for y in range(2016, 2026)) / 1000)
 span = {r["period"]: float(r["purchases_from_public_usm"]) for r in rows("fx_market_periods.csv")}
 month = {r["month"]: float(r["purchases_from_public_usm"]) for r in rows("fx_market_monthly.csv")}
 check("fxbuy_11m", up(span["Oct 2025-Jul 2026"] + month["2026-08"], span["Oct 2024-Jul 2025"] + month["2025-08"]))
+# the same eleven months cut in three; the parts have to add up to the whole
+now3 = [span["Oct 2025-Jul 2026"] - span["Jan-Apr 2026"] - month["2026-05"] - month["2026-06"] - month["2026-07"], span["Jan-Apr 2026"], sum(month[f"2026-0{k}"] for k in (5, 6, 7, 8))]
+late25 = buy[2025] - span["Jan-Apr 2025"] - month["2025-07"] - month["2025-08"] - month["2025-09"] - now3[0]                                          # May and June 2025
+then3 = [span["Oct 2024-Jul 2025"] - span["Jan-Apr 2025"] - late25 - month["2025-07"], span["Jan-Apr 2025"], late25 + month["2025-07"] + month["2025-08"]]
+for k, a, b in zip(("od", "ja", "ma"), now3, then3):
+    check(f"fxbuy_{k}", up(a, b))
+same("calculations", "three parts of the eleven months", up(sum(now3), sum(then3)), val["fxbuy_11m"])
 # the IMF's coefficients: its own figure for the country, its currency test on later data, and the price of a dollar they imply
 M, usd = year["imports_gs"], year["gdp_usd"]
 check("eba_eta", sum((-.46 * X[y] - .25 * M[y]) / usd[y] for y in ys) / 11)
@@ -187,8 +221,11 @@ check("ca_sum", math.fsum(ca[y] for y in fifteen) / 1000); check("neo_sum", -mat
 check("neo_share", -sum(neo[y] for y in fifteen) / sum(ca[y] for y in fifteen) * 100)
 minus = sum(neo[y] < 0 for y in fifteen)
 check("neo_neg", minus); check("neo_sign_p", 100 * sum(math.comb(15, k) for k in range(minus, 16)) / 2 ** 15)
-starts = [-sum(neo[y] for y in range(s, 2026)) / sum(ca[y] for y in range(s, 2026)) * 100 for s in range(2005, 2022)]
+starts = [-sum(neo[y] for y in range(s, 2026)) / sum(ca[y] for y in range(s, 2026)) * 100 for s in range(2011, 2022)]
 check("neo_share_min", min(starts)); check("neo_share_max", max(starts))
+old = rows("bop_before_2011.csv")
+part1, part2, part3 = (math.fsum(float(r[k]) for r in old) / 1000 for k in ("current_account_usm", "other_private_capital_usm", "of_which_errors_usm"))
+check("pre11_ca", part1); check("pre11_other", -part2); check("pre11_err", -part3); check("pre11_share", -part2 / part1 * 100)
 ten = range(2011, 2021)
 dug = sum(year["energy_depletion"][y] * year["gni_usd"][y] for y in ten) / 1e5
 saved = sum(year["gross_capital_formation"][y] * year["gdp_usd"][y] - year["fixed_capital_consumption"][y] * year["gni_usd"][y] for y in ten) / 1e5 + sum(ca[y] for y in ten) / 1000 - dug
@@ -196,7 +233,7 @@ check("hart_dep", dug); check("hart_net", saved); check("hart_net_neo", saved + 
 nb = {(r["country"], int(r["year"])): r for r in rows("neighbour.csv")}
 jam = lambda y, k: float(nb["JAM", y][k])
 check("jam_fx", up(jam(2025, "lcu_per_usd"), jam(2014, "lcu_per_usd"))); check("jam_gdp", up(jam(2025, "gdp_real_2015usm"), jam(2014, "gdp_real_2015usm")))
-check("jam_res_gain", (jam(2025, "reserves_usm") - jam(2010, "reserves_usm")) / 1000); check("jam_ca_sum", sum(jam(y, "current_account_usm") for y in fifteen) / 1000)
+check("jam_res_gain", (jam(2025, "reserves_usm") - jam(2010, "reserves_usm")) / 1000); check("jam_inflow", val["jam_res_gain"] - val["jam_ca_sum"]); check("jam_ca_sum", sum(jam(y, "current_account_usm") for y in fifteen) / 1000)
 check("gdp_wb_fall", -up(year["gdp_real_2015usd"][2025], year["gdp_real_2015usd"][2014]))
 
 # reserves without the outside money
@@ -211,6 +248,16 @@ check("und_sum", -sum(under) / 1000); check("und_counter", (level[0] + sum(under
 check("und_25", under[4]); check("und_26", under[5]); check("res_change_26", level[6] - level[5]); check("ext_26", outside[5])
 check("und_slope", line.slope); check("und_breakeven", -line.intercept / line.slope / 1000); check("und_r2", st.correlation(energy, under) ** 2)
 fund = sum(fis["hsf_withdrawal"][y] for y in range(2021, 2027)) / FX
+check("res_change_22", level[2] - level[1]); check("res_fall_6y", (level[0] - level[-1]) / 1000); check("topup_fund", fund / 1000); check("topup_loans", (sum(outside) - 644 - fund) / 1000); check("topup_sum", sum(outside) / 1000)
+same("calculations", "money put in less the fall is the loss", sum(outside) / 1000 + val["res_fall_6y"], val["und_sum"])
+# lowest break-even that the 95% band around the line allows, found by stepping along it
+band = lambda x: 2.7764451 * math.sqrt(sum((u - line.intercept - line.slope * e) ** 2 for u, e in zip(under, energy)) / 4 * (1 / 6 + (x - st.mean(energy)) ** 2 / (5 * st.variance(energy))))
+x = st.mean(energy)
+while line.intercept + line.slope * x + band(x) < 0:
+    x += .01
+check("und_be_low", x / 1000, 1e-5)
+if any(line.intercept + line.slope * v - band(v) > 0 for v in range(3000, 200000, 500)):
+    wrong.append("calculations: the break-even does have an upper bound")
 check("und_own_fund", -(sum(under) + fund) / 1000); check("und26_own_fund", under[5] + fis["hsf_withdrawal"][2026] / FX)
 bill_old, bill_new = m["2024-12"] / val["cover_dec24"], m["2025-01"] / val["cover_jan25"]
 check("cover_jump", up(bill_new, bill_old))
@@ -383,13 +430,13 @@ market, race, bench0, race0 = (block(n) for n in ("MARKET", "RACE", "BENCH_DEFAU
 projects = [(n, float(t), float(p)) for n, t, p in re.findall(r'\["([^"]+)", ([\d.]+), (\d+)\]', js)]
 const = lambda what, found, expected, tol: same("constants", what, found, expected, tol)
 const("rate", market["rate"], val["rate_now"], 1e-3); const("sales", market["sales"], sell[2025], 1e-4); const("purchases", market["purchases"], buy[2025], 1e-4)
-const("cbtt", market["cbtt"], year["fx_cbtt_sales"][2025], 1e-4); const("energy", market["energy"], val["queue_energy"] / 100, 1e-6)
+const("cbtt", market["cbtt"], year["fx_cbtt_sales"][2025], 1e-4); const("energy", market["energy"], val["energy_share25"] / 100, 1e-6)
 const("r0", race["r0"], level[6], 1e-5); const("mx", race["mx"], st.mean(energy), 1e-4); const("my", race["my"], st.mean(under), 1e-4); const("b", race["b"], line.slope, 1e-4)
 left = [u - line.intercept - line.slope * e for u, e in zip(under, energy)]; sd = math.sqrt(sum(e * e for e in left) / 4)
 const("sd", race["sd"], sd, 1e-3); const("seB", race["seB"], sd / math.sqrt(5 * st.variance(energy)), 1e-3)
-const("g0", race["g0"], now["production"], 1e-4); const("rev", race["rev"], val["budget_oilrev"] * 1000 / FX, 1e-4); const("deck", race["deck"], val["budget_oil"], 1e-6)
+const("g0", race["g0"], now["production"], 1e-4); const("rev", race["rev"], ours * 1000 / FX, 1e-4); const("deck", race["deck"], val["budget_oil"], 1e-6)
 const("kappa", race["kappa"], kap.slope, 3e-3); const("spot", race["spot"], val["cur_brent"], 1e-3); const("monthImports", race["monthImports"], 5293.1 / val["cover_now"], 1e-3)
-const("powerGas", race["powerGas"], now["power"], 1e-3); const("mcf", race["mcf"], per_mcf, 1e-3); const("converted", race["converted"], val["fx_ratio_4y"] / 100, 1e-3)
+const("powerGas", race["powerGas"], now["power"], 1e-3); const("mcf", race["mcf"], per_mcf, 1e-3); const("home", race["home"], sum(both[at22:]) / sum(abroad[at22:]), 1e-3)
 const("borrow", race0["borrow"], st.mean(fis["net_external_financing"][t] / FX for t in range(2021, 2027)), 5e-3); const("decline", race0["decline"], val["hosein_decline"] / 100, 1e-9)
 peak = {r["project"]: float(r["peak_mmscfd"]) for r in rows("gas_projects.csv")}
 for n, _, p in projects:
@@ -421,12 +468,19 @@ def clears(**change):
 
 
 simulated("clearing price", clears(), "bench_rate", 1e-6); simulated("textbook price", clears(fixed=0), "bench_text", 1e-6); simulated("price with a queue", clears(queue=1000), "bench_queue_rate", 1e-6)
-e = val["queue_energy"] / 100
+simulated("price if buyers barely respond", clears(epsD=.25), "bench_weak_rate", 1e-6)
+e = val["energy_share25"] / 100
 crit = (1 - e) * bench0["epsS"] / e
 simulated("share at which supply starts to fall", 100 * crit, "phi_crit", 1e-6)
 slope_at_1 = lambda f: (offer(1 + 1e-6, dict(bench0, fixed=f)) - offer(1, dict(bench0, fixed=f)))
 if not (slope_at_1(crit + .01) < 0 < slope_at_1(crit - .01)):
     wrong.append("models: supply does not turn at the stated share")
+
+
+def relief(move, buyers):
+    """What a dearer dollar takes off the yearly shortfall."""
+    q = dict(bench0, epsD=buyers)
+    return (want(1, q) - offer(1, q)) - (want(1 + move, q) - offer(1 + move, q))
 
 
 def future(draw=None, **change):
@@ -439,9 +493,8 @@ def future(draw=None, **change):
         share = min(1.2, max(0, p["delivered"] + .2 * z())) if draw else p["delivered"]
         wells.append((begin + (draw.expovariate(1 / p["delay"]) if draw and p["delay"] else p["delay"]), size * share))
     beta, drift = race["b"] + race["seB"] * z(), race["my"] + race["sd"] / math.sqrt(6) * z()
-    base = dict(bench0)
-    help_ = (want(1, base) - offer(1, base)) - (want(1 + p["move"], base) - offer(1 + p["move"], base))
-    stock, shock, stocks, gases = race["r0"], 0.0, [], []
+    help_ = relief(p["move"], p["buyers"])
+    stock, shock, spread, stocks, gases, money = race["r0"], 0.0, 0.0, [], [], []
     for k in range(21):
         t = 2026.875 + k / 4                                  # middle of the quarter
         old = race["g0"] * math.exp(-decline * (t - 2026.25))
@@ -449,22 +502,32 @@ def future(draw=None, **change):
         for begin, size in wells:
             age = t - begin
             new += size * (0 if age <= 0 else age if age < 1 else 1 if age < 3 else math.exp(-decline * (age - 3)))
-        shock = .88 * shock + .13 * z()
-        oil = (p["brent"] + (race["spot"] - p["brent"]) * math.exp(-(t - 2026.75))) * math.exp(shock)
+        if draw:
+            shock = .88 * shock + .13 * z(); spread = .88 ** 2 * spread + .13 ** 2          # spread: the variance of the shock
+        oil = (p["brent"] + (race["spot"] - p["brent"]) * math.exp(-(t - 2026.75))) * math.exp(shock - spread / 2)
         income = race["rev"] * (old + new) / race["g0"] * (oil / race["deck"]) ** race["kappa"]
-        saving = p["power"] * min(1, max(0, (t - 2027) / 3)) * race["powerGas"] * .365 * race["mcf"] * race["converted"]
+        if p.get("level"):
+            income /= math.exp(race["kappa"] * (race["kappa"] - 1) * spread / 2)
+        money.append(income)
+        saving = p["power"] * min(1, max(0, (t - 2027) / 3)) * race["powerGas"] * .365 * race["mcf"] * race["home"]
         stock += (drift + beta * (income - race["mx"]) + p["borrow"] + saving + (help_ if t > 2027.5 else 0)) / 4 + race["sd"] / 2 * z()
         stock = max(0, stock)
         stocks.append(stock); gases.append(old + new)
-    return stocks, gases
+    return stocks, gases, money
 
 
 simulated("central path, end-2031", future()[0][20] / 1000, "sim_hold_central", 1e-6)
-fund_path = [4811, 4347, 4188, 3887, 3613, 3363]
-ideal = future(delay=0, delivered=1)[0]
-simulated("largest gap to the IMF path", max(abs(ideal[4 * i] - v) for i, v in enumerate(fund_path)), "sim_vs_imf", 1e-6)
+for k, change in (("hold", {}), ("all", dict(delay=0, delivered=1))):
+    simulated(f"energy revenue over five years, {k}", sum(future(**change)[2][:20]) / 4 * FX / 1000, f"sim_{k}_rev", 1e-6)
+for k, buyers in (("move", .8), ("weak", .25), ("strong", 1)):
+    simulated(f"gain from a dearer dollar, {k}", relief(.25, buyers), f"gain_{k}", 1e-6)
+theirs = [(float(imf[t]["imf_energy_revenue_pct_gdp"]) * float(imf[t]["imf_nominal_gdp_ttbn"]) * 10 - wider * 1000) / FX for t in range(2027, 2032)]
+simulated("the IMF's energy revenue over five years", sum(theirs) * FX / 1000, "imf_rev_sum", 1e-6)
+yearly = [race["my"] + race["b"] * (v - race["mx"]) + race0["borrow"] for v in theirs]
+simulated("reserves with the IMF's energy revenue", (race["r0"] + sum(yearly) + yearly[-1] / 4) / 1000, "imf_fed_res", 1e-6)
 RUNS = 6000
-for name, change in (("hold", {}), ("all", dict(delay=0, delivered=1)), ("move", dict(move=.25)), ("power", dict(power=.3)), ("noborrow", dict(borrow=0)), ("brent60", dict(brent=60)), ("brent91", dict(brent=race["spot"]))):
+for name, change in (("hold", {}), ("all", dict(delay=0, delivered=1)), ("move", dict(move=.25)), ("weak", dict(move=.25, buyers=.25)), ("strong", dict(move=.25, buyers=1)), ("power", dict(power=.3)),
+                     ("bare", dict(borrow=0)), ("brent60", dict(brent=60)), ("brent91", dict(brent=race["spot"])), ("level", dict(level=True))):
     dice = random.Random(7)
     floor = race0["months"] * race["monthImports"]
     risk = 100 * sum(min(future(dice, **change)[0]) < floor for _ in range(RUNS)) / RUNS
@@ -482,6 +545,14 @@ for t in range(2021, 2027):
     adds(f"external financing {t}", f["external_borrowing"] + f["external_repayment"] + f["hsf_withdrawal"], f["net_external_financing"], .3)      # repayments are negative
 for r in rows("fx_market_periods.csv"):
     adds(f"net dollar sales, {r['period']}", float(r["sales_to_public_usm"]) - float(r["purchases_from_public_usm"]), float(r["net_sales_usm"]), .3)
+adds("reserves in fiscal 2025, item by item", val["taxd_25"] + val["hsf_usd25"] + val["loans_usd25"] - val["cb_out25"] - val["debt_usd25"], level[5] - level[4], 3)
+adds("dollars banks took in and gave out, fiscal 2025", bank[-1] + deal[-1], val["public_usd25"], 60)
+adds("dollars bought from the public in fiscal 2025, two sources", span["Oct 2024-Jul 2025"] + month["2025-08"] + month["2025-09"], bank[-1], 3)
+for t in range(2017, 2026):                                                             # fiscal years against the calendar years that overlap them
+    adds(f"dollars bought from the public, fiscal and calendar {t}", bank[ys.index(t)], .25 * buy[t - 1] + .75 * buy[t], .06 * buy[t])
+for t in range(2021, 2025):
+    if tax[ys.index(t)] > er[t] / FX:
+        wrong.append(f"tables: more energy tax paid in dollars than collected in fiscal {t}")
 for t, months in gas["total_use"].items():
     for k, whole in months.items():
         adds(f"gas use {t}-{k}", sum(v[t][k] for s, v in gas.items() if s not in ("production", "eog_production", "total_use") and k in v.get(t, {})), whole, 15)

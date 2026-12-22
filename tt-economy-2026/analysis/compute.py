@@ -73,6 +73,7 @@ d("gas_peak_month", max(v for k, v in G["production"].items() if k.startswith("2
 g25 = d("gas_2025", gas("production", 2025), "mmcf/d", "Mean of the twelve monthly figures for 2025, Table 3A", "meei")
 g26 = d("gas_h126", gas("production", 2026, H1), "mmcf/d", "Mean of January to June 2026, Table 3A", "meei")
 d("gas_h125", gas("production", 2025, H1), "mmcf/d", "Mean of January to June 2025, Table 3A", "meei")
+d("gas_2122", pct(gas("production", 2022), gas("production", 2021)), "%", "Average daily gas output, 2022 against 2021", "meei")
 d("gas_fall_2014", -pct(g26, g14), "%", "1 - (January-June 2026 mean / 2014 mean)", "meei")
 d("gas_h1_change", pct(g26, gas("production", 2025, H1)), "%", "January-June 2026 mean against January-June 2025 mean", "meei")
 d("gas_q2_change", pct(gas("production", 2026, Q2), gas("production", 2025, Q2)), "%", "April-June 2026 mean against April-June 2025 mean", "meei")
@@ -120,30 +121,70 @@ p25 = M["Oct 2024-Jul 2025"]["purchases_from_public_usm"] + MM["2025-08"]["purch
 p26 = M["Oct 2025-Jul 2026"]["purchases_from_public_usm"] + MM["2026-08"]["purchases_from_public_usm"]
 d("fxbuy_11m", pct(p26, p25), "%", "US dollars bought from the public by banks, October 2025-August 2026 against October 2024-August 2025", "roe26 cbtt_dp26 cbtt_dp25")
 d("fxbuy_11m_usd", p26, "US$ m", "Purchases from the public, October 2025-August 2026", "roe26 cbtt_dp26")
+bought = lambda p: M[p]["purchases_from_public_usm"]
+bm = lambda *ks: sum(MM[k]["purchases_from_public_usm"] for k in ks)
+od25 = bought("Oct 2025-Jul 2026") - bought("Jan-Apr 2026") - bm("2026-05", "2026-06", "2026-07")
+mj25 = A["fx_purchases_public"][2025] - bought("Jan-Apr 2025") - bm("2025-07", "2025-08", "2025-09") - od25
+od24 = bought("Oct 2024-Jul 2025") - bought("Jan-Apr 2025") - mj25 - bm("2025-07")
+d("fxbuy_od", pct(od25, od24), "%", "US dollars bought from the public by banks, October-December 2025 against a year earlier. Both quarters are what is left of a longer published total once the published parts are taken off", "roe26 cbtt_mpr26 cbtt_dp25 cbtt_dp26")
+d("fxbuy_ja", pct(bought("Jan-Apr 2026"), bought("Jan-Apr 2025")), "%", "US dollars bought from the public by banks, January-April 2026 (US$1,345.8m) against January-April 2025 (US$1,502.0m)", "cbtt_mpr26")
+d("fxbuy_ma", pct(bm("2026-05", "2026-06", "2026-07", "2026-08"), mj25 + bm("2025-07", "2025-08")), "%", "US dollars bought from the public by banks, May-August 2026 against May-August 2025. May and June 2025 are the calendar-year total less every other month", "cbtt_mpr26 cbtt_dp25 cbtt_dp26 roe26")
 d("capex_9m", pct(P["capital_expenditure", "Oct 2025-Jun 2026"], P["capital_expenditure", "Oct 2024-Jun 2025"]), "%", "Government capital spending, October 2025-June 2026 (TT$966.2m) against a year earlier (TT$2,735.8m)", "cbtt_dp26")
 
-# ================================================================ 2. who sells the dollars
+# ================================================================ 2. how the dollars come home
 Y = range(2015, 2026)
 buy, sell, cb = A["fx_purchases_public"], A["fx_sales_public"], A["fx_cbtt_sales"]
 X, IM = A["exports_gs"], A["imports_gs"]
+# Fiscal years run from October to September: a quarter of the calendar year before and three quarters of this one.
+XF = {y: .25 * X[y - 1] + .75 * X[y] for y in Y}
+DF = {int(r["fiscal_year"]): r for r in read("dollar_flows.csv")}
+column = lambda k: {y: float(r[k]) for y, r in DF.items() if r[k]}
+TAXD, BANK, ESH, DEAL = column("energy_tax_usm"), column("bought_from_public_usm"), column("energy_share_pct"), column("sold_to_dealers_usm")
+BOTH = {y: TAXD[y] + BANK[y] for y in Y}
+FXY = "exports of goods and services, where a fiscal year takes a quarter of the calendar year before and three quarters of its own"
+for k, s, n in (("fx", BANK, "US$ sold to banks by the public"), ("tax", TAXD, "energy tax paid to the Central Bank in US$"), ("both", BOTH, "energy tax paid in US$ plus US$ sold to banks by the public")):
+    e = ols([math.log(XF[y]) for y in Y], [math.log(s[y]) for y in Y])
+    d(f"{k}_elast", e["b"], "", f"Slope of ln({n}) on ln({FXY}), fiscal 2015 to 2025, n = 11", "cbar cbar25 wb")
+    d(f"{k}_elast_se", e["se"], "", "Standard error of that slope", "cbar cbar25 wb")
+    d(f"{k}_elast_r2", e["r2"], "", "R-squared of that regression", "cbar cbar25 wb")
 e = ols([math.log(X[y]) for y in Y], [math.log(buy[y]) for y in Y])
-d("fx_elast", e["b"], "", "Slope of ln(US$ sold to banks by the public) on ln(exports of goods and services), 2015-2025, n = 11", "cbtt_mpr26 cbtt_mpr21 wb")
-d("fx_elast_se", e["se"], "", "Standard error of that slope", "cbtt_mpr26 cbtt_mpr21 wb")
-d("fx_elast_r2", e["r2"], "", "R-squared of that regression", "cbtt_mpr26 cbtt_mpr21 wb")
-for y in (2020, 2022, 2025):
-    d(f"fx_ratio_{y}", 100 * buy[y] / X[y], "%", f"US$ sold to banks by the public in {y} / exports of goods and services in {y}", "cbtt_mpr26 wb")
-d("fx_ratio_4y", 100 * sum(buy[y] for y in range(2022, 2026)) / sum(X[y] for y in range(2022, 2026)), "%", "US dollars sold to banks by the public / exports of goods and services, 2022 to 2025 combined", "cbtt_mpr26 wb")
-d("fx_x_2122", (X[2022] - X[2021]) / 1000, "US$ bn", "Rise in exports of goods and services, 2021 to 2022", "wb")
-d("fx_b_2122", (buy[2022] - buy[2021]) / 1000, "US$ bn", "Rise in US$ sold to banks by the public, 2021 to 2022", "cbtt_mpr26")
-d("fx_sales_2015", sell[2015] / 1000, "US$ bn", "US$ sold to the public by authorised dealers in 2015", "cbtt_mpr21")
-d("fx_sales_2025", sell[2025] / 1000, "US$ bn", "US$ sold to the public by authorised dealers in 2025", "cbtt_mpr26")
-d("fx_sales_change", pct(sell[2025], sell[2015]), "%", "US$ sold to the public, 2025 against 2015", "cbtt_mpr26 cbtt_mpr21")
-d("cbtt_total", sum(cb[y] for y in Y) / 1000, "US$ bn", "Sum of US$ sold by the Central Bank to dealers, 2015 to 2025", "cbtt_mpr26 cbtt_mpr21")
+d("fx_elast_cal", e["b"], "", "Slope of ln(US$ sold to banks by the public) on ln(exports of goods and services), calendar years 2015 to 2025, n = 11", "cbtt_mpr26 cbtt_mpr21 wb")
+LATE = range(2022, 2026)
+d("home_share", 100 * sum(BOTH[y] for y in LATE) / sum(XF[y] for y in LATE), "%", "Energy tax paid in US$ plus US$ sold to banks by the public / exports of goods and services, fiscal 2022 to 2025 combined", "cbar cbar25 wb")
+d("home_lo", min(100 * BOTH[y] / XF[y] for y in Y), "%", "Lowest yearly value of that share, fiscal 2015 to 2025 (fiscal 2017)", "cbar cbar25 wb")
+d("home_hi", max(100 * BOTH[y] / XF[y] for y in Y), "%", "Highest yearly value of that share, fiscal 2015 to 2025 (fiscal 2020)", "cbar cbar25 wb")
+d("taxd_21", TAXD[2021] / 1000, "US$ bn", "Energy receipts paid into the reserves, fiscal 2021", "cbar")
+d("taxd_22", TAXD[2022] / 1000, "US$ bn", "Energy receipts paid into the reserves, fiscal 2022", "cbar")
+d("taxd_23", TAXD[2023], "US$ m", "Energy receipts paid into the reserves, fiscal 2023, Annual Report 2024, PDF page 37", "cbar")
+d("taxd_25", TAXD[2025], "US$ m", "Energy receipts paid into the reserves, fiscal 2025, PDF page 41", "cbar25")
+d("fx_x_2122", (XF[2022] - XF[2021]) / 1000, "US$ bn", f"Rise in {FXY}, fiscal 2021 to 2022", "wb")
+d("fx_b_2122", (BANK[2022] - BANK[2021]) / 1000, "US$ bn", "Rise in US$ sold to banks by the public, fiscal 2021 to 2022", "cbar")
+d("fx_pass_2122", 100 * (BANK[2022] - BANK[2021]) / (XF[2022] - XF[2021]), "cents per dollar", "Rise in US$ sold to banks / rise in exports, fiscal 2021 to 2022", "cbar wb")
+SINCE20 = range(2020, 2026)
+d("deal_lo", min(DEAL[y] for y in SINCE20) / 1000, "US$ bn", "Lowest yearly sale of US$ by the Central Bank to authorised dealers, fiscal 2020 to 2025 (fiscal 2022); also the lowest since fiscal 2015", "cbar cbar25")
+d("deal_hi", max(DEAL[y] for y in SINCE20) / 1000, "US$ bn", "Highest yearly sale of US$ by the Central Bank to authorised dealers, fiscal 2020 to 2025 (fiscal 2025)", "cbar cbar25")
+TEN = range(2016, 2026)
+d("deal_ten", sum(DEAL[y] for y in TEN) / 1000, "US$ bn", "US$ sold by the Central Bank to authorised dealers, fiscal 2016 to 2025", "cbar cbar25")
+d("taxd_ten", sum(TAXD[y] for y in TEN) / 1000, "US$ bn", "Energy receipts paid into the reserves, fiscal 2016 to 2025", "cbar cbar25")
+# the circuit in fiscal 2025
+pub = {r["key"]: float(r["value"]) for r in read("facts.csv")}
+en_bank = d("en_bank_25", ESH[2025] / 100 * BANK[2025], "US$ m", "61.4% of the US$4,208.7m that dealers bought from the public in fiscal 2025", "cbar25")
+d("oth_bank_25", BANK[2025] - en_bank, "US$ m", "The rest of the US$4,208.7m that dealers bought from the public in fiscal 2025", "cbar25")
+d("deal_25", DEAL[2025], "US$ m", "US$ bought by dealers from the Central Bank, fiscal 2025: US$1,250.0m in regular sales and US$120.1m under the liquidity facility, PDF page 40", "cbar25")
+d("windows_25", pub["cb_out25"] - DEAL[2025], "US$ m", "All Central Bank dollar sales in fiscal 2025 (US$2,482.4m) less those to dealers (US$1,370.1m): what went through the special facilities", "cbar25")
+tt_tax = d("tt_tax_25", F["energy_revenue"][2025] / FX - TAXD[2025], "US$ m", "Energy revenue of fiscal 2025 (TT$16,445.1m at TT$6.75) less the part paid in US$ (US$1,487.4m): what was paid in TT dollars", "roe26 cbar25")
+d("local_tax_share", 100 * tt_tax / en_bank, "%", "Energy revenue paid in TT dollars / US$ sold to banks by energy companies, fiscal 2025", "roe26 cbar25")
+d("fixed_ceiling", 1 - tt_tax / en_bank, "share", "1 less energy revenue paid in TT dollars / US$ sold to banks by energy companies, fiscal 2025: the part of their local bill that is not tax", "roe26 cbar25")
+d("tax_shift", 100 * tt_tax / BANK[2025], "%", "That amount / all US$ bought from the public by dealers in fiscal 2025 (US$4,208.7m)", "roe26 cbar25")
+d("erev_x_2122", F["energy_revenue"][2022] / F["energy_revenue"][2021], "times", "Energy revenue, fiscal 2022 (TT$30,370.3m) / fiscal 2021 (TT$9,474.3m)", "roe26")
+USDREV = {y: F["energy_revenue"][y] / FX for y in range(2021, 2026)}
+d("usd_tax_share", 100 * sum(TAXD[y] for y in USDREV) / sum(USDREV.values()), "%", "Energy receipts paid into the reserves in US$ / energy revenue at TT$6.75, fiscal 2021 to 2025", "roe26 cbar cbar25")
+e = ols([USDREV[y] for y in USDREV], [TAXD[y] for y in USDREV])
+d("doors_slope", e["b"], "US$ per US$", "Slope of energy receipts paid into the reserves on energy revenue, fiscal 2021 to 2025, n = 5", "roe26 cbar cbar25")
+d("doors_slope_se", e["se"], "US$ per US$", "Standard error of that slope", "roe26 cbar cbar25")
 d("cbtt_2025", cb[2025] / 1000, "US$ bn", "US$ sold by the Central Bank to dealers in 2025", "cbtt_mpr26")
 d("cbtt_share_2025", 100 * cb[2025] / sell[2025], "%", "Central Bank sales as a share of dealers' sales to the public, 2025", "cbtt_mpr26")
-ENSHARE = 0.736
-d("energy_conv_2025", ENSHARE * buy[2025] / 1000, "US$ bn", "73.6% (energy share of purchases above US$20,000, January-April 2026) of US$4,030.6m", "cbtt_mpr26")
-d("tax_to_conv", 100 * F["energy_revenue"][2025] / FX / (ENSHARE * buy[2025]), "%", "Fiscal 2025 energy revenue at TT$6.75, divided by energy companies' estimated conversions in 2025", "roe26 cbtt_mpr26")
+ENSHARE = ESH[2025] / 100
 dep = read("fx_deposits_by_size.csv"); tot = sum(float(r["usd"]) for r in dep); big = [r for r in dep if r["size"].startswith("Over")][0]
 d("dep_total", tot / 1e9, "US$ bn", "All foreign-currency deposits at commercial banks, second quarter of 2023, Table 31", "cbtt_eb24")
 d("dep_big_n", float(big["accounts"]), "accounts", "Accounts above US$500,000, second quarter of 2023, Table 31", "cbtt_eb24")
@@ -159,6 +200,12 @@ d("neo_share", 100 * neo / ca, "%", "Cumulative errors and omissions / cumulativ
 d("res_loss_2010", (RES[2010] - RES[2025]) / 1000, "US$ bn", "Reserves at end-2010 less reserves at end-2025", "wb")
 d("neo_2022_25", -sum(NEO[y] for y in range(2022, 2026)) / 1000, "US$ bn", "Sum of net errors and omissions, 2022 to 2025, sign reversed (the years with revised travel imports)", "wb")
 d("neo_share_2022_25", -100 * sum(NEO[y] for y in range(2022, 2026)) / sum(CA[y] for y in range(2022, 2026)), "%", "Errors and omissions / current-account surplus, 2022 to 2025", "wb")
+OLD = read("bop_before_2011.csv")
+old_ca, old_oth, old_err = (sum(float(r[k]) for r in OLD) / 1000 for k in ("current_account_usm", "other_private_capital_usm", "of_which_errors_usm"))
+d("pre11_ca", old_ca, "US$ bn", "Sum of current-account balances, 2005 to 2010, Table 1C", "bop11")
+d("pre11_other", -old_oth, "US$ bn", "Net outflow entered as other private sector capital, 2005 to 2010, Table 1C. Its note reads “Includes Other Investment, Portfolio Investment and Net Errors and Omissions”", "bop11")
+d("pre11_err", -old_err, "US$ bn", "The part of that line labelled net errors and omissions, 2005 to 2010, Table 1C: outflows in 2005 to 2008, small inflows in 2009 and 2010", "bop11")
+d("pre11_share", -100 * old_oth / old_ca, "%", "That line / the current-account surplus, 2005 to 2010", "bop11")
 d("neo_exports", 100 * neo * 1000 / sum(X[y] for y in S15), "%", "Cumulative errors and omissions / cumulative exports of goods and services, 2011 to 2025", "wb")
 
 Rq = {r["quarter"]: float(r["net_international_reserves_usm"]) for r in read("reserves_quarterly.csv")}
@@ -176,6 +223,17 @@ d("und_sum", -und / 1000, "US$ bn", "Sum over fiscal 2021 to 2026 of: " + how_u,
 d("und_counter", (END[2020] + und) / 1000, "US$ bn", "Reserves at September 2020 (US$7,301.8m) plus the underlying flow: where reserves would stand without borrowing, fund withdrawals and the SDR allocation", "cbtt_eb24 cbtt_dp26 roe26")
 d("und_actual_fall", (END[2020] - END[2026]) / 1000, "US$ bn", "Actual fall in reserves, September 2020 to August 2026", "cbtt_eb24 cbtt_dp26")
 d("ext_sum", sum(f["external"] for f in flow) / 1000, "US$ bn", "Government net external financing, including fund withdrawals, fiscal 2021 to 2026, at TT$6.75", "roe26")
+fund = sum(F["hsf_withdrawal"][y] for y in range(2021, 2027)) / FX
+ext6 = sum(f["external"] for f in flow)
+d("topup_fund", fund / 1000, "US$ bn", "Withdrawals from the Heritage and Stabilisation Fund, fiscal 2021 to 2026, at TT$6.75", "roe26")
+d("topup_loans", (ext6 - fund) / 1000, "US$ bn", "Government net external financing less fund withdrawals, fiscal 2021 to 2026, at TT$6.75", "roe26")
+d("topup_imf", SDR[2021] / 1000, "US$ bn", "IMF allocation of special drawing rights to the country, August 2021", "cbtt_eb24")
+d("topup_sum", (ext6 + SDR[2021]) / 1000, "US$ bn", "Fund withdrawals, net foreign loans to the state and the IMF allocation, fiscal 2021 to 2026", "roe26 cbtt_eb24")
+d("fund_avg", fund / 6, "US$ m a year", "Withdrawals from the Heritage and Stabilisation Fund, average of fiscal 2021 to 2026", "roe26")
+d("loans_avg", (ext6 - fund) / 6, "US$ m a year", "Government net external financing less fund withdrawals, average of fiscal 2021 to 2026", "roe26")
+d("res_fall_6y", -sum(f["change"] for f in flow) / 1000, "US$ bn", "Net international reserves, end-September 2020 less end-August 2026", "cbtt_eb24 cbtt_dp26")
+d("res_change_22", flow[1]["change"], "US$ m", "Net international reserves, end-September 2022 less end-September 2021", "cbtt_eb24")
+d("circuit_gap", TAXD[2025] + pub["hsf_usd25"] + pub["loans_usd25"] - pub["cb_out25"] - pub["debt_usd25"] - flow[4]["change"], "US$ m", "Energy receipts, fund transfers and loans less dollar sales and foreign debt payments in fiscal 2025, less the change in net reserves over the year (US$968.4m down): what the listed items leave unexplained", "cbar25 cbtt_dp25")
 d("res_change_26", flow[-1]["change"], "US$ m", "Net international reserves, September 2025 to August 2026", "cbtt_dp26")
 d("ext_26", flow[-1]["external"], "US$ m", "Government net external financing in fiscal 2026 (TT$6,497.6m at TT$6.75), including US$380m from the Heritage and Stabilisation Fund", "roe26")
 d("und_26", flow[-1]["underlying"], "US$ m", how_u + ", fiscal 2026", "cbtt_dp26 roe26")
@@ -191,8 +249,15 @@ d("und_sd", b["s"], "US$ m", "Residual standard deviation of that regression", "
 d("und_breakeven", -b["a"] / b["b"] / 1000, "US$ bn", "Energy revenue at which the fitted underlying flow is zero: 2,224 / 0.434", "cbtt_eb24 cbtt_dp26 roe26")
 d("erev_fy26_usd", F["energy_revenue"][2026] / FX / 1000, "US$ bn", "Fiscal 2026 energy revenue, TT$17,103.5m at TT$6.75", "roe26")
 d("erev_fy22_usd", F["energy_revenue"][2022] / FX / 1000, "US$ bn", "Fiscal 2022 energy revenue, TT$30,370.3m at TT$6.75", "roe26")
+# 95% bounds on the break-even: where the band around the fitted line still includes zero (Student t, 4 degrees of freedom: 2.776)
+T4 = 2.7764451
+qa, qb, qc = b["b"] ** 2 - (T4 * b["se"]) ** 2, 2 * b["my"] * b["b"], b["my"] ** 2 - (T4 * b["s"]) ** 2 / b["n"]
+assert qa < 0                                   # the slope could be zero at 95%, so there is no upper bound
+roots = sorted((-qb + k * math.sqrt(qb * qb - 4 * qa * qc)) / (2 * qa) for k in (1, -1))
+d("und_be_low", (b["mx"] + roots[1]) / 1000, "US$ bn", "Lowest energy revenue at which the 95% band around that line includes zero (Fieller's method). There is no upper bound, because the slope is less than 2.78 standard errors from zero", "cbtt_eb24 cbtt_dp26 roe26")
 lo = ols([f["energy_rev"] for f in flow[:5]], [f["underlying"] for f in flow[:5]])
 d("und_breakeven_ex26", -lo["a"] / lo["b"] / 1000, "US$ bn", "Energy revenue at which the underlying change in reserves is zero, fitted without fiscal 2026", "cbtt_eb24 cbtt_dp26 roe26")
+d("res_sep25", Rm["2025-09"] / 1000, "US$ bn", "Net international reserves, end-September 2025", "cbtt_dp25")
 d("res_now", Rm["2026-08"] / 1000, "US$ bn", "Net international reserves, end-August 2026", "cbtt_dp26")
 d("res_fall_2014", -pct(Rm["2026-08"], RES[2014]), "%", "End-August 2026 against end-2014 (US$11,493.2m)", "cbtt_dp26 wb")
 d("cover_old", Rm["2024-12"] / 8.0, "US$ m a month", "Reserves of US$5,599.1m / 8.0 months, December 2024: the monthly import bill implied by the published cover", "cbtt_dp25")
@@ -232,7 +297,12 @@ d("state_dep_2021", A["imf_govt_deposits_cbtt"][2021] / 1000, "TT$ bn", "Governm
 d("state_dep_2025", A["imf_govt_deposits_cbtt"][2025] / 1000, "TT$ bn", "Government deposits at the Central Bank, end-2025", "imf26120")
 d("state_dep_2015", A["imf_govt_deposits_fincorps"][2015] / 1000, "TT$ bn", "Government claims on all financial corporations, 2015", "imf26120")
 d("state_dep_2024", A["imf_govt_deposits_fincorps"][2024] / 1000, "TT$ bn", "Government claims on all financial corporations, 2024", "imf26120")
-d("arrears_gdp", 100 * (10.6 + 12.1) * 1000 / FYGDP[2026], "% of GDP", "Tax refunds owed (TT$10.6bn) plus T&TEC's debt to NGC (TT$12.1bn) / fiscal 2026 GDP", "hansard sur10 roe26")
+d("debt_service_share25", 100 * A["mof_debt_service"][2025] / F["revenue"][2025], "%", "Debt service / total revenue (TT$48,334.3m), fiscal 2025", "roe26")
+d("repay_25", -F["external_repayment"][2025] / 1000, "TT$ bn", "Repayments of foreign debt by the central government, fiscal 2025", "roe26")
+d("repay_26", -F["external_repayment"][2026] / 1000, "TT$ bn", "Repayments of foreign debt by the central government, fiscal 2026", "roe26")
+d("borrow_26", F["external_borrowing"][2026] / 1000, "TT$ bn", "New foreign borrowing by the central government, fiscal 2026", "roe26")
+d("refunds_gdp", 100 * 10.6 * 1000 / FYGDP[2026], "% of GDP", "Tax refunds owed (TT$10.6bn) / fiscal 2026 GDP (TT$179,597.1m)", "hansard roe26")
+d("ttec_gdp", 100 * 12.1 * 1000 / FYGDP[2026], "% of GDP", "T&TEC's debt to the National Gas Company (TT$12.1bn) / fiscal 2026 GDP (TT$179,597.1m)", "sur10 roe26")
 d("tax_catchup", F["oil_company_taxes"][2026] - F["oil_company_taxes"][2025], "TT$ m", "Oil-company tax receipts, fiscal 2026 less fiscal 2025", "roe26")
 
 # ================================================================ 5. instruments
@@ -462,19 +532,19 @@ pet_usd = A["bop_petrochemical_exports"][2025] / ((gas25("ammonia") + gas25("met
 d("mcf_lng", lng_usd, "US$ per mcf", "2025 gas exports (US$2,867.3m) / gas delivered to LNG in 2025", "roe26 meei")
 d("mcf_pet", pet_usd, "US$ per mcf", "2025 petrochemical exports (US$3,326.7m) / gas delivered to ammonia, methanol and derivatives in 2025", "roe26 meei")
 d("power_forgone", gas25("power") * MMCF_YR / 1000 * lng_usd, "US$ m a year", "Gas burned for power in 2025 x what the same gas earned as LNG", "roe26 meei")
-d("power_vs_cbtt", 100 * gas25("power") * MMCF_YR / 1000 * lng_usd / cb[2025], "%", "What the gas burned for electricity in 2025 would have earned as LNG / the Central Bank's dollar sales in 2025", "roe26 meei cbtt_mpr26")
+home = gas25("power") * MMCF_YR / 1000 * lng_usd * OUT["home_share"]["value"] / 100
+d("power_home", home, "US$ m a year", "What that gas would have earned as LNG x the share of export earnings that came home in fiscal 2022 to 2025", "roe26 meei cbar cbar25 wb")
+d("power_home_share", 100 * home / cb[2025], "%", "That amount / the Central Bank's dollar sales to dealers in 2025 (US$1,287.7m)", "roe26 meei cbar cbar25 cbtt_mpr26 wb")
 d("sur_households", 100 * 364251 / 472579, "%", "364,251 accounts at or below 2,000 kWh / 472,579 residential accounts", "sur10")
 
 # ================================================================ 9. further checks quoted in the text
-d("fx_pass_2122", 100 * OUT["fx_b_2122"]["value"] / OUT["fx_x_2122"]["value"], "cents per dollar", "Rise in US$ sold to banks / rise in exports, 2021 to 2022", "cbtt_mpr26 wb")
-d("fx_gap_2025", OUT["fx_sales_2025"]["value"] - A["fx_purchases_public"][2025] / 1000, "US$ bn", "US$ sold to the public less US$ bought from the public, 2025", "cbtt_mpr26")
-d("tt_fixed_floor", (100 - OUT["tax_to_conv"]["value"]) / 100, "share", "1 - (energy revenue / energy companies' conversions): the part of their local bill that is not tax", "roe26 cbtt_mpr26")
+d("fx_gap_2025", (sell[2025] - buy[2025]) / 1000, "US$ bn", "US$ sold to the public less US$ bought from the public, 2025", "cbtt_mpr26")
 neo, ca = A["net_errors_omissions"], A["current_account"]
 d("neo_neg", float(sum(neo[y] < 0 for y in range(2011, 2026))), "years", "Years from 2011 to 2025 in which net errors and omissions were negative, out of 15", "wb")
 d("neo_sign_p", 100 * (math.comb(15, 14) + 1) / 2 ** 15, "%", "Chance of 14 or more negatives in 15 fair coin tosses: 16 / 32,768", "wb")
-share_from = {s0: 100 * -sum(neo[y] for y in range(s0, 2026)) / sum(ca[y] for y in range(s0, 2026)) for s0 in range(2005, 2022)}
-d("neo_share_min", min(share_from.values()), "%", "Lowest value of cumulative errors / cumulative surplus to 2025 across start years 2005 to 2021", "wb")
-d("neo_share_max", max(share_from.values()), "%", "Highest value of the same ratio across start years 2005 to 2021", "wb")
+share_from = {s0: 100 * -sum(neo[y] for y in range(s0, 2026)) / sum(ca[y] for y in range(s0, 2026)) for s0 in range(2011, 2022)}
+d("neo_share_min", min(share_from.values()), "%", "Lowest value of cumulative errors / cumulative surplus to 2025 across start years 2011 to 2021", "wb")
+d("neo_share_max", max(share_from.values()), "%", "Highest value of the same ratio across start years 2011 to 2021", "wb")
 old_new_cover = 5473.2 / (5599.1 / 8.0)
 d("cover_def", old_new_cover - 6.4, "months", "January 2025 reserves on the December 2024 import bill (7.8 months) less the published 6.4 months", "cbtt_dp25")
 d("cover_def_share", 100 * (old_new_cover - 6.4) / 1.6, "%", "Fall in import cover not explained by the change in reserves / the published fall from 8.0 to 6.4 months", "cbtt_dp25")
@@ -499,7 +569,8 @@ IM = {int(r["fiscal_year"]): r for r in read("imf_energy_revenue.csv")}
 imf27 = float(IM[2027]["imf_energy_revenue_pct_gdp"]) * float(IM[2027]["imf_nominal_gdp_ttbn"]) / 100
 d("imf_rev27", imf27, "TT$ bn", "IMF projection for 2027, May 2026: 11.6% of GDP of TT$190.2bn", "imf26120")
 d("imf_def_gap", mean(float(IM[y]["imf_energy_revenue_ttm"]) - F["energy_revenue"][y] for y in (2024, 2025, 2026)) / 1000, "TT$ bn", "Mean gap between the IMF's and the Ministry of Finance's measure of energy revenue, fiscal 2024 to 2026", "imf26120 roe26")
-d("imf_vs_budget", imf27 - 14.355, "TT$ bn", "IMF projection for 2027 less the budget's oil revenue for fiscal 2027 (TT$14.355bn)", "imf26120 hansard")
+d("budget_def_gap", pub["budget26_energy"] - pub["budget26_oil"], "TT$ bn", "Energy revenue in the fiscal 2026 budget as the Ministry's review describes it (TT$15.2331bn) less “oil revenue” in the same budget (TT$11.254bn). Total revenue is the same in both, TT$55.367bn", "roe26 bs26")
+d("budget_wide27", pub["budget_oilrev"] + OUT["budget_def_gap"]["value"], "TT$ bn", "“Oil revenue” in the fiscal 2027 budget (TT$14.355bn) plus that difference", "hansard roe26 bs26")
 BR = {int(r["fiscal_year"]): float(r["usd_per_barrel"]) for r in read("brent_fiscal.csv")}
 
 
@@ -539,6 +610,7 @@ d("tto_res_2014", T_[2014]["reserves_usm"] / 1000, "US$ bn", "Trinidad and Tobag
 d("tto_res_2025", T_[2025]["reserves_usm"] / 1000, "US$ bn", "Trinidad and Tobago, total reserves, end-2025", "wb")
 d("jam_res_gain", (J[2025]["reserves_usm"] - J[2010]["reserves_usm"]) / 1000, "US$ bn", "Jamaica, total reserves, end-2025 less end-2010", "wb")
 d("jam_ca_sum", sum(J[y]["current_account_usm"] for y in range(2011, 2026)) / 1000, "US$ bn", "Jamaica, sum of current-account balances, 2011 to 2025", "wb")
+d("jam_inflow", (J[2025]["reserves_usm"] - J[2010]["reserves_usm"] - sum(J[y]["current_account_usm"] for y in range(2011, 2026))) / 1000, "US$ bn", "Jamaica, rise in reserves plus the cumulative current-account deficit, 2011 to 2025: net money that came in on other accounts", "wb")
 d("jam_fx", pct(J[2025]["lcu_per_usd"], J[2014]["lcu_per_usd"]), "%", "Jamaican dollars per US dollar, 2025 average against 2014 average", "wb")
 d("tto_fx", pct(T_[2025]["lcu_per_usd"], T_[2014]["lcu_per_usd"]), "%", "TT dollars per US dollar, 2025 average against 2014 average", "wb")
 d("jam_gdp", pct(J[2025]["gdp_real_2015usm"], J[2014]["gdp_real_2015usm"]), "%", "Jamaica, real GDP, 2025 against 2014, constant 2015 US dollars", "wb")
@@ -551,9 +623,10 @@ d("un65_2011", dict(A["share_65plus_un"])[2011], "%", "Share aged 65 and over, U
 d("scg_ratio", 100 * 123393 / OUT["off65_n"]["value"], "%", "Recipients of the Senior Citizens Grant (123,393) / people aged 65 and over in the official estimate", "hansard cso_pop")
 cu = [float(r["index_jan2015_100"]) for r in read("cpi_monthly.csv") if r["section"] == "Water, electricity, gas and other fuels"]
 d("cpi_util_same", float(len(cu)) if len(set(cu)) == 1 else float("nan"), "months", "Consecutive months, January 2024 to June 2026, in which the water, electricity, gas and fuels section of the price index reads 100.7", "cso_cpi")
-d("imf_gap_net", OUT["imf_vs_budget"]["value"] - OUT["imf_def_gap"]["value"], "TT$ bn", "IMF projection for 2027 less the budget estimate, less the usual difference in definition", "imf26120 hansard roe26")
-d("imf_gap_gdp", 100 * OUT["imf_gap_net"]["value"] / 190.2, "% of GDP", "IMF projection of 2027 energy revenue less the budget estimate and the usual difference in definition / the IMF's GDP projection for 2027 (TT$190.2bn)", "imf26120 hansard roe26")
-d("reserves_erev_fy27", 14355 / FX / 1000, "US$ bn", "Budget oil revenue for fiscal 2027 (TT$14.355bn) at TT$6.75", "hansard")
+d("imf_res31", A["imf_reserves"][2031] / 1000, "US$ bn", "IMF projection of net official reserves, end-2031", "imf26120")
+d("imf_gap_net", OUT["imf_rev27"]["value"] - OUT["budget_wide27"]["value"] - OUT["imf_def_gap"]["value"], "TT$ bn", "IMF projection for 2027, less the budget on the Ministry's wider definition, less the usual gap between the IMF's definition and the Ministry's", "imf26120 hansard roe26 bs26")
+d("imf_gap_gdp", 100 * OUT["imf_gap_net"]["value"] / 190.2, "% of GDP", "That gap / the IMF's GDP projection for 2027 (TT$190.2bn)", "imf26120 hansard roe26 bs26")
+d("erev_fy27_usd", OUT["budget_wide27"]["value"] / FX, "US$ bn", "Energy revenue in the fiscal 2027 budget on the Ministry's wider definition, at TT$6.75", "hansard roe26 bs26")
 
 d("erev_fy26_growth", pct(F["energy_revenue"][2026], F["energy_revenue"][2025]), "%", "Energy revenue, fiscal 2026 estimate (TT$17,103.5m) against fiscal 2025 (TT$16,445.1m)", "roe26")
 d("part_fall", OUT["part_2014"]["value"] - OUT["part_2025"]["value"], "points", "Participation rate, 2014 less 2025", "cso_lfs")
@@ -562,6 +635,9 @@ for h in (1, 3, 5):
 d("queue_step", 1000.0, "US$ m a year", "Hidden demand assumed in the example", "cbtt_mpr26")
 
 alc = {r["month"]: float(r["index_jan2015_100"]) for r in read("cpi_monthly.csv") if r["section"] == "Alcoholic beverages and tobacco"}
+CP_ = {(r["section"], r["month"]): float(r["index_jan2015_100"]) for r in read("cpi_monthly.csv")}
+for k, n in (("food", "Food and non-alcoholic beverages"), ("cloth", "Clothing and footwear")):
+    d(f"cpi_{k}", pct(CP_[n, "2026-06"], CP_[n, "2025-06"]), "%", f"Consumer price index for {n[0].lower() + n[1:]}, June 2026 against June 2025", "cso_cpi")
 d("alc_cpi", pct(alc["2025-11"], alc["2025-10"]), "%", "Consumer price index for alcoholic beverages and tobacco, November 2025 (158.2) against October 2025 (130.5)", "cso_cpi")
 
 act = [r for r in read("activity_indices.csv") if r["measure"] == "CBTT activity index"]
@@ -597,7 +673,15 @@ from statistics import median
 d("fx_buy_2025", buy[2025], "US$ m", "US$ sold to banks by the public in 2025", "cbtt_mpr26")
 d("fx_sell_2025", sell[2025], "US$ m", "US$ sold to the public by authorised dealers in 2025", "cbtt_mpr26")
 d("fx_buy_2023", buy[2023], "US$ m", "US$ sold to banks by the public in 2023", "cbtt_mpr26")
-d("phi_crit", 100 * (1 - ENSHARE) * .3 / ENSHARE, "%", "(1 - energy companies' share of supply) x response of other sellers / energy companies' share = 0.264 x 0.3 / 0.736: the fixed share of local bills above which total supply falls when the dollar gets dearer", "cbtt_mpr26")
+d("phi_crit", 100 * (1 - ENSHARE) * .3 / ENSHARE, "%", "(1 - energy companies' share of supply) x response of other sellers / energy companies' share = 0.386 x 0.3 / 0.614: the fixed share of local bills above which total supply falls when the dollar gets dearer", "cbar25")
+def dearer(eps, up=1.25, fixed=.4, sig=.3):
+    """US$ bn that the public's shortfall would have been smaller over 2016 to 2025 had the dollar cost more throughout."""
+    return sum(sell[y] * (1 - up ** -eps) + buy[y] * (ENSHARE * (fixed / up + 1 - fixed) + (1 - ENSHARE) * up ** sig - 1) for y in TEN) / 1000
+
+
+for k, v, t in (("mid", .8, "0.8%, as in the simulation"), ("lo", .25, "0.25%, the IMF's response of imports"), ("hi", 1, "1%")):
+    d(f"since16_{k}", dearer(v), "US$ bn", f"Sum over 2016 to 2025 of the fall in the gap between dollars sold to and bought from the public had a dollar cost 25% more, with buyers cutting back by {t} for each 1%, 40% of energy companies' local bills fixed in TT dollars and other sellers bringing 0.3% more", "cbtt_mpr26 cbtt_mpr21 cbar25" + (" ebalite" if k == "lo" else ""))
+d("cbtt_ten", sum(cb[y] for y in TEN) / 1000, "US$ bn", "US$ sold by the Central Bank to dealers, 2016 to 2025", "cbtt_mpr26 cbtt_mpr21")
 d("fx_sales_yoy", pct(sell[2025], sell[2024]), "%", "US$ sold to the public by authorised dealers, 2025 against 2024", "cbtt_mpr26")
 d("moodys_room", 4.0 - 3.5, "US$ bn", "Reserves as Moody's counts them in October 2026 (US$4.0bn) less the level it names as pressure on its rating (US$3.5bn)", "moodys_dec roe26")
 d("ext_avg", mean(f["external"] for f in flow), "US$ m a year", "Government net external financing, including fund withdrawals, average of fiscal 2021 to 2026, at TT$6.75", "roe26")
@@ -608,28 +692,35 @@ eog = lambda y, ms: gas("eog_production", y, ms)
 d("gas_ex_eog", pct(gas("production", 2026, H1) - eog(2026, H1), gas("production", 2025, H1) - eog(2025, H1)), "%", "Gas output of every company except EOG, January-June 2026 against January-June 2025, Table 3A", "meei")
 for u_ in ("lng", "ammonia"):
     d(f"use_{u_}_yoy", pct(gas(u_, 2026, H1), gas(u_, 2025, H1)), "%", f"Gas used for {u_}, January-June 2026 against January-June 2025, Table 3B", "meei")
-own = sum(F["hsf_withdrawal"][y] for y in range(2021, 2027)) / FX
+own = fund
 d("und_own_fund", -(und + own) / 1000, "US$ bn", "The underlying loss of reserves over fiscal 2021 to 2026 if withdrawals from the Heritage and Stabilisation Fund are counted as the country's own money and not as outside money", "cbtt_eb24 cbtt_dp26 roe26")
 d("und26_own_fund", flow[-1]["underlying"] + F["hsf_withdrawal"][2026] / FX, "US$ m", "The underlying flow in fiscal 2026 on the same basis: the published flow plus the withdrawal from the fund", "cbtt_dp26 roe26")
 
-LX = {y: math.log(X[y]) for y in Y}; LB = {y: math.log(buy[y]) for y in Y}
-slope = lambda ys, x=LX: ols([x[y] for y in ys], [LB[y] for y in ys])["b"]
-alt_fx = [[slope([z for z in Y if z != y]), f"{y} left out"] for y in Y]
-alt_fx.append([ols([LX[y] - LX[y - 1] for y in Y[1:]], [LB[y] - LB[y - 1] for y in Y[1:]])["b"], "year-on-year changes"])
-alt_fx.append([median((LB[q] - LB[p]) / (LX[q] - LX[p]) for p, q in itertools.combinations(Y, 2)), "median of all pairwise slopes"])
-sxz = [(LX[y] - mean(LX.values()), y - 2020, LB[y] - mean(LB.values())) for y in Y]     # the years 2015 to 2025 average 2020
-s11, s12, s22 = sum(a * a for a, _, _ in sxz), sum(a * t for a, t, _ in sxz), sum(t * t for _, t, _ in sxz)
-s1y, s2y = sum(a * c for a, _, c in sxz), sum(t * c for _, t, c in sxz)
-alt_fx.append([(s22 * s1y - s12 * s2y) / (s11 * s22 - s12 ** 2), "with a time trend"])
-SITC = defaultdict(float)
+LX = {y: math.log(XF[y]) for y in Y}; LB = {y: math.log(BANK[y]) for y in Y}; LT = {y: math.log(TAXD[y]) for y in Y}
+SITC = defaultdict(float)                      # customs data by quarter, so these fiscal years are exact
 for r in read("exports_sitc.csv"):
-    if r["section"][0] in "35":
-        SITC[int(r["quarter"][:4])] += float(r["ttd"])
-alt_fx.append([slope(Y, {y: math.log(SITC[y]) for y in Y}), "fuel and chemical exports only, in TT dollars"])
-alt_fx.append([slope(Y, {y: math.log((X[y] + X[y - 1]) / 2) for y in Y}), "exports averaged over two years"])
-alt_fx.append([1 / ols([LB[y] for y in Y], [LX[y] for y in Y])["b"], "exports fitted to dollar sales, the upper limit"])
+    if r["section"][0] in "35" and r["ttd"]:
+        q = r["quarter"]; SITC[int(q[:4]) + (q[-1] == "4")] += float(r["ttd"])
+LS, L2 = {y: math.log(SITC[y]) for y in Y}, {y: math.log((XF[y] + (.25 * X[y - 2] + .75 * X[y - 1])) / 2) for y in Y}
+
+
+def others(L):
+    """Other estimates of how a flow responds to exports."""
+    fit_ = lambda ys, x=LX: ols([x[y] for y in ys], [L[y] for y in ys])["b"]
+    z = [(LX[y] - mean(LX.values()), y - 2020, L[y] - mean(L.values())) for y in Y]     # the years 2015 to 2025 average 2020
+    s11, s12, s22 = sum(a * a for a, _, _ in z), sum(a * t for a, t, _ in z), sum(t * t for _, t, _ in z)
+    s1y, s2y = sum(a * c for a, _, c in z), sum(t * c for _, t, c in z)
+    return [[fit_([k for k in Y if k != y]), f"fiscal {y} left out"] for y in Y] + [
+        [ols([LX[y] - LX[y - 1] for y in Y[1:]], [L[y] - L[y - 1] for y in Y[1:]])["b"], "year-on-year changes"],
+        [median((L[q] - L[p]) / (LX[q] - LX[p]) for p, q in itertools.combinations(Y, 2)), "median of all pairwise slopes"],
+        [(s22 * s1y - s12 * s2y) / (s11 * s22 - s12 ** 2), "with a time trend"], [fit_(Y, LS), "fuel and chemical exports only, in TT dollars"], [fit_(Y, L2), "exports averaged over two years"]]
+
+
+alt_fx = others(LB) + [[OUT["fx_elast_cal"]["value"], "calendar years"], [1 / ols([LB[y] for y in Y], [LX[y] for y in Y])["b"], "exports fitted to dollar sales, the upper limit"]]
+alt_tax = others(LT)
 share = lambda a, z: -100 * sum(NEO[y] for y in range(a, z + 1)) / sum(CA[y] for y in range(a, z + 1))
-alt_neo = [[share(a, 2025), f"{a} to 2025"] for a in range(2005, 2022) if a != 2011] + [[share(2011, z), f"2011 to {z}"] for z in range(2016, 2025)]
+alt_neo = [[share(a, 2025), f"{a} to 2025"] for a in range(2012, 2022)] + [[share(2011, z), f"2011 to {z}"] for z in range(2016, 2025)]
+alt_neo.append([100 * (OUT["pre11_other"]["value"] + OUT["neo_sum"]["value"]) / (OUT["pre11_ca"]["value"] + OUT["ca_sum"]["value"]), "2005 to 2025, with the estimated outflows of 2005–10"])
 loans, sdr = sum(f["external"] for f in flow) - own, SDR[2021]
 alt_und = [[-(und + s) / 1000, t] for s, t in ((sdr, "IMF allocation counted as own money"), (own, "fund withdrawals counted as own money"), (own + sdr, "both counted as own money"),
            (.25 * loans, "a quarter of foreign loans spent abroad"), (.5 * loans, "half of foreign loans spent abroad"), (.5 * loans + own + sdr, "all of these together"))]
@@ -664,22 +755,28 @@ def imf_price(exports):
 d("fx_imf_all", imf_price(X[2025]), "TT$ per US$", "Price at which exports x (r^0.46 - 1) + imports x (1 - r^-0.25) equals the 2025 gap of US$1,432m between dollars sold to and bought from the public; r is the price of a dollar relative to today's", "ebalite wb cbtt_mpr26")
 d("fx_imf_fixed", imf_price(X[2025] - EX), "TT$ per US$", "The same with energy exports of US$8,528m held fixed", "ebalite wb roe26 cbtt_mpr26")
 bench_all = [v for v, _ in MD["bench_alternatives"]] + [OUT["fx_imf_all"]["value"], OUT["fx_imf_fixed"]["value"]]
+d("und_alt_lo", min(v for v, _ in alt_und), "US$ bn", "Smallest loss before outside money among the other ways of counting tried", "cbtt_eb24 cbtt_dp25 cbtt_dp26 roe26")
+d("risk_alt_lo", min(v for v, _ in MD["alternatives"]), "%", "Lowest simulated risk among the settings tried, everything held", "cbtt_dp26 hansard roe26")
+d("risk_alt_hi", max(v for v, _ in MD["alternatives"]), "%", "Highest simulated risk among the settings tried, everything held", "cbtt_dp26 hansard roe26")
 d("bench_alt_lo", min(bench_all), "TT$ per US$", "Lowest clearing price among the other settings and methods tried (js/models.js and the IMF's trade responses)", "ebalite wb cbtt_mpr26")
 d("bench_alt_hi", max(bench_all), "TT$ per US$", "Highest clearing price among the other settings and methods tried (js/models.js and the IMF's trade responses)", "cbtt_mpr26")
 d("tob_air_fall", pct(FA["tob_air25"], FA["tob_air19"]), "%", "International air arrivals to Tobago, 2025 against 2019", "roe26 roe23")
 d("tri_air_fall", pct(FA["tri_air25"], FA["tri_air19"]), "%", "International air arrivals to Trinidad, 2025 against 2019", "roe26 roe23")
 d("tob_air_5m", pct(FA["tob_air_5m26"], FA["tob_air_5m25"]), "%", "International air arrivals to Tobago, January-May 2026 against January-May 2025", "roe26")
-d("fx_alt_lo", 10 * min(v for v, _ in alt_fx), "%", "Lowest response of dollar sales to a 10% rise in exports among the other samples and methods tried", "cbtt_mpr26 cbtt_mpr21 wb cso_trade")
-d("fx_alt_hi", 10 * max(v for v, _ in alt_fx), "%", "Highest response of dollar sales to a 10% rise in exports among the other samples and methods tried", "cbtt_mpr26 cbtt_mpr21 wb cso_trade")
+d("fx_alt_lo", 10 * min(v for v, _ in alt_fx), "%", "Lowest response of dollars sold to banks to a 10% rise in exports among the other samples and methods tried", "cbar cbar25 cbtt_mpr26 cbtt_mpr21 wb cso_trade")
+d("fx_alt_hi", 10 * max(v for v, _ in alt_fx), "%", "Highest response of dollars sold to banks to a 10% rise in exports among the other samples and methods tried", "cbar cbar25 cbtt_mpr26 cbtt_mpr21 wb cso_trade")
+d("tax_alt_lo", 10 * min(v for v, _ in alt_tax), "%", "Lowest response of energy tax paid in dollars to a 10% rise in exports among the other samples and methods tried", "cbar cbar25 wb cso_trade")
+d("tax_alt_hi", 10 * max(v for v, _ in alt_tax), "%", "Highest response of energy tax paid in dollars to a 10% rise in exports among the other samples and methods tried", "cbar cbar25 wb cso_trade")
 robust = [
-    {"n": "Dollars sold to banks per 10% rise in exports", "u": "%", "lo": 0, "hi": 11, "p": 1, "base": 10 * OUT["fx_elast"]["value"], "fail": 10, "t": "one for one", "alts": [[10 * v, t] for v, t in alt_fx]},
-    {"n": "Price of a dollar that would clear the market", "u": "TT$", "lo": 5.5, "hi": 16.5, "p": 2, "base": MD["bench_rate"]["value"], "fail": FA["rate_now"], "t": "today's price",
+    {"n": "Dollars sold to banks per 10% rise in exports", "u": "%", "lo": 0, "hi": 32, "p": 1, "base": 10 * OUT["fx_elast"]["value"], "fail": 10, "t": "one for one", "alts": [[10 * v, t] for v, t in alt_fx]},
+    {"n": "Tax paid in dollars per 10% rise in exports", "u": "%", "lo": 0, "hi": 32, "p": 1, "base": 10 * OUT["tax_elast"]["value"], "fail": 10, "t": "one for one", "alts": [[10 * v, t] for v, t in alt_tax]},
+    {"n": "Price of a dollar that would clear the market", "u": "TT$", "lo": 5, "hi": 25, "p": 2, "base": MD["bench_rate"]["value"], "fail": FA["rate_now"], "t": "today's price",
      "alts": MD["bench_alternatives"] + [[OUT["fx_imf_all"]["value"], "IMF trade responses"], [OUT["fx_imf_fixed"]["value"], "IMF trade responses, energy exports fixed"]]},
     {"n": "Share of surplus since 2011 that is untraced", "u": "%", "lo": 0, "hi": 110, "p": 0, "base": OUT["neo_share"]["value"], "fail": 0, "t": "errors cancel out", "alts": alt_neo},
     {"n": "Reserves lost before outside money, 2020–26", "u": "US$ bn", "lo": 0, "hi": 7, "p": 1, "base": OUT["und_sum"]["value"], "fail": 0, "t": "no loss", "alts": alt_und},
     {"n": "Yearly energy revenue that would stop the loss", "u": "US$ bn", "lo": 0, "hi": 7, "p": 1, "base": OUT["und_breakeven"]["value"], "fail": OUT["erev_fy26_usd"]["value"], "t": "fiscal 2026 level", "alts": alt_be},
     {"n": "Fall in participation explained by ageing", "u": "%", "lo": 0, "hi": 110, "p": 0, "base": OUT["part_ageing_share"]["value"], "fail": 50, "t": "half", "alts": alt_age},
-    {"n": "Simulated chance of thin reserves if all is held", "u": "%", "lo": 0, "hi": 110, "p": 0, "base": MD["sim_hold_risk"]["value"], "fail": 50, "t": "even odds", "alts": MD["alternatives"]},
+    {"n": "Simulated chance of thin reserves if all is held", "u": "%", "lo": 0, "hi": 110, "p": 0, "base": MD["sim_hold_risk"]["value"], "fail": 10, "t": "one in ten", "alts": MD["alternatives"]},
 ]
 
 # ================================================================ write
@@ -721,6 +818,8 @@ js = {
     "bop": {k[4:]: [[y, v] for y, v in sorted(A[k].items())] for k in A if k.startswith("bop_")},
     "fiscal": {k: [[y, v] for y, v in sorted(s.items())] for k, s in F.items()},
     "flow": flow, "fit": b,
+    "routes": [[y, round(XF[y], 1), TAXD[y], BANK[y], DEAL[y]] for y in Y],
+    "gap": [[int(r["year"]), float(r["current_account_usm"]), -float(r["other_private_capital_usm"]), 0] for r in OLD] + [[y, ca[y], -neo[y], 1] for y in range(2011, 2026)],
     "reserves_m": [[m, v] for m, v in sorted(Rm.items())], "reserves_q": [[q, v] for q, v in sorted(Rq.items())],
     "prices": {k: {"name": n, "q2_25": CP[n, "2025Q2"], "q2_26": CP[n, "2026Q2"]} for k, n in PRICE.items()},
     "idp": {"q": QS[4:], "rows": [[IDP_NAMES.get(k, k), W[k], [None if g is None else round(g, 2) for g in gy[k][4:]], run[k][4:]] for k in leaf], "rep": [round(x, 2) for x in rep[4:]], "rep5": [round(x, 2) for x in rep5[4:]]},

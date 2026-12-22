@@ -11,10 +11,10 @@
        demand(r) = (sales + queue) * r^-epsD
        supply(r) = purchases * [ energy * (fixed / r + 1 - fixed) + (1 - energy) * r^epsS ]
      r is the new TT$ price of a US dollar divided by today's price.
+     "energy" is energy companies' share of the dollars sold to banks, fiscal 2025.
      "fixed" is the share of energy companies' local bills that is set in TT dollars: a
      weaker TT dollar lets them settle those bills with fewer US dollars. */
-  var MARKET = { rate: 6.77, sales: 5462.6, purchases: 4030.6, cbtt: 1287.7, energy: 0.736,
-                 extDebt: 41095.5, energyRev: 17103.5 };
+  var MARKET = { rate: 6.77, sales: 5462.6, purchases: 4030.6, cbtt: 1287.7, energy: 0.614, extDebt: 41095.5 };
 
   function demand(r, p) { return (MARKET.sales + p.queue) * Math.pow(r, -p.epsD); }
   function supply(r, p) {
@@ -51,19 +51,20 @@
 
   /* ------------------------------------------------------------------ 2. gas against reserves
      Quarterly, October 2026 to December 2031, US$ m.
-       yearly reserve change = my + b * (energy revenue - mx) + net external financing + policy + noise
+       yearly reserve change = my + b * (energy revenue - mx) + loans and fund withdrawals + policy + noise
      (mx, my), b, its standard error and the noise are the fiscal 2021-26 regression in data/derived.json.
-     Energy revenue starts from the budget's own estimate for fiscal 2027 and scales one for one
-     with gas output and with the oil price to the power kappa. */
+     Energy revenue starts from the budget's own estimate for fiscal 2027, put on the definition that the
+     regression uses, and scales one for one with gas output and with the oil price to the power kappa. */
   var RACE = {
     r0: 5287.6,                                     // net international reserves, August 2026
     mx: 2863.2, my: -982.0, b: 0.4336, seB: 0.1618, sd: 445.7, n: 6,
     g0: 2396.9,                                     // gas, January-June 2026, mmcf/d
-    rev: 2126.7, deck: 77,                          // budget 2027 oil revenue, TT$14,355m at 6.75, and its oil price
+    rev: 2716.2, deck: 77,                          // fiscal 2027 budget: oil revenue of TT$14,355m plus TT$3,979m that the
+                                                    // Ministry's wider measure adds, at 6.75, and the budget's oil price
     kappa: 2.31,                                    // price elasticity of revenue per unit of gas, fiscal 2021-26
     spot: 90.6,                                     // Brent at settlement, 21 December 2026
     monthImports: 867.7,                            // US$5,293.1m / 6.1 months, August 2026
-    powerGas: 256.7, mcf: 7.04, converted: 0.3605,  // gas burned for power; its value as LNG; share of exports sold to banks
+    powerGas: 256.7, mcf: 7.04, home: 0.5108,       // gas burned for power; its value as LNG; share of exports that comes home
     quarters: 21
   };
   var PROJECTS = [["Ginger", 2027.125, 335], ["Mahogany A Extended", 2027.5, 200], ["Juniper Phase 2", 2027.5, 272], ["Coconut", 2027.5, 300],
@@ -87,10 +88,19 @@
     return peak * Math.exp(-decline * (t - start - 3));
   }
 
+  /* what a dearer dollar takes off the public's yearly shortfall, from model 1 */
+  function dearer(p) {
+    if (!(p.move > 0)) return 0;
+    var q = { epsD: p.buyers, epsS: BENCH_DEFAULT.epsS, fixed: BENCH_DEFAULT.fixed, queue: 0 };
+    return gap(1, q) - gap(1 + p.move, q);
+  }
+
   /* p: decline (per year), delay (years), delivered (0-1), brent (US$ a barrel once today's price has faded),
-        borrow (US$ m a year), move (rise in the price of a dollar, 0-1), power (share of power gas saved) */
+        borrow (loans and fund withdrawals, US$ m a year), move (rise in the price of a dollar, 0-1),
+        buyers (% by which the public buys fewer dollars for each 1% on the price), power (share of power gas saved),
+        level (true: oil swings leave average revenue unchanged, although taxes rise faster than prices) */
   function path(p, u) {
-    var gas = [], res = [], R = RACE.r0, z = 0, noisy = !!u;
+    var gas = [], res = [], money = [], R = RACE.r0, z = 0, v = 0, noisy = !!u, K = RACE.kappa;
     var dec = noisy ? Math.max(0.01, p.decline + 0.015 * normal(u)) : p.decline;
     var got = PROJECTS.map(function (q) {
       var share = noisy ? Math.min(1.2, Math.max(0, p.delivered + 0.2 * normal(u))) : p.delivered;
@@ -99,43 +109,43 @@
     });
     var slope = noisy ? RACE.b + RACE.seB * normal(u) : RACE.b;
     var base = RACE.my + (noisy ? RACE.sd / Math.sqrt(RACE.n) * normal(u) : 0);
-    var relief = p.move > 0 ? gap(1, BENCH_DEFAULT) - gap(1 + p.move, BENCH_DEFAULT) : 0;
+    var relief = dearer(p);
     for (var k = 1; k <= RACE.quarters; k++) {
       var t = 2026.75 + k / 4, mid = t - 0.125, yrs = mid - 2026.75;
       var g = RACE.g0 * Math.exp(-dec * (mid - 2026.25));
       for (var j = 0; j < got.length; j++) g += field(mid, got[j][0], got[j][1], dec);
       var level = p.brent + (RACE.spot - p.brent) * Math.exp(-yrs);         // today's price fades to the chosen one
-      if (noisy) z = z * 0.88 + 0.13 * normal(u);
-      var price = level * Math.exp(noisy ? z : 0);
-      var rev = RACE.rev * (g / RACE.g0) * Math.pow(price / RACE.deck, RACE.kappa);
+      if (noisy) { z = z * 0.88 + 0.13 * normal(u); v = v * 0.7744 + 0.0169; }   // v is the variance of z, so the average price is "level"
+      var price = level * Math.exp(z - v / 2);
+      var rev = RACE.rev * (g / RACE.g0) * Math.pow(price / RACE.deck, K) * (p.level ? Math.exp(-K * (K - 1) * v / 2) : 1);
       var policy = (mid > 2027.5 ? relief : 0) +
-        p.power * Math.min(1, Math.max(0, (mid - 2027) / 3)) * RACE.powerGas * 0.365 * RACE.mcf * RACE.converted;
+        p.power * Math.min(1, Math.max(0, (mid - 2027) / 3)) * RACE.powerGas * 0.365 * RACE.mcf * RACE.home;
       R += (base + slope * (rev - RACE.mx) + p.borrow + policy) / 4 + (noisy ? RACE.sd / 2 * normal(u) : 0);
-      gas.push(g); res.push(Math.max(0, R));
+      gas.push(g); money.push(rev); res.push(Math.max(0, R));
       if (R < 0) R = 0;
     }
-    return { gas: gas, res: res };
+    return { gas: gas, rev: money, res: res };
   }
   function quantile(sorted, q) { var i = (sorted.length - 1) * q, f = Math.floor(i); return sorted[f] + (sorted[Math.min(f + 1, sorted.length - 1)] - sorted[f]) * (i - f); }
 
   function race(p, runs, seed) {
     runs = runs || 2000;
-    var u = rng(seed || 20261222), G = [], Q = [], n = RACE.quarters, below = 0, k, i, line = p.months * RACE.monthImports;
-    for (k = 0; k < n; k++) { G.push([]); Q.push([]); }
+    var u = rng(seed || 20261222), G = [], Q = [], by = [], n = RACE.quarters, below = 0, k, i, line = p.months * RACE.monthImports;
+    for (k = 0; k < n; k++) { G.push([]); Q.push([]); by.push(0); }
     for (i = 0; i < runs; i++) {
       var s = path(p, u), hit = false;
-      for (k = 0; k < n; k++) { G[k].push(s.gas[k]); Q[k].push(s.res[k]); if (s.res[k] < line) hit = true; }
+      for (k = 0; k < n; k++) { G[k].push(s.gas[k]); Q[k].push(s.res[k]); if (s.res[k] < line) hit = true; if (hit) by[k] += 100 / runs; }
       if (hit) below++;
     }
     var band = function (M) {
       return M.map(function (v) { v.sort(function (a, b) { return a - b; }); return [0.1, 0.25, 0.5, 0.75, 0.9].map(function (q) { return quantile(v, q); }); });
     };
     var t = []; for (k = 1; k <= n; k++) t.push(2026.75 + k / 4);
-    return { t: t, gas: band(G), res: band(Q), risk: 100 * below / runs, line: line };
+    return { t: t, gas: band(G), res: band(Q), risk: 100 * below / runs, by: by, line: line };       // by: share below the line so far, quarter by quarter
   }
 
   var BENCH_DEFAULT = { epsD: 0.8, epsS: 0.3, fixed: 0.4, queue: 0 };
-  var RACE_DEFAULT = { decline: 0.07, delay: 1, delivered: 0.6, brent: 72, borrow: 540, move: 0, power: 0, months: 3 };
+  var RACE_DEFAULT = { decline: 0.07, delay: 1, delivered: 0.6, brent: 72, borrow: 540, move: 0, buyers: 0.8, power: 0, months: 3 };
   return { MARKET: MARKET, RACE: RACE, PROJECTS: PROJECTS, BENCH_DEFAULT: BENCH_DEFAULT, RACE_DEFAULT: RACE_DEFAULT,
-           demand: demand, supply: supply, gap: gap, clearing: clearing, bench: bench, path: path, race: race, rng: rng };
+           demand: demand, supply: supply, gap: gap, clearing: clearing, bench: bench, dearer: dearer, path: path, race: race, rng: rng };
 });

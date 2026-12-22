@@ -1,6 +1,6 @@
 # Holding still
 
-An interactive study of the economy of Trinidad and Tobago, dated 22 December 2026. The argument: the country holds its main prices still, so the economy adjusts in quantities, and the energy boom of 2026 is the test.
+An interactive study of the economy of Trinidad and Tobago, dated 22 December 2026. The argument: gas output has fallen by two-fifths since 2014 while the price of a US dollar, of water and of electricity has hardly moved, so the loss has landed on the foreign reserves, the state's savings, unpaid bills between state companies and closed plants.
 
 Open `index.html` through any web server, for example `python3 -m http.server` in this folder. Nothing needs installing.
 
@@ -27,7 +27,8 @@ Only the Python standard library and Node are used. A number in the text that ha
 | `data/derived.json` | Calculated figures: value, unit, formula, source |
 | `data/facts.csv` | Published figures quoted directly, with the place in the source |
 | `data/sources.csv` | All sources |
+| `data/dollar_flows.csv` | Energy tax paid in dollars and dollars sold to banks, by fiscal year, from the Central Bank's annual reports |
 
 ## Known limits
 
-Reserves data end in August 2026. The clearing price of the dollar runs from TT$8.12 to TT$15.03 across the settings tried. The relationship between energy revenue and reserves rests on six observations. The page's own section "The case against this argument" lists the rest.
+Reserves data end in August 2026. The clearing price of the dollar runs from TT$8.12 to TT$23.03 across the settings tried, because nobody has measured how far buyers would cut back. The simulated risk of thin reserves runs from 14% to 69%. The relationship between energy revenue and reserves rests on six observations. External accounts from before 2011 are not strictly comparable with later ones. The page's own section "The case against this argument" lists the rest.
