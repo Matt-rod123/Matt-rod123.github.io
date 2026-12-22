@@ -61,7 +61,7 @@
     g0: 2396.9,                                     // gas, January-June 2026, mmcf/d
     rev: 2126.7, deck: 77,                          // budget 2027 oil revenue, TT$14,355m at 6.75, and its oil price
     kappa: 2.31,                                    // price elasticity of revenue per unit of gas, fiscal 2021-26
-    spot: 91.3,                                     // Brent, 22 December 2026
+    spot: 90.6,                                     // Brent at settlement, 21 December 2026
     monthImports: 867.7,                            // US$5,293.1m / 6.1 months, August 2026
     powerGas: 256.7, mcf: 7.04, converted: 0.3605,  // gas burned for power; its value as LNG; share of exports sold to banks
     quarters: 21

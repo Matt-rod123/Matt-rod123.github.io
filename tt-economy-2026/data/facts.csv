@@ -20,7 +20,7 @@ sur_example,85,TT$,1 January 2027,sur10,Point 4,"Extra charge on a bill of 2,100
 sur_claim,80,%,December 2026,sur10,Point 3,Share of households the minister says are unaffected
 infl,0.6,%,July 2026,cbtt_mpa,Page 1,Headline inflation
 unemp_q1,5.4,%,First quarter 2026,cbtt_dp26,"Labour market indicators, page 9",Unemployment rate
-cur_brent,91.32,US$ a barrel,22 December 2026,straits,First paragraph,Brent crude at 08:41 UTC
+cur_brent,90.61,US$ a barrel,21 December 2026,reuters,Paragraph on settlement prices,Brent crude futures at settlement
 fxdep_now,4.3,US$ bn,May 2026,cbtt_dp26,Monetary aggregates table,Foreign-currency deposits at commercial banks
 queue_energy,73.6,%,January to April 2026,cbtt_mpr26,"Part III, foreign exchange market","Energy companies' share of purchases above US$20,000"
 cards,38.8,%,January to April 2026,cbtt_mpr26,"Part III, foreign exchange market","Credit cards' share of sales above US$20,000"

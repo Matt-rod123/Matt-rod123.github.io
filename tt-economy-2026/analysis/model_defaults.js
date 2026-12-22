@@ -44,14 +44,14 @@ for (const k in S) {
 /* one setting changed at a time, for the figure that tests the main numbers */
 const alt = [["old fields decline by 5% a year", { decline: .05 }], ["old fields decline by 11% a year", { decline: .11 }], ["projects on time", { delay: 0 }], ["projects two years late", { delay: 2 }],
   ["40% of promised gas arrives", { delivered: .4 }], ["80% of promised gas arrives", { delivered: .8 }], ["every project on time and in full", { delay: 0, delivered: 1 }],
-  ["Brent settles at US$60", { brent: 60 }], ["Brent settles at US$85", { brent: 85 }], ["Brent stays at US$91", { brent: 91.3 }],
+  ["Brent settles at US$60", { brent: 60 }], ["Brent settles at US$85", { brent: 85 }], ["Brent stays at US$91", { brent: M.RACE.spot }],
   ["net borrowing of US$300m a year", { borrow: 300 }], ["net borrowing of US$800m a year", { borrow: 800 }], ["line drawn at 2.5 months of imports", { months: 2.5 }], ["line drawn at 3.5 months of imports", { months: 3.5 }],
   /* Moody's leaves out gold and special drawing rights: US$4.0bn, or five months, in October 2026, against gross reserves of US$5.4bn */
   ["three months on Moody's narrower count of reserves", { months: (3 * 4000 / 5 + 5400 - 4000) / M.RACE.monthImports }]];
 out.alternatives = alt.map(([t, o]) => [M.race(Object.assign({}, M.RACE_DEFAULT, o), RUNS, SEED).risk, t]);
 const risk = t => out.alternatives.find(a => a[1] === t)[0], held = "Share of 4000 simulated paths in which reserves fall below three months of imports before the end of 2031, everything held and new gas late: ";
 put("sim_brent60_risk", risk("Brent settles at US$60"), "%", held + "Brent settles at US$60");
-put("sim_brent91_risk", risk("Brent stays at US$91"), "%", held + "Brent stays at its price of 22 December 2026, US$91");
+put("sim_brent91_risk", risk("Brent stays at US$91"), "%", held + "Brent stays where it settled on 21 December 2026, US$91");
 put("sim_moodys_risk", risk("three months on Moody's narrower count of reserves"), "%", "Share of 4000 simulated paths in which reserves without gold and special drawing rights fall below three months of imports before the end of 2031, everything held and new gas late");
 put("sim_fast_risk", risk("old fields decline by 11% a year"), "%", held + "old fields decline by 11% a year");
 put("sim_line", M.RACE_DEFAULT.months * M.RACE.monthImports / 1000, "US$ bn", "Three months of imports at US$868m a month");

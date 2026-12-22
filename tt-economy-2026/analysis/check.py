@@ -63,9 +63,9 @@ for anchor, text in re.findall(r'<a class="n" href="#n-([^"]+)">([^<]*)</a>', pa
     digits = re.search(r"\d[\d,]*(?:\.\d+)?", text).group(0).replace(",", "")
     places = len(digits.partition(".")[2])
     # as stored; in cents or per cent; for a 10% rise; from millions to billions; to the nearest hundred
-    shown = [round(v * m, places) for m in (1, 100, 10, .001)] + [round(v / 100) * 100]
+    near = [abs(float(digits) - v * m) <= .5 * 10 ** -places + 1e-9 for m in (1, 100, 10, .001)] + [abs(float(digits) - v) <= 50 and float(digits) % 100 == 0]
     done["page"] = done.get("page", 0) + 1
-    if not any(abs(float(digits) - s) < 1e-9 for s in shown):
+    if not any(near):
         wrong.append(f"page: {key} is printed as {text} and recorded as {val[key]:.6g}")
     if ("−" in text) and val[key] > 0 and not key.endswith("change"):
         wrong.append(f"page: {key} is printed with a minus sign and recorded as {val[key]:.6g}")
@@ -464,7 +464,7 @@ fund_path = [4811, 4347, 4188, 3887, 3613, 3363]
 ideal = future(delay=0, delivered=1)[0]
 simulated("largest gap to the IMF path", max(abs(ideal[4 * i] - v) for i, v in enumerate(fund_path)), "sim_vs_imf", 1e-6)
 RUNS = 6000
-for name, change in (("hold", {}), ("all", dict(delay=0, delivered=1)), ("move", dict(move=.25)), ("power", dict(power=.3)), ("noborrow", dict(borrow=0)), ("brent60", dict(brent=60)), ("brent91", dict(brent=91.3))):
+for name, change in (("hold", {}), ("all", dict(delay=0, delivered=1)), ("move", dict(move=.25)), ("power", dict(power=.3)), ("noborrow", dict(borrow=0)), ("brent60", dict(brent=60)), ("brent91", dict(brent=race["spot"]))):
     dice = random.Random(7)
     floor = race0["months"] * race["monthImports"]
     risk = 100 * sum(min(future(dice, **change)[0]) < floor for _ in range(RUNS)) / RUNS

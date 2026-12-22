@@ -15,6 +15,7 @@ import csv
 import html
 import json
 import re
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,6 +55,11 @@ def record(key):
     raise SystemExit(f"No record for figure '{key}'")
 
 
+def half_up(v, places):
+    """Round a tie away from zero, as the charts do, so 28.5 reads 29 in both."""
+    return Decimal(repr(abs(v))).quantize(Decimal(1).scaleb(-int(places)), ROUND_HALF_UP)
+
+
 def number(v, fmt):
     m = re.fullmatch(r"(a?)(\d+)(y|w|W|z|r\d+)?(?:\*([\d.]+))?", fmt or "0")
     if not m:
@@ -64,14 +70,14 @@ def number(v, fmt):
     if mode and mode[0] == "r":
         k = int(mode[1:])
         v = round(v / k) * k
-    neg = round(v, int(places)) < 0
+    neg = v < 0 and half_up(v, places) != 0
     if mode in ("w", "W"):
-        t = WORDS[int(round(abs(v)))]
+        t = WORDS[int(half_up(v, 0))]
         t = t.capitalize() if mode == "W" else t
     elif mode == "y":
-        t = str(int(round(abs(v))))
+        t = str(int(half_up(v, 0)))
     else:
-        t = f"{abs(v):,.{places}f}"
+        t = f"{half_up(v, places):,}"
     return neg, t
 
 
