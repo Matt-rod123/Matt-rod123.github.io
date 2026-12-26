@@ -103,6 +103,14 @@
    "meei"
   ]
  },
+ "gas_june_yoy": {
+  "value": -17.878545393214207,
+  "unit": "%",
+  "how": "June 2026 against June 2025, Table 3A",
+  "src": [
+   "meei"
+  ]
+ },
  "use_lng_h126": {
   "value": 1127.787,
   "unit": "mmcf/d",

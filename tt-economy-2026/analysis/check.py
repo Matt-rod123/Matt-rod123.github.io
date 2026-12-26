@@ -102,6 +102,7 @@ def g(s, y, a=1, z=12):
 now = {s: g(s, 2026, 1, 6) for s in ("production", "eog_production", "lng", "ammonia", "power", "total_use")}
 check("gas_2014", g("production", 2014)); check("gas_h126", now["production"])
 check("gas_q2_change", up(g("production", 2026, 4, 6), g("production", 2025, 4, 6)))
+check("gas_june_yoy", up(g("production", 2026, 6, 6), g("production", 2025, 6, 6)))
 check("gas_fall_2014", -up(now["production"], g("production", 2014)))
 check("gas_h1_change", up(now["production"], g("production", 2025, 1, 6)))
 check("gas_ex_eog", up(now["production"] - now["eog_production"], g("production", 2025, 1, 6) - g("eog_production", 2025, 1, 6)))

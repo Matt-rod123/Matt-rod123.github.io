@@ -81,6 +81,7 @@ d("gas_2021", gas("production", 2021), "mmcf/d", "Mean of the twelve monthly fig
 d("gas_2018", gas("production", 2018), "mmcf/d", "Mean of the twelve monthly figures for 2018", "meei")
 d("gas_2019", gas("production", 2019), "mmcf/d", "Mean of the twelve monthly figures for 2019", "meei")
 d("gas_june26", G["production"]["2026-06"], "mmcf/d", "June 2026, Table 3A", "meei")
+d("gas_june_yoy", pct(G["production"]["2026-06"], G["production"]["2025-06"]), "%", "June 2026 against June 2025, Table 3A", "meei")
 for u in ("lng", "ammonia", "methanol", "power"):
     d(f"use_{u}_h126", gas(u, 2026, H1), "mmcf/d", f"Gas used for {u}, mean of January to June 2026, Table 3B", "meei")
     d(f"use_{u}_2014", gas(u, 2014), "mmcf/d", f"Gas used for {u}, 2014 mean, Table 3B", "meei")
